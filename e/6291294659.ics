@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6291294659@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART:20261218T200000
+DURATION:PT3H
+SUMMARY:🤘 Messy Salon: Queerer Performance Salon 🤘
+DESCRIPTION:Messy Salon: Queerer Performance Salon\, 10115 Berlin\nFunk · Elektro\nBernauer Straße/Ackerstraße\, Berlin\nEintritt: 5 €\nInfos & Tickets: https://radar.squat.net/en/node/605548\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Berlin
+URL:https://radar.squat.net/en/node/605548
+END:VEVENT
+END:VCALENDAR

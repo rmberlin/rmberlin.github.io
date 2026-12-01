@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f22363ccb1@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART:20261212T220000
+DURATION:PT3H
+SUMMARY:🤘 DIRTY DANCING PARTY 🤘
+DESCRIPTION:Cassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/dirty-dancing-party-111637370\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/dirty-dancing-party-111637370
+END:VEVENT
+END:VCALENDAR

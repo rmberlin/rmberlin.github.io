@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:81141e5099@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART:20270410T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: Keo 🤘
+DESCRIPTION:Grunge · Rock · Folk\nHole44\, Hermannstraße 146\, 12051 Berlin\nAUSVERKAUFT\nInfos & Tickets: https://hole-berlin.de/event/2027-04-10-keo/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-10-keo/
+END:VEVENT
+END:VCALENDAR

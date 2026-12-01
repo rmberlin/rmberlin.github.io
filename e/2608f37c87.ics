@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2608f37c87@berlingigs.codeberg.page
+DTSTAMP:20261201T113032Z
+DTSTART:20261204T180000
+DURATION:PT3H
+SUMMARY:🤘 DYNAMIT PARTY 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2026-12-04-dynamit-party\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2026-12-04-dynamit-party
+END:VEVENT
+END:VCALENDAR

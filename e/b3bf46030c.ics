@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b3bf46030c@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART:20261205T190000
+DURATION:PT3H
+SUMMARY:🤘 Winter Doom Ceremony 🤘
+DESCRIPTION:Winter Doom Ceremony\, SUREMAD\nMetal · Ambient · Experimental\nRegenbogenfabrik\, Lausitzer Str. 21a\, 10999 Berlin\nEintritt: Spende\nInfos & Tickets: https://radar.squat.net/en/node/605260\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Lausitzer Str. 21a\, 10999 Berlin
+URL:https://radar.squat.net/en/node/605260
+END:VEVENT
+END:VCALENDAR

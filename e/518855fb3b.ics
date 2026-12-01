@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:518855fb3b@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART:20261212T200000
+DURATION:PT3H
+SUMMARY:🤘 SOLI SHOW for CASA KUÀ 🤘
+DESCRIPTION:Emo · Pop\nFischladen\, Rigaerstr. 83\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/604806\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Rigaerstr. 83\, 10247 Berlin
+URL:https://radar.squat.net/en/node/604806
+END:VEVENT
+END:VCALENDAR

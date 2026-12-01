@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d818e7256a@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART:20261205T213000
+DURATION:PT3H
+SUMMARY:🤘 Sheef / Not the Ones 🤘
+DESCRIPTION:Sheef\, Not the Ones\nPunk · Garage · Rock\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202612052130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202612052130
+END:VEVENT
+END:VCALENDAR

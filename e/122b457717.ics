@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:122b457717@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART;VALUE=DATE:20270102
+SUMMARY:🤘 THE SIRES / VISTA VISION 🤘
+DESCRIPTION:THE SIRES\, VISTA VISION\nGarage · Psych · Rock · Soul\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270102\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270102
+END:VEVENT
+END:VCALENDAR

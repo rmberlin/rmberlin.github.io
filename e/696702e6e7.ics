@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:696702e6e7@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART:20261229T183000
+DURATION:PT3H
+SUMMARY:🤘 B-Aspärger / Pet the Cat / Cruor Hilla 🤘
+DESCRIPTION:B-Aspärger\, Pet the Cat\, Cruor Hilla\nPunk · Hip-Hop\nCafe Köpenick\, Seelenbinderstr. 54\, 12555 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/604938\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Seelenbinderstr. 54\, 12555 Berlin
+URL:https://radar.squat.net/en/node/604938
+END:VEVENT
+END:VCALENDAR

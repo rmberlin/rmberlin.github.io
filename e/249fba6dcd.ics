@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:249fba6dcd@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART:20261212T183000
+DURATION:PT3H
+SUMMARY:🤘 Dread Issue 04 Launch Party 🤘
+DESCRIPTION:Dread Issue 04 Launch Party\, 15€ entry\nAmbient\nCasino für Sozialmedizin\, Sonnenallee 100\, 12045 Berlin\nEintritt: 15 €\nInfos & Tickets: https://radar.squat.net/en/node/605156\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Sonnenallee 100\, 12045 Berlin
+URL:https://radar.squat.net/en/node/605156
+END:VEVENT
+END:VCALENDAR

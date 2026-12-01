@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:160d013a00@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART:20270116T193000
+DURATION:PT3H
+SUMMARY:🤘 sog. ANARCHISTISCHE MUSIKWIRTSCHAFT 🤘
+DESCRIPTION:sog. ANARCHISTISCHE MUSIKWIRTSCHAFT\, GRÜNATEN\nPunk · Rock · Weltmusik · Funk\nABC Hirschgarten\, Hirschgartenstr. 14\, 12555 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/604615\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hirschgartenstr. 14\, 12555 Berlin
+URL:https://radar.squat.net/en/node/604615
+END:VEVENT
+END:VCALENDAR

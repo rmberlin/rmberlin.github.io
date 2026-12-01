@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f94c2345a7@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART:20270305T183000
+DURATION:PT3H
+SUMMARY:🤘 CARCASS + ROTTEN SOUND 🤘
+DESCRIPTION:CARCASS\, ROTTEN SOUND\, BAT\nGrind · Metal\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-03-05-carcass---rotten-sound\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-03-05-carcass---rotten-sound
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ff31669816@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART:20270716T193000
+DURATION:PT3H
+SUMMARY:🤘 THE SPITS 🤘
+DESCRIPTION:Punk · Rock\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-07-16-the-spits\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-07-16-the-spits
+END:VEVENT
+END:VCALENDAR

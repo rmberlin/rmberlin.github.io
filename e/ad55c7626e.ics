@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ad55c7626e@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART:20270211T190000
+DURATION:PT3H
+SUMMARY:🤘 Off the Rails #9: D.$ahin & BAT ZOO 🤘
+DESCRIPTION:Soul · Hip-Hop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/off-the-rails-9-d-ahin-bat-zoo/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/off-the-rails-9-d-ahin-bat-zoo/
+END:VEVENT
+END:VCALENDAR

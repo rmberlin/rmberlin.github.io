@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9559953331@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART:20261205T193000
+DURATION:PT3H
+SUMMARY:🤘 Rote Weihnachten - Solikonzert mit dem Olga Benario Chor 🤘
+DESCRIPTION:Baiz\, Schönhauser Allee 26 A\, 10435 Berlin\nEintritt: Spende\nInfos & Tickets: https://radar.squat.net/en/node/604599\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Schönhauser Allee 26 A\, 10435 Berlin
+URL:https://radar.squat.net/en/node/604599
+END:VEVENT
+END:VCALENDAR

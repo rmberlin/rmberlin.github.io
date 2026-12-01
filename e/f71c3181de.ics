@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f71c3181de@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART:20270108T233000
+DURATION:PT3H
+SUMMARY:🤘 TENSHI~SOUND: GENESIS 🤘
+DESCRIPTION:Elektro\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/tenshisound-genesis/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/tenshisound-genesis/
+END:VEVENT
+END:VCALENDAR

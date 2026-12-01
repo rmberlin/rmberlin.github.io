@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:80c7aa6326@berlingigs.codeberg.page
+DTSTAMP:20261201T113032Z
+DTSTART:20261204T200000
+DURATION:PT3H
+SUMMARY:🤘 Freitags Varieté - Klein aber fein! 🤘
+DESCRIPTION:Vetomat\, Wühlischstr. 42\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/605293\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wühlischstr. 42\, 10247 Berlin
+URL:https://radar.squat.net/en/node/605293
+END:VEVENT
+END:VCALENDAR

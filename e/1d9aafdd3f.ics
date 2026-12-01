@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1d9aafdd3f@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART:20261212T190000
+DURATION:PT3H
+SUMMARY:🤘 Rap against Repression 🤘
+DESCRIPTION:Hip-Hop\nHorte (Strausberg)\, Peter-Göring-Str. 25\, Strausberg\, Berlin\nEintritt: 5 €\nInfos & Tickets: https://radar.squat.net/en/node/604511\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Peter-Göring-Str. 25\, Strausberg\, Berlin
+URL:https://radar.squat.net/en/node/604511
+END:VEVENT
+END:VCALENDAR

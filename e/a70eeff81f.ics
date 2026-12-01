@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a70eeff81f@berlingigs.codeberg.page
+DTSTAMP:20261201T113033Z
+DTSTART:20261211T223000
+DURATION:PT3H
+SUMMARY:🤘 Soli Tekno Bday Bash 🤘
+DESCRIPTION:Soli Tekno Bday Bash\, D'monik  &  Sebo\, DJ Ozi-Ozram\nHardcore · Industrial · Elektro\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Spende\nInfos & Tickets: https://radar.squat.net/en/node/604801\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/604801
+END:VEVENT
+END:VCALENDAR
