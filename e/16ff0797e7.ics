@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:16ff0797e7@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20270108T210000
+DURATION:PT3H
+SUMMARY:🤘 DIE VERLIERER 🤘
+DESCRIPTION:DIE VERLIERER\, Tense\, Dear Omen\, Aftershow mit DJ Teenage Depression\nPost-Punk · Punk · Garage\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 23 €\nInfos & Tickets: https://www.so36.com/produkte/99367-tickets-die-verlierer-so36-berlin-am-08-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/99367-tickets-die-verlierer-so36-berlin-am-08-01-2027
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8e3d32339f@berlingigs.codeberg.page
+DTSTAMP:20261212T120857Z
+DTSTART:20270218T190000
+DURATION:PT3H
+SUMMARY:🤘 Ch'ahom + Supports 🤘
+DESCRIPTION:Ch'ahom\, Supports\nMetal\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 21\,65 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/chahom-supports.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/chahom-supports.html
+END:VEVENT
+END:VCALENDAR

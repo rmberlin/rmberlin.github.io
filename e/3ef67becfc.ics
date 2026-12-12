@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3ef67becfc@berlingigs.codeberg.page
+DTSTAMP:20261212T120857Z
+DTSTART:20270226T190000
+DURATION:PT3H
+SUMMARY:🤘 DIE CIGARETTEN + KITTI CIAO 🤘
+DESCRIPTION:DIE CIGARETTEN\, KITTI CIAO\nLoge\, Kinzigstraße\, 10247 Berlin\nEintritt: 12\,30 €\nInfos & Tickets: https://www.loge-berlin.org/event-details/die-cigaretten-kitti-ciao-2\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kinzigstraße\, 10247 Berlin
+URL:https://www.loge-berlin.org/event-details/die-cigaretten-kitti-ciao-2
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a6185ad1a6@berlingigs.codeberg.page
+DTSTAMP:20261212T120857Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:🤘 GLUT 'BURN' Tour 2027 + Die Schlüppis 🤘
+DESCRIPTION:GLUT 'BURN' Tour 2027\, Die Schlüppis\nPunk · Elektro\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270215\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270215
+END:VEVENT
+END:VCALENDAR

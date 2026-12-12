@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1e7bfae754@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261219T180000
+DURATION:PT3H
+SUMMARY:🤘 ABGESAGT: Tir Nan Og - Born to Folk (ABGESAGT) 🤘
+DESCRIPTION:Folk\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nABGESAGT\nInfos & Tickets: https://badehaus-berlin.com/events/tir-nan-og-born-to-folk/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+STATUS:CANCELLED
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/tir-nan-og-born-to-folk/
+END:VEVENT
+END:VCALENDAR

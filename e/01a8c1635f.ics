@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:01a8c1635f@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261219T213000
+DURATION:PT3H
+SUMMARY:🤘 Oferta Especial / Knattertones 🤘
+DESCRIPTION:Oferta Especial\, Knattertones\nSka · Punk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/604731\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://radar.squat.net/en/node/604731
+END:VEVENT
+END:VCALENDAR

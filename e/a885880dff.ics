@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a885880dff@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20270123T190000
+DURATION:PT3H
+SUMMARY:🤘 BANDEJA + WHISKER FOR PRESIDENT + ARA LIL YOON 🤘
+DESCRIPTION:BANDEJA\, WHISKER FOR PRESIDENT\, ARA LIL YOON\nLoge\, Kinzigstraße\, 10247 Berlin\nEintritt: 12\,30 €\nInfos & Tickets: https://www.loge-berlin.org/event-details/bandeja-whisker-for-president-ara-lil-yoon\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kinzigstraße\, 10247 Berlin
+URL:https://www.loge-berlin.org/event-details/bandeja-whisker-for-president-ara-lil-yoon
+END:VEVENT
+END:VCALENDAR

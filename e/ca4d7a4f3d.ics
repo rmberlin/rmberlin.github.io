@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca4d7a4f3d@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20270126T190000
+DURATION:PT3H
+SUMMARY:🤘 1VERSE 2nd WORLD TOUR 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/100495-tickets-1verse-2nd-world-tour-so36-berlin-am-26-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/100495-tickets-1verse-2nd-world-tour-so36-berlin-am-26-01-2027
+END:VEVENT
+END:VCALENDAR

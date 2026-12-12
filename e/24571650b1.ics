@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:24571650b1@berlingigs.codeberg.page
+DTSTAMP:20261212T120857Z
+DTSTART:20270219T190000
+DURATION:PT3H
+SUMMARY:🤘 MUD PIT + SUBZEN 🤘
+DESCRIPTION:MUD PIT\, SUBZEN\nLoge\, Kinzigstraße\, 10247 Berlin\nEintritt: 12\,30 €\nInfos & Tickets: https://www.loge-berlin.org/event-details/mud-pit-subzen\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kinzigstraße\, 10247 Berlin
+URL:https://www.loge-berlin.org/event-details/mud-pit-subzen
+END:VEVENT
+END:VCALENDAR

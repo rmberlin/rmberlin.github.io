@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7b8bcde8b0@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261217T193000
+DURATION:PT3H
+SUMMARY:🤘 Liederabend mit Tobias Thiele zwischen Havanna und Berlin 🤘
+DESCRIPTION:Liederabend mit Tobias Thiele zwischen Havanna und Berlin\, Berlin\nJazz\nBaiz\, Schönhauser Allee 26 A\, 10435 Berlin\nEintritt: Spende\nInfos & Tickets: https://radar.squat.net/en/node/604606\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Schönhauser Allee 26 A\, 10435 Berlin
+URL:https://radar.squat.net/en/node/604606
+END:VEVENT
+END:VCALENDAR

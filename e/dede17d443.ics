@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dede17d443@berlingigs.codeberg.page
+DTSTAMP:20261212T120857Z
+DTSTART:20270426T200000
+DURATION:PT3H
+SUMMARY:🤘 BAD NERVES 🤘
+DESCRIPTION:BAD NERVES\, Special Guests\nPunk · Garage · Rock\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 27 €\nInfos & Tickets: https://www.so36.com/produkte/103708-tickets-bad-nerves-so36-berlin-am-26-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103708-tickets-bad-nerves-so36-berlin-am-26-04-2027
+END:VEVENT
+END:VCALENDAR

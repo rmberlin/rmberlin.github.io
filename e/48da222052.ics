@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:48da222052@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261217T193000
+DURATION:PT3H
+SUMMARY:🤘 Musikquiz - International Pop and Rock 🤘
+DESCRIPTION:Punk · Rock · Pop\nB-Lage\, Mareschstr. 1\, 12055 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/606641\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Mareschstr. 1\, 12055 Berlin
+URL:https://radar.squat.net/en/node/606641
+END:VEVENT
+END:VCALENDAR

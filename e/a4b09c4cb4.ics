@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a4b09c4cb4@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261212T190000
+DURATION:PT3H
+SUMMARY:🤘 Party - Das Vétomat wird 20 Jahre!  - Feiert mit uns! 🤘
+DESCRIPTION:Haus der Statistik (Haus D)\, Otto-Braun-Str. 70/72\, Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/605539\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Otto-Braun-Str. 70/72\, Berlin
+URL:https://radar.squat.net/en/node/605539
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:217bc8bef4@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261212T180000
+DURATION:PT3H
+SUMMARY:🤘 Techno statt Techbro – Soliparty in der Remise 🤘
+DESCRIPTION:Punk · Elektro\nRemise der Wilma19\, Magdalenenstr. 19 (Lichtenberg):\, Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/604996\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Magdalenenstr. 19 (Lichtenberg):\, Berlin
+URL:https://radar.squat.net/en/node/604996
+END:VEVENT
+END:VCALENDAR

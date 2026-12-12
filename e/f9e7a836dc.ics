@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f9e7a836dc@berlingigs.codeberg.page
+DTSTAMP:20261212T120857Z
+DTSTART:20270416T193000
+DURATION:PT3H
+SUMMARY:🤘 DIE WALLERTS im OffBeatRausch 🤘
+DESCRIPTION:ABC Hirschgarten\, Hirschgartenstr. 14\, 12555 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/604618\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hirschgartenstr. 14\, 12555 Berlin
+URL:https://radar.squat.net/en/node/604618
+END:VEVENT
+END:VCALENDAR

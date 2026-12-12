@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e929a03422@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261222T193000
+DURATION:PT3H
+SUMMARY:🤘 Konzert DUO AQUAMARINE AVE MARIS STELLA 🤘
+DESCRIPTION:Folk\nBaiz\, Schönhauser Allee 26 A\, 10435 Berlin\nEintritt: Spende\nInfos & Tickets: https://radar.squat.net/en/node/604609\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Schönhauser Allee 26 A\, 10435 Berlin
+URL:https://radar.squat.net/en/node/604609
+END:VEVENT
+END:VCALENDAR

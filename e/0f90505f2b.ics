@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0f90505f2b@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261212T140000
+DURATION:PT3H
+SUMMARY:🤘 Rosa Seiten: Listening & Austausch zu den Flying Lesbians im JUP 🤘
+DESCRIPTION:JUP\, Florastr. 84\, 13187 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/605685\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Florastr. 84\, 13187 Berlin
+URL:https://radar.squat.net/en/node/605685
+END:VEVENT
+END:VCALENDAR

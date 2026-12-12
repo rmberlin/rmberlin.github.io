@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d5d57b4533@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261219T200000
+DURATION:PT3H
+SUMMARY:🤘 Solikonzert für die ULM5 🤘
+DESCRIPTION:Solikonzert für die ULM5\, Infrarot\, Schlechte Zeiten Schlechte Zeiten\, Johny Übersee\nHardcore · Punk\nBRUNO\, Berlin\nEintritt: Spende\nInfos & Tickets: https://radar.squat.net/en/event/berlin/bruno-ist-dagegen/2026-12-19/solikonzert-fur-die-ulm5\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Berlin
+URL:https://radar.squat.net/en/event/berlin/bruno-ist-dagegen/2026-12-19/solikonzert-fur-die-ulm5
+END:VEVENT
+END:VCALENDAR

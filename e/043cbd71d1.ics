@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:043cbd71d1@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261218T180000
+DURATION:PT3H
+SUMMARY:🤘 BRAVE EAR presents: A Chrismat Party! (concert) 🤘
+DESCRIPTION:BRAVE EAR presents: A Chrismat Party! (concert)\, Missing Limbs\, Monica Kremidi\, Ugly Americans\nVetomat\, Wühlischstr. 42\, 10247 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/605543\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wühlischstr. 42\, 10247 Berlin
+URL:https://radar.squat.net/en/node/605543
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4653d9af03@berlingigs.codeberg.page
+DTSTAMP:20261212T120857Z
+DTSTART:20271125T200000
+DURATION:PT3H
+SUMMARY:🤘 ESTHER GRAF 🤘
+DESCRIPTION:Indie · Pop\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-11-25-esther-graf\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-11-25-esther-graf
+END:VEVENT
+END:VCALENDAR

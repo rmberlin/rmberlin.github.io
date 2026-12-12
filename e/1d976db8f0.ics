@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1d976db8f0@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261212T213000
+DURATION:PT3H
+SUMMARY:🤘 Port Royal und Modbirds 🤘
+DESCRIPTION:Ska · Reggae\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/604728\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://radar.squat.net/en/node/604728
+END:VEVENT
+END:VCALENDAR

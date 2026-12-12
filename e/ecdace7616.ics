@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ecdace7616@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261212T180000
+DURATION:PT3H
+SUMMARY:🤘 Merry SKRK-Mas - Soli-Rave & Küfa 🤘
+DESCRIPTION:Merry SKRK-Mas - Soli-Rave & Küfa\, 00 Küfa\, 30 JusnFuzn\, 00 CAMI\, 00 Bouncing Mirrors\, 00 DJ Candyflip\nElektro\nHausprojekt Burge\, Burgemeisterstraße 17\, 12103 Berlin\nEintritt: Spende\nInfos & Tickets: https://radar.squat.net/en/event/berlin/hausprojekt-burge/2026-12-12/merry-skrk-mas-soli-rave-kufa\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Event
+LOCATION:Burgemeisterstraße 17\, 12103 Berlin
+URL:https://radar.squat.net/en/event/berlin/hausprojekt-burge/2026-12-12/merry-skrk-mas-soli-rave-kufa
+END:VEVENT
+END:VCALENDAR

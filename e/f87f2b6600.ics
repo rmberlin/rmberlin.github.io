@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f87f2b6600@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261228T183000
+DURATION:PT3H
+SUMMARY:🤘 Alltagsdasein / Soko-M / Imbiß 🤘
+DESCRIPTION:Alltagsdasein\, Soko-M\, Imbiß\nPunk · Pop\nCafe Köpenick\, Seelenbinderstr. 54\, 12555 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/604937\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Seelenbinderstr. 54\, 12555 Berlin
+URL:https://radar.squat.net/en/node/604937
+END:VEVENT
+END:VCALENDAR

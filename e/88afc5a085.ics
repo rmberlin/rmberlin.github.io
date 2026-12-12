@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:88afc5a085@berlingigs.codeberg.page
+DTSTAMP:20261212T120857Z
+DTSTART:20271001T200000
+DURATION:PT3H
+SUMMARY:🤘 PROJECT PITCHFORK 🤘
+DESCRIPTION:PROJECT PITCHFORK\, HER OWN WORLD\nDarkwave · Pop · Elektro · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-10-01-project-pitchfork\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-10-01-project-pitchfork
+END:VEVENT
+END:VCALENDAR

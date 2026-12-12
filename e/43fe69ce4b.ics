@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:43fe69ce4b@berlingigs.codeberg.page
+DTSTAMP:20261212T120857Z
+DTSTART:20270622T200000
+DURATION:PT3H
+SUMMARY:🤘 KY-MANI MARLEY – LOVE AND ENERGY 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 40 €\nInfos & Tickets: https://www.so36.com/produkte/104519-tickets-ky-mani-marley-love-and-energy-so36-berlin-am-22-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104519-tickets-ky-mani-marley-love-and-energy-so36-berlin-am-22-06-2027
+END:VEVENT
+END:VCALENDAR

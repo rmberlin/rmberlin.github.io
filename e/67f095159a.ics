@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:67f095159a@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261218T213000
+DURATION:PT3H
+SUMMARY:🤘 Necromorph / St. Mincer aus Prag 🤘
+DESCRIPTION:Necromorph\, St. Mincer aus Prag\, St Mincer\nGrind\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202612182130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202612182130
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:da9a91dd50@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20270115T180000
+DURATION:PT3H
+SUMMARY:🤘 Schnippeldisko 🤘
+DESCRIPTION:ZK/U - Zentrum für Kunst und Urbanistik\, Siemensstraße 27\, 10551 Berlin\, Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/606604\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Siemensstraße 27\, 10551 Berlin\, Berlin
+URL:https://radar.squat.net/en/node/606604
+END:VEVENT
+END:VCALENDAR

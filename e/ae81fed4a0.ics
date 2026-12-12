@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ae81fed4a0@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:🤘 Death Party / Bikinizone 🤘
+DESCRIPTION:Death Party\, Bikinizone\nPunk · Garage · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270107\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270107
+END:VEVENT
+END:VCALENDAR

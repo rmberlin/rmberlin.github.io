@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c4ec08ed19@berlingigs.codeberg.page
+DTSTAMP:20261212T120857Z
+DTSTART:20270417T200000
+DURATION:PT3H
+SUMMARY:🤘 Mekdes 🤘
+DESCRIPTION:Country · Soul · Pop · Elektro\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-17-mekdes/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-17-mekdes/
+END:VEVENT
+END:VCALENDAR

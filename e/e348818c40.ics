@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e348818c40@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261218T230000
+DURATION:PT3H
+SUMMARY:🤘 Fandom Night w/ Lady Gaga\, Pitbull & Ariana Grande 🤘
+DESCRIPTION:Cassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/fandom-night-w-lady-gaga-pitbull-ariana-grande-111727208\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/fandom-night-w-lady-gaga-pitbull-ariana-grande-111727208
+END:VEVENT
+END:VCALENDAR

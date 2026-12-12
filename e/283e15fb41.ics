@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:283e15fb41@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261224T220000
+DURATION:PT3H
+SUMMARY:🤘 DANCE UNTIL YOU DROP X-MAS SPECIAL 🤘
+DESCRIPTION:Punk\nMehringhof\, Gneisenaustr. 2a\, 10961 Berlin\nEintritt: 5 €\nInfos & Tickets: https://radar.squat.net/en/node/605208\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Gneisenaustr. 2a\, 10961 Berlin
+URL:https://radar.squat.net/en/node/605208
+END:VEVENT
+END:VCALENDAR

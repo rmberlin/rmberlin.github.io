@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d697b08a8b@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261213T140000
+DURATION:PT3H
+SUMMARY:🤘 LETZTE WIESE x ://glühweingarten @about blank 🤘
+DESCRIPTION:LETZTE WIESE x ://glühweingarten @about blank\, Calma Sauna\nabout blank\, Markgrafendamm 24c\, 10245 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/604553\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Markgrafendamm 24c\, 10245 Berlin
+URL:https://radar.squat.net/en/node/604553
+END:VEVENT
+END:VCALENDAR

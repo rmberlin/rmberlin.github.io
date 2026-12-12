@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7e2522d3f9@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261212T190000
+DURATION:PT3H
+SUMMARY:🤘 ~ ! Das Café Cralle hat 49. Geburtstag ! ~ 🤘
+DESCRIPTION:Café Cralle\, Hochstädterstr. 10a\, 13347 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/606629\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Hochstädterstr. 10a\, 13347 Berlin
+URL:https://radar.squat.net/en/node/606629
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:02dadc5807@berlingigs.codeberg.page
+DTSTAMP:20261212T120857Z
+DTSTART:20270317T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: DOMINIK HARTZ 🤘
+DESCRIPTION:Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nAUSVERKAUFT\nInfos & Tickets: https://hole-berlin.de/event/2027-03-17-dominik-hartz/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-17-dominik-hartz/
+END:VEVENT
+END:VCALENDAR

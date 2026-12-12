@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bdd228b38a@berlingigs.codeberg.page
+DTSTAMP:20261212T120857Z
+DTSTART:20270403T200000
+DURATION:PT3H
+SUMMARY:🤘 VICTORY 🤘
+DESCRIPTION:Metal · Rock\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-03-victory/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-03-victory/
+END:VEVENT
+END:VCALENDAR

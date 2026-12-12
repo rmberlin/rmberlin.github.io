@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9f1fd7c095@berlingigs.codeberg.page
+DTSTAMP:20261212T120857Z
+DTSTART:20270210T190000
+DURATION:PT3H
+SUMMARY:🤘 VERLEGT: Jugo Ürgens (VERLEGT) 🤘
+DESCRIPTION:Badehaus\, Revaler Str. 99\, 10245 Berlin\nVERLEGT\nInfos & Tickets: https://badehaus-berlin.com/events/jugo-uergens/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/jugo-uergens/
+END:VEVENT
+END:VCALENDAR

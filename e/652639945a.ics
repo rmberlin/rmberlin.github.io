@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:652639945a@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261219T190000
+DURATION:PT3H
+SUMMARY:🤘 Bookhouse Dreams / Alice Gift 🤘
+DESCRIPTION:Bookhouse Dreams\, Alice Gift\nRock · Chanson · Pop\nTRXXXTER\, Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/606241\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Berlin
+URL:https://radar.squat.net/en/node/606241
+END:VEVENT
+END:VCALENDAR

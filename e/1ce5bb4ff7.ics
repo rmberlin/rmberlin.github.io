@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ce5bb4ff7@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261213T170000
+DURATION:PT3H
+SUMMARY:🤘 KneipenQuiz über Hausprojekte - Soli für Brauni53/55 🤘
+DESCRIPTION:Pirata Patata\, Kohlfurter Str. 33\, 10999 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/606395\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Kohlfurter Str. 33\, 10999 Berlin
+URL:https://radar.squat.net/en/node/606395
+END:VEVENT
+END:VCALENDAR

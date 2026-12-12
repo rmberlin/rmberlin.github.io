@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:35f5128b95@berlingigs.codeberg.page
+DTSTAMP:20261212T120857Z
+DTSTART:20270220T190000
+DURATION:PT3H
+SUMMARY:🤘 EYESORES + BERLINER DOOM 🤘
+DESCRIPTION:EYESORES\, BERLINER DOOM\nMetal\nLoge\, Kinzigstraße\, 10247 Berlin\nEintritt: 12\,30 €\nInfos & Tickets: https://www.loge-berlin.org/event-details/eyesores-berliner-doom\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kinzigstraße\, 10247 Berlin
+URL:https://www.loge-berlin.org/event-details/eyesores-berliner-doom
+END:VEVENT
+END:VCALENDAR

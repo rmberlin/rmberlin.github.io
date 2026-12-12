@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0c83b111b@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART;VALUE=DATE:20261230
+SUMMARY:🤘 SHEENA IS - Open Stage Punk Drag Night - hosted by Bleach 🤘
+DESCRIPTION:Punk · Elektro · Disco\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20261230\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261230
+END:VEVENT
+END:VCALENDAR

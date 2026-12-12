@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:450058cf77@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20270115T190000
+DURATION:PT3H
+SUMMARY:🤘 WHERE'S FRANKIE + YETZT 🤘
+DESCRIPTION:WHERE'S FRANKIE\, YETZT\nLoge\, Kinzigstraße\, 10247 Berlin\nEintritt: 12\,30 €\nInfos & Tickets: https://www.loge-berlin.org/event-details/wheres-frankie-yetzt\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kinzigstraße\, 10247 Berlin
+URL:https://www.loge-berlin.org/event-details/wheres-frankie-yetzt
+END:VEVENT
+END:VCALENDAR

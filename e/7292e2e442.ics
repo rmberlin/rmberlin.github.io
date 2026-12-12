@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7292e2e442@berlingigs.codeberg.page
+DTSTAMP:20261212T120856Z
+DTSTART:20261214T190000
+DURATION:PT3H
+SUMMARY:🤘 Soli-Barabend: Zündeln & Musizieren 🤘
+DESCRIPTION:KuBiZ\, Bernkasteler Str. 78\, 13088 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/604672\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Bernkasteler Str. 78\, 13088 Berlin
+URL:https://radar.squat.net/en/node/604672
+END:VEVENT
+END:VCALENDAR

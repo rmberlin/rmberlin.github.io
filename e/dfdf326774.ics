@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dfdf326774@berlingigs.codeberg.page
+DTSTAMP:20261212T120857Z
+DTSTART:20270131T190000
+DURATION:PT3H
+SUMMARY:🤘 Noah Gundersen 🤘
+DESCRIPTION:Noah Gundersen\, Zander Hawley\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/noah-gundersen/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/noah-gundersen/
+END:VEVENT
+END:VCALENDAR
