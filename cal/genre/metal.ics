@@ -1,0 +1,727 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Metal · RMB
+NAME:Metal · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:08f90184f9@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261226T190000
+DURATION:PT3H
+SUMMARY:🤘 20TOKENS - SPECIAL XMAS SHOW 🤘
+DESCRIPTION:Metal\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/20tokens-special-xmas-show/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/20tokens-special-xmas-show/
+END:VEVENT
+BEGIN:VEVENT
+UID:703a74976b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261226T220000
+DURATION:PT3H
+SUMMARY:🤘 Independent Tanzmusik 🤘
+DESCRIPTION:DJ Spy\, DJ Diefeder\nPunk · Metal · Indie · Rock\nDunckerclub\, Dunckerstraße 64\, 10439 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.dunckerclub.de/start.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Dunckerstraße 64\, 10439 Berlin
+URL:https://www.dunckerclub.de/start.html
+END:VEVENT
+BEGIN:VEVENT
+UID:13bef36703@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270102T220000
+DURATION:PT3H
+SUMMARY:🤘 Independent Tanzmusik 🤘
+DESCRIPTION:Punk · Metal · Grunge · Indie\nDunckerclub\, Dunckerstraße 64\, 10439 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.dunckerclub.de/start.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Dunckerstraße 64\, 10439 Berlin
+URL:https://www.dunckerclub.de/start.html
+END:VEVENT
+BEGIN:VEVENT
+UID:222aaef8da@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270106T190000
+DURATION:PT3H
+SUMMARY:🤘 Afsky 🤘
+DESCRIPTION:Metal · Folk · Soul\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:89300f3acd@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270109T200000
+DURATION:PT3H
+SUMMARY:🤘 Death Over Potsdam 🤘
+DESCRIPTION:Crust · Punk · Metal\nArchiv Potsdam\, Leipziger Straße 60\, 14473 Potsdam\nEintritt: Abendkasse\nInfos & Tickets: https://archiv-potsdam.de/events/event/death-over-potsdam/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Leipziger Straße 60\, 14473 Potsdam
+URL:https://archiv-potsdam.de/events/event/death-over-potsdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:c1a0a735c9@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270112T210000
+DURATION:PT3H
+SUMMARY:🤘 Night Slasher 🤘
+DESCRIPTION:Metal\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/607955\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/607955
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad82fd5d6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:🤘 Kolosser / Zweikant 🤘
+DESCRIPTION:Kolosser\, Zweikant\nHardcore · Punk · Metal · Stoner\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270113\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270113
+END:VEVENT
+BEGIN:VEVENT
+UID:f571722f30@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270114
+SUMMARY:🤘 MIGHT / Alphatrip 🤘
+DESCRIPTION:MIGHT\, Alphatrip\nPunk · Metal · Psych · Noise\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270114\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270114
+END:VEVENT
+BEGIN:VEVENT
+UID:5432f357ba@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T180000
+DURATION:PT3H
+SUMMARY:🤘 Metal Workout Vol. 1: How to run in circles 🤘
+DESCRIPTION:Hardcore · Metal\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/metal-workout-vol-1-how-to-run-in-circles/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/metal-workout-vol-1-how-to-run-in-circles/
+END:VEVENT
+BEGIN:VEVENT
+UID:7e1d7edc61@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T235900
+DURATION:PT3H
+SUMMARY:🤘 HEADLESS • The Home of Core\, Nu Metal\, Punk & Alternative 🤘
+DESCRIPTION:Punk · Metal\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-01-16-headless---the-home-of-core--nu-metal--punk---alternative\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-01-16-headless---the-home-of-core--nu-metal--punk---alternative
+END:VEVENT
+BEGIN:VEVENT
+UID:e39f64abe6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270117T200000
+DURATION:PT3H
+SUMMARY:🤘 Blacktoothed 🤘
+DESCRIPTION:Metal\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/blacktoothed-111656473\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/blacktoothed-111656473
+END:VEVENT
+BEGIN:VEVENT
+UID:338f0b47c3@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270122T190000
+DURATION:PT3H
+SUMMARY:🤘 Dramatist + Gebrüder Manns 🤘
+DESCRIPTION:Dramatist\, Gebrüder Manns\nMetal · Hip-Hop\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:bb1bf38ff8@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270122T190000
+DURATION:PT3H
+SUMMARY:🤘 INGESTED 🤘
+DESCRIPTION:Metal\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-01-22-ingested/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-01-22-ingested/
+END:VEVENT
+BEGIN:VEVENT
+UID:2cedc83c5f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270123T190000
+DURATION:PT3H
+SUMMARY:🤘 Hellzel + Crashpad + Tough Mother 🤘
+DESCRIPTION:Hellzel\, Crashpad\, Tough Mother\nMetal · Stoner · Noise · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:804d9d1fb6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270123T213000
+DURATION:PT3H
+SUMMARY:🤘 Ruina / Funeral Damage 🤘
+DESCRIPTION:Ruina\, Funeral Damage\nMetal\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701232130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701232130
+END:VEVENT
+BEGIN:VEVENT
+UID:a3c02affa1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270124T190000
+DURATION:PT3H
+SUMMARY:🤘 Kaery Ann + Julia Witas + Hannah Louve Benedum 🤘
+DESCRIPTION:Kaery Ann\, Julia Witas\, Hannah Louve Benedum\nPost-Punk · Metal · Stoner · Psych\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:bf9f6cc928@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270128T193000
+DURATION:PT3H
+SUMMARY:🤘 CALLEJON 🤘
+DESCRIPTION:Metal\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-01-28-callejon\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-01-28-callejon
+END:VEVENT
+BEGIN:VEVENT
+UID:d3997cadd2@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270130T190000
+DURATION:PT3H
+SUMMARY:🤘 NAPALM DEATH + MISERY INDEX + AUTHOR & PUNISHER 🤘
+DESCRIPTION:NAPALM DEATH\, MISERY INDEX\, AUTHOR & PUNISHER\, HABAK\, PIECE\nGrind · Metal · Industrial · Noise\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-01-30-napalm-death---misery-index---author---punisher\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-01-30-napalm-death---misery-index---author---punisher
+END:VEVENT
+BEGIN:VEVENT
+UID:b21802b997@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270204T200000
+DURATION:PT3H
+SUMMARY:🤘 GRAVE DIGGER 🤘
+DESCRIPTION:Punk · Metal · Rock\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-04-grave-digger/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-04-grave-digger/
+END:VEVENT
+BEGIN:VEVENT
+UID:8b11b41b55@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270204
+SUMMARY:🤘 KULK 🤘
+DESCRIPTION:Metal · Noise · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270204\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270204
+END:VEVENT
+BEGIN:VEVENT
+UID:e81d78a3f0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270205T190000
+DURATION:PT3H
+SUMMARY:🤘 PAIN OF TRUTH 🤘
+DESCRIPTION:PAIN OF TRUTH\, BIG BOY\, HEADBUSSA\nHardcore · Metal · Reggae\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/97727-tickets-pain-of-truth-so36-berlin-am-05-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/97727-tickets-pain-of-truth-so36-berlin-am-05-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:6477a14d1e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270205T190000
+DURATION:PT3H
+SUMMARY:🤘 Light the Blind 🤘
+DESCRIPTION:Metal\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/light-the-blind/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/light-the-blind/
+END:VEVENT
+BEGIN:VEVENT
+UID:ebc45c8f07@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270205T200000
+DURATION:PT3H
+SUMMARY:🤘 Pain of Truth 🤘
+DESCRIPTION:Hardcore · Metal\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/pain-of-truth-111731269\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/pain-of-truth-111731269
+END:VEVENT
+BEGIN:VEVENT
+UID:e6f6c834ad@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270206T193000
+DURATION:PT3H
+SUMMARY:🤘 unpeople 🤘
+DESCRIPTION:Punk · Metal · Rock\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 22 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/unpeople-berlin-urban-spree.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/unpeople-berlin-urban-spree.html
+END:VEVENT
+BEGIN:VEVENT
+UID:7b974c83b2@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270210T200000
+DURATION:PT3H
+SUMMARY:🤘 MOTHICA 🤘
+DESCRIPTION:Metal · Rock · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-10-mothica/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-10-mothica/
+END:VEVENT
+BEGIN:VEVENT
+UID:9c9595d347@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270211T190000
+DURATION:PT3H
+SUMMARY:🤘 Theo Vandenhoff + Body Shop 🤘
+DESCRIPTION:Theo Vandenhoff\, Body Shop\nPost-Punk · Metal · Darkwave · Pop\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: 22\,40 €\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:6ff498db68@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270212T200000
+DURATION:PT3H
+SUMMARY:🤘 LAUREN SANDERSON 🤘
+DESCRIPTION:Metal · Rock · Soul · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-12-lauren-sanderson/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-12-lauren-sanderson/
+END:VEVENT
+BEGIN:VEVENT
+UID:68a7640af0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270213T190000
+DURATION:PT3H
+SUMMARY:🤘 Vox Ira + Prohibited 🤘
+DESCRIPTION:Vox Ira\, Prohibited\nMetal\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/vox-ira-prohibited/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/vox-ira-prohibited/
+END:VEVENT
+BEGIN:VEVENT
+UID:c7ddd6a2b1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270216T190000
+DURATION:PT3H
+SUMMARY:🤘 SIGNS OF THE SWARM 🤘
+DESCRIPTION:Metal · Rock · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-16-signs-of-the-swarm/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-16-signs-of-the-swarm/
+END:VEVENT
+BEGIN:VEVENT
+UID:8e3d32339f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270218T190000
+DURATION:PT3H
+SUMMARY:🤘 Ch'ahom + Supports 🤘
+DESCRIPTION:Ch'ahom\, Supports\nMetal\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 21\,65 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/chahom-supports.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/chahom-supports.html
+END:VEVENT
+BEGIN:VEVENT
+UID:d4db34037b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270218
+SUMMARY:🤘 The Klittens / Matching Outfits 🤘
+DESCRIPTION:The Klittens\, Matching Outfits\nPost-Punk · Punk · Metal · Indie\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270218\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270218
+END:VEVENT
+BEGIN:VEVENT
+UID:5735619723@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270219T193000
+DURATION:PT3H
+SUMMARY:🤘 DRACONIAN 🤘
+DESCRIPTION:DRACONIAN\, SATURNUS\, ANN MY GUARD\nMetal\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-19-draconian\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-19-draconian
+END:VEVENT
+BEGIN:VEVENT
+UID:b96833861d@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270220T190000
+DURATION:PT3H
+SUMMARY:🤘 Turmion Kätilöt 🤘
+DESCRIPTION:Metal · Industrial\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/turmion-kaetiloet-111692764\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/turmion-kaetiloet-111692764
+END:VEVENT
+BEGIN:VEVENT
+UID:35f5128b95@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270220T190000
+DURATION:PT3H
+SUMMARY:🤘 EYESORES + BERLINER DOOM 🤘
+DESCRIPTION:EYESORES\, BERLINER DOOM\nMetal\nLoge\, Kinzigstraße\, 10247 Berlin\nEintritt: 12\,30 €\nInfos & Tickets: https://www.loge-berlin.org/event-details/eyesores-berliner-doom\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kinzigstraße\, 10247 Berlin
+URL:https://www.loge-berlin.org/event-details/eyesores-berliner-doom
+END:VEVENT
+BEGIN:VEVENT
+UID:5fd8563c17@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270220
+SUMMARY:🤘 HERBST IN PEKING / TJ WHITE RABBIT 🤘
+DESCRIPTION:HERBST IN PEKING\, TJ WHITE RABBIT\nPost-Punk · Punk · Metal · Psych\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270220\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270220
+END:VEVENT
+BEGIN:VEVENT
+UID:082ce8fed6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270223T190000
+DURATION:PT3H
+SUMMARY:🤘 Sidus + Ausklang + D'CO 🤘
+DESCRIPTION:Sidus\, Ausklang\, D'CO\nMetal · Psych\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:7b0d32ef97@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270223T200000
+DURATION:PT3H
+SUMMARY:🤘 SLEEPING WITH SIRENS 🤘
+DESCRIPTION:SLEEPING WITH SIRENS\, ARM'S LENGHT\, LIKE ROSES\nHardcore · Punk · Metal · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-02-23-sleeping-with-sirens\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-02-23-sleeping-with-sirens
+END:VEVENT
+BEGIN:VEVENT
+UID:154f67f777@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270225T190000
+DURATION:PT3H
+SUMMARY:🤘 Doodseskader 🤘
+DESCRIPTION:Metal · Hip-Hop\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:3048083c0b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270226T190000
+DURATION:PT3H
+SUMMARY:🤘 PEELINGFLESH 🤘
+DESCRIPTION:Metal\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-26-peelingflesh/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-26-peelingflesh/
+END:VEVENT
+BEGIN:VEVENT
+UID:f94c2345a7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270305T183000
+DURATION:PT3H
+SUMMARY:🤘 CARCASS + ROTTEN SOUND 🤘
+DESCRIPTION:CARCASS\, ROTTEN SOUND\, BAT\nGrind · Metal\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-03-05-carcass---rotten-sound\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-03-05-carcass---rotten-sound
+END:VEVENT
+BEGIN:VEVENT
+UID:fe9253c3bb@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270310T194500
+DURATION:PT3H
+SUMMARY:🤘 HAMMER KING 🤘
+DESCRIPTION:Metal\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-10-hammer-king\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-10-hammer-king
+END:VEVENT
+BEGIN:VEVENT
+UID:6d267c6160@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270311T200000
+DURATION:PT3H
+SUMMARY:🤘 D’ESPAIRSRAY 🤘
+DESCRIPTION:Metal · Industrial · Rock\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-11-despairsray/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-11-despairsray/
+END:VEVENT
+BEGIN:VEVENT
+UID:7616601cd9@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270318T193000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: Our Mirage 🤘
+DESCRIPTION:Metal\nHole44\, Hermannstraße 146\, 12051 Berlin\nAUSVERKAUFT\nInfos & Tickets: https://hole-berlin.de/event/2027-03-18-our-mirage/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-18-our-mirage/
+END:VEVENT
+BEGIN:VEVENT
+UID:43b59ebae8@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270319T200000
+DURATION:PT3H
+SUMMARY:🤘 ACCVUSED 🤘
+DESCRIPTION:Metal\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/accvused-111698417\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/accvused-111698417
+END:VEVENT
+BEGIN:VEVENT
+UID:075c15f8a0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270320T200000
+DURATION:PT3H
+SUMMARY:🤘 April Art 🤘
+DESCRIPTION:Punk · Metal · Rock · Elektro\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-20-april-art/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-20-april-art/
+END:VEVENT
+BEGIN:VEVENT
+UID:7d1e2d70c5@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270324T190000
+DURATION:PT3H
+SUMMARY:🤘 Karonte 🤘
+DESCRIPTION:Metal\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: frei\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:3c5f83a8cd@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270325T200000
+DURATION:PT3H
+SUMMARY:🤘 Fallujah 🤘
+DESCRIPTION:Metal\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/fallujah-111726334\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/fallujah-111726334
+END:VEVENT
+BEGIN:VEVENT
+UID:bdd228b38a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270403T200000
+DURATION:PT3H
+SUMMARY:🤘 VICTORY 🤘
+DESCRIPTION:Metal · Rock\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-03-victory/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-03-victory/
+END:VEVENT
+BEGIN:VEVENT
+UID:0b4ee16383@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270407T180000
+DURATION:PT3H
+SUMMARY:🤘 Beyond Creation 🤘
+DESCRIPTION:Metal\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-07-beyond-creation/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-07-beyond-creation/
+END:VEVENT
+BEGIN:VEVENT
+UID:24fe69c195@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270413T200000
+DURATION:PT3H
+SUMMARY:🤘 HAGANE 🤘
+DESCRIPTION:Metal\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-13-hagane\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-13-hagane
+END:VEVENT
+BEGIN:VEVENT
+UID:967a56028c@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270413T200000
+DURATION:PT3H
+SUMMARY:🤘 GHØSTKID 🤘
+DESCRIPTION:Metal · Industrial · Darkwave · Psych\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-13-ghostkid/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-13-ghostkid/
+END:VEVENT
+BEGIN:VEVENT
+UID:dfe411513c@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270414T190000
+DURATION:PT3H
+SUMMARY:🤘 June McDoom 🤘
+DESCRIPTION:Metal\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 22 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/june-mcdoom-berlin-%E2%80%A2-urban-spree.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/june-mcdoom-berlin-%E2%80%A2-urban-spree.html
+END:VEVENT
+BEGIN:VEVENT
+UID:c1c0f7886d@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270416T180000
+DURATION:PT3H
+SUMMARY:🤘 REVOCATION 🤘
+DESCRIPTION:REVOCATION\, DEFEATED SANITY\, GOROD\, CARNOSUS\nMetal\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 37\,40 €\nInfos & Tickets: https://www.so36.com/produkte/98367-tickets-revocation-so36-berlin-am-16-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/98367-tickets-revocation-so36-berlin-am-16-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:5d23296ad9@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270422T190000
+DURATION:PT3H
+SUMMARY:🤘 KINGDOM OF GIANTS 🤘
+DESCRIPTION:Punk · Metal · Darkwave · Elektro\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-22-kingdom-of-giants/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-22-kingdom-of-giants/
+END:VEVENT
+BEGIN:VEVENT
+UID:f392c21c2c@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270430T193000
+DURATION:PT3H
+SUMMARY:🤘 BREAKDOWN OF SANITY 🤘
+DESCRIPTION:Hardcore · Metal\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-30-breakdown-of-sanity/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-30-breakdown-of-sanity/
+END:VEVENT
+BEGIN:VEVENT
+UID:258f98fe7c@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270512T200000
+DURATION:PT3H
+SUMMARY:🤘 TEXTURES 🤘
+DESCRIPTION:Metal\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-12-textures\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-12-textures
+END:VEVENT
+BEGIN:VEVENT
+UID:4c9d384eb6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270516T200000
+DURATION:PT3H
+SUMMARY:🤘 DRAGGED INTO SUNLIGHT 🤘
+DESCRIPTION:DRAGGED INTO SUNLIGHT\, Mizmor\, This Gift is a Curse\nMetal · Ambient\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 39\,90 €\nInfos & Tickets: https://www.so36.com/produkte/102970-tickets-dragged-into-sunlight-so36-berlin-am-16-05-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/102970-tickets-dragged-into-sunlight-so36-berlin-am-16-05-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:45459d0cfe@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270527T200000
+DURATION:PT3H
+SUMMARY:🤘 TRUCKFIGHTERS 🤘
+DESCRIPTION:Metal · Stoner · Psych · Rock\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/103738-tickets-truckfighters-so36-berlin-am-27-05-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103738-tickets-truckfighters-so36-berlin-am-27-05-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:b7c708750d@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271021T200000
+DURATION:PT3H
+SUMMARY:🤘 GRAILKNIGHTS 🤘
+DESCRIPTION:Metal\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-10-21-grailknights\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-10-21-grailknights
+END:VEVENT
+BEGIN:VEVENT
+UID:a222cf0eaf@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271110T190000
+DURATION:PT3H
+SUMMARY:🤘 SEPTIC FLESH + OLD MAN´S CHILD 🤘
+DESCRIPTION:SEPTIC FLESH\, OLD MAN´S CHILD\, HELLRIPPER\nMetal\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-11-10-septic-flesh---old-man-s-child\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-11-10-septic-flesh---old-man-s-child
+END:VEVENT
+END:VCALENDAR

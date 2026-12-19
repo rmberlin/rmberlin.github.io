@@ -1,0 +1,120 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Sama32 · RMB
+NAME:Sama32 · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:56515b531a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T200000
+DURATION:PT3H
+SUMMARY:🤘 Last Konzert im Freiraum $@#@riterviertel 🤘
+DESCRIPTION:Last Konzert im Freiraum $@#@riterviertel\, Last\, Dauer Durst\, Leberschaden\, Asozial Zugezogen\nPunk\nSama32\, Samariterstr. 32\, 10247 Berlin\nEintritt: Spende\nInfos & Tickets: https://radar.squat.net/en/node/597053\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Samariterstr. 32\, 10247 Berlin
+URL:https://radar.squat.net/en/node/597053
+END:VEVENT
+BEGIN:VEVENT
+UID:47746027af@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270115T200000
+DURATION:PT3H
+SUMMARY:🤘 Karaoke-Party im Freiraum $@#@riterviertel 🤘
+DESCRIPTION:Sama32\, Samariterstr. 32\, 10247 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/597063\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Event
+LOCATION:Samariterstr. 32\, 10247 Berlin
+URL:https://radar.squat.net/en/node/597063
+END:VEVENT
+BEGIN:VEVENT
+UID:8751bc0d99@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270219T200000
+DURATION:PT3H
+SUMMARY:🤘 Karaoke-Party im Freiraum $@#@riterviertel 🤘
+DESCRIPTION:Sama32\, Samariterstr. 32\, 10247 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/597064\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Event
+LOCATION:Samariterstr. 32\, 10247 Berlin
+URL:https://radar.squat.net/en/node/597064
+END:VEVENT
+BEGIN:VEVENT
+UID:80912758c3@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270319T200000
+DURATION:PT3H
+SUMMARY:🤘 Karaoke-Party im Freiraum $@#@riterviertel 🤘
+DESCRIPTION:Sama32\, Samariterstr. 32\, 10247 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/597065\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Event
+LOCATION:Samariterstr. 32\, 10247 Berlin
+URL:https://radar.squat.net/en/node/597065
+END:VEVENT
+BEGIN:VEVENT
+UID:1aa1ea3708@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270416T200000
+DURATION:PT3H
+SUMMARY:🤘 Karaoke-Party im Freiraum $@#@riterviertel 🤘
+DESCRIPTION:Sama32\, Samariterstr. 32\, 10247 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/597066\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Event
+LOCATION:Samariterstr. 32\, 10247 Berlin
+URL:https://radar.squat.net/en/node/597066
+END:VEVENT
+BEGIN:VEVENT
+UID:d19de5a27a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270521T200000
+DURATION:PT3H
+SUMMARY:🤘 Karaoke-Party im Freiraum $@#@riterviertel 🤘
+DESCRIPTION:Sama32\, Samariterstr. 32\, 10247 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/597067\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Event
+LOCATION:Samariterstr. 32\, 10247 Berlin
+URL:https://radar.squat.net/en/node/597067
+END:VEVENT
+BEGIN:VEVENT
+UID:bac26932a1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270618T200000
+DURATION:PT3H
+SUMMARY:🤘 Karaoke-Party im Freiraum $@#@riterviertel 🤘
+DESCRIPTION:Sama32\, Samariterstr. 32\, 10247 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/597068\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Event
+LOCATION:Samariterstr. 32\, 10247 Berlin
+URL:https://radar.squat.net/en/node/597068
+END:VEVENT
+BEGIN:VEVENT
+UID:13fd9f7e5b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270716T200000
+DURATION:PT3H
+SUMMARY:🤘 Karaoke-Party im Freiraum $@#@riterviertel 🤘
+DESCRIPTION:Sama32\, Samariterstr. 32\, 10247 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/597069\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Event
+LOCATION:Samariterstr. 32\, 10247 Berlin
+URL:https://radar.squat.net/en/node/597069
+END:VEVENT
+BEGIN:VEVENT
+UID:78785505fd@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270820T200000
+DURATION:PT3H
+SUMMARY:🤘 Karaoke-Party im Freiraum $@#@riterviertel 🤘
+DESCRIPTION:Sama32\, Samariterstr. 32\, 10247 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/597070\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Event
+LOCATION:Samariterstr. 32\, 10247 Berlin
+URL:https://radar.squat.net/en/node/597070
+END:VEVENT
+END:VCALENDAR

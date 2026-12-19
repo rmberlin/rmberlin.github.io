@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Emo · RMB
+NAME:Emo · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:44216954ef@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261222T190000
+DURATION:PT3H
+SUMMARY:🤘 Poledance / Milo030 🤘
+DESCRIPTION:Poledance\, Milo030\nEmo · Punk · Rock · Singer-Songwriter\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20261222\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261222
+END:VEVENT
+BEGIN:VEVENT
+UID:a14ac9e33d@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270104
+SUMMARY:🤘 Slowraw / Lucy Francesca Dron 🤘
+DESCRIPTION:Slowraw\, Lucy Francesca Dron\nPost-Punk · Emo · Punk · Shoegaze\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270104\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270104
+END:VEVENT
+BEGIN:VEVENT
+UID:ca528be6ac@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270115T203000
+DURATION:PT3H
+SUMMARY:🤘 Konzert: Krycek\, Bluthuf\, Nerf\, Peitsche 🤘
+DESCRIPTION:Konzert: Krycek\, Bluthuf\, Nerf\, Peitsche\, Bluthuf\, Krycek\, Nerf\, Peitsche\nHardcore · Emo · Punk · Disco\nTRXXXTER\, Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/607958\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Berlin
+URL:https://radar.squat.net/en/node/607958
+END:VEVENT
+BEGIN:VEVENT
+UID:cdabb156fd@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270216T190000
+DURATION:PT3H
+SUMMARY:🤘 Prince Daddy & The Hyena 🤘
+DESCRIPTION:Emo · Punk · Indie · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:4035329a64@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270219T200000
+DURATION:PT3H
+SUMMARY:🤘 HUDSON FREEMAN 🤘
+DESCRIPTION:Emo · Shoegaze · Grunge · Folk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-19-hudson-freeman/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-19-hudson-freeman/
+END:VEVENT
+BEGIN:VEVENT
+UID:268c91a9b5@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270307T200000
+DURATION:PT3H
+SUMMARY:🤘 Dead Butterflies 🤘
+DESCRIPTION:Emo · Elektro\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/dead-butterflies-111664555\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/dead-butterflies-111664555
+END:VEVENT
+BEGIN:VEVENT
+UID:a5534686a8@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270419T200000
+DURATION:PT3H
+SUMMARY:🤘 JACK KAYS AND HIS BAND 🤘
+DESCRIPTION:Emo · Punk · Indie · Singer-Songwriter\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-19-jack-kays-and-his-band/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-19-jack-kays-and-his-band/
+END:VEVENT
+END:VCALENDAR

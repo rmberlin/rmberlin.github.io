@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Chanson · RMB
+NAME:Chanson · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:652639945a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T190000
+DURATION:PT3H
+SUMMARY:🤘 Bookhouse Dreams / Alice Gift 🤘
+DESCRIPTION:Bookhouse Dreams\, Alice Gift\nRock · Chanson · Pop\nTRXXXTER\, Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/606241\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Berlin
+URL:https://radar.squat.net/en/node/606241
+END:VEVENT
+BEGIN:VEVENT
+UID:caea0175ae@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270130T213000
+DURATION:PT3H
+SUMMARY:🤘 BudZillus / Grütze & Brei 🤘
+DESCRIPTION:BudZillus\, Grütze & Brei\nPunk · Chanson · Elektro\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701302130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701302130
+END:VEVENT
+END:VCALENDAR

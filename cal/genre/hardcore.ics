@@ -1,0 +1,308 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Hardcore · RMB
+NAME:Hardcore · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f2eb0c7a99@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T190000
+DURATION:PT3H
+SUMMARY:🤘 ANGRY KIDS / DOPE END 🤘
+DESCRIPTION:ANGRY KIDS\, DOPE END\nHardcore · Punk\nK19 Café\, Kreutzigerstr. 19\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/603963\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kreutzigerstr. 19\, 10247 Berlin
+URL:https://radar.squat.net/en/node/603963
+END:VEVENT
+BEGIN:VEVENT
+UID:d5d57b4533@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T200000
+DURATION:PT3H
+SUMMARY:🤘 Solikonzert für die ULM5 🤘
+DESCRIPTION:Solikonzert für die ULM5\, Infrarot\, Schlechte Zeiten Schlechte Zeiten\, Johny Übersee\nHardcore · Punk\nBRUNO\, Berlin\nEintritt: Spende\nInfos & Tickets: https://radar.squat.net/en/event/berlin/bruno-ist-dagegen/2026-12-19/solikonzert-fur-die-ulm5\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Berlin
+URL:https://radar.squat.net/en/event/berlin/bruno-ist-dagegen/2026-12-19/solikonzert-fur-die-ulm5
+END:VEVENT
+BEGIN:VEVENT
+UID:df7c8d70a0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261226T190000
+DURATION:PT3H
+SUMMARY:🤘 Solikonzert Hardcore & Punk 🤘
+DESCRIPTION:Solikonzert Hardcore & Punk\, BITTER JEAN\, HABGIER\nHardcore · Punk\nK19 Café\, Kreutzigerstr. 19\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/606784\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kreutzigerstr. 19\, 10247 Berlin
+URL:https://radar.squat.net/en/node/606784
+END:VEVENT
+BEGIN:VEVENT
+UID:96ab54e72e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270102T213000
+DURATION:PT3H
+SUMMARY:🤘 Leistungsträger / Krise 🤘
+DESCRIPTION:Leistungsträger\, Krise\nHardcore · Punk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701022130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701022130
+END:VEVENT
+BEGIN:VEVENT
+UID:7e1813f3f8@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:🤘 Slow Mass / Outlander 🤘
+DESCRIPTION:Slow Mass\, Outlander\nHardcore · Grind · Indie · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270111\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270111
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad82fd5d6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:🤘 Kolosser / Zweikant 🤘
+DESCRIPTION:Kolosser\, Zweikant\nHardcore · Punk · Metal · Stoner\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270113\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270113
+END:VEVENT
+BEGIN:VEVENT
+UID:ca528be6ac@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270115T203000
+DURATION:PT3H
+SUMMARY:🤘 Konzert: Krycek\, Bluthuf\, Nerf\, Peitsche 🤘
+DESCRIPTION:Konzert: Krycek\, Bluthuf\, Nerf\, Peitsche\, Bluthuf\, Krycek\, Nerf\, Peitsche\nHardcore · Emo · Punk · Disco\nTRXXXTER\, Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/607958\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Berlin
+URL:https://radar.squat.net/en/node/607958
+END:VEVENT
+BEGIN:VEVENT
+UID:5432f357ba@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T180000
+DURATION:PT3H
+SUMMARY:🤘 Metal Workout Vol. 1: How to run in circles 🤘
+DESCRIPTION:Hardcore · Metal\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/metal-workout-vol-1-how-to-run-in-circles/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/metal-workout-vol-1-how-to-run-in-circles/
+END:VEVENT
+BEGIN:VEVENT
+UID:7e95957585@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T190000
+DURATION:PT3H
+SUMMARY:🤘 Kohti Tuhoa + Koridor + Urin + Industry 🤘
+DESCRIPTION:Kohti Tuhoa\, Koridor\, Urin\, Industry\nPost-Punk · Hardcore · Punk\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:c5e870bd1f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T213000
+DURATION:PT3H
+SUMMARY:🤘 Wojczech aus Rostock / Struggle manifesto aus Poznan / Alison Walks aus Berlin 🤘
+DESCRIPTION:Wojczech aus Rostock\, Struggle manifesto aus Poznan\, Alison Walks aus Berlin\, Wojczeck\, Struggle Manifesto\nHardcore · Grind · Punk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701162130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701162130
+END:VEVENT
+BEGIN:VEVENT
+UID:e81d78a3f0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270205T190000
+DURATION:PT3H
+SUMMARY:🤘 PAIN OF TRUTH 🤘
+DESCRIPTION:PAIN OF TRUTH\, BIG BOY\, HEADBUSSA\nHardcore · Metal · Reggae\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/97727-tickets-pain-of-truth-so36-berlin-am-05-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/97727-tickets-pain-of-truth-so36-berlin-am-05-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:ebc45c8f07@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270205T200000
+DURATION:PT3H
+SUMMARY:🤘 Pain of Truth 🤘
+DESCRIPTION:Hardcore · Metal\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/pain-of-truth-111731269\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/pain-of-truth-111731269
+END:VEVENT
+BEGIN:VEVENT
+UID:87055a7fd2@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270206
+SUMMARY:🤘 Litbarski 🤘
+DESCRIPTION:Hardcore · Punk · Indie\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270206\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270206
+END:VEVENT
+BEGIN:VEVENT
+UID:c9aab392bf@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270209T190000
+DURATION:PT3H
+SUMMARY:🤘 Tramhaus 🤘
+DESCRIPTION:Hardcore · Punk · Shoegaze · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f08cf328cb@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270218T200000
+DURATION:PT3H
+SUMMARY:🤘 SAMIAM 🤘
+DESCRIPTION:SAMIAM\, FRAGILE\nHardcore · Punk · Rock · Pop\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/101731-tickets-samiam-so36-berlin-am-18-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/101731-tickets-samiam-so36-berlin-am-18-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:7b0d32ef97@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270223T200000
+DURATION:PT3H
+SUMMARY:🤘 SLEEPING WITH SIRENS 🤘
+DESCRIPTION:SLEEPING WITH SIRENS\, ARM'S LENGHT\, LIKE ROSES\nHardcore · Punk · Metal · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-02-23-sleeping-with-sirens\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-02-23-sleeping-with-sirens
+END:VEVENT
+BEGIN:VEVENT
+UID:e162a360f1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270302T200000
+DURATION:PT3H
+SUMMARY:🤘 PISS 🤘
+DESCRIPTION:Hardcore · Punk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-02-piss/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-02-piss/
+END:VEVENT
+BEGIN:VEVENT
+UID:766ae0f23f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270305T200000
+DURATION:PT3H
+SUMMARY:🤘 PUNKROCK EXPLOSION VOL. 5 🤘
+DESCRIPTION:Hardcore · Oi! · Punk · Folk\nArchiv Potsdam\, Leipziger Straße 60\, 14473 Potsdam\nEintritt: Abendkasse\nInfos & Tickets: https://archiv-potsdam.de/events/event/punkrock-explosion-vol-5/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Leipziger Straße 60\, 14473 Potsdam
+URL:https://archiv-potsdam.de/events/event/punkrock-explosion-vol-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:0a7089ebac@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270311
+SUMMARY:🤘 Death By Horse 🤘
+DESCRIPTION:Hardcore · Punk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270311\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270311
+END:VEVENT
+BEGIN:VEVENT
+UID:cbee687bfb@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270414T190000
+DURATION:PT3H
+SUMMARY:🤘 Venerea / Dankeschatz 🤘
+DESCRIPTION:Venerea\, Dankeschatz\nHardcore · Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:4b20e96928@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270418T200000
+DURATION:PT3H
+SUMMARY:🤘 HOT WATER MUSIC 🤘
+DESCRIPTION:Hardcore · Punk · Rock\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 46\,95 €\nInfos & Tickets: https://www.so36.com/produkte/101426-tickets-hot-water-music-so36-berlin-am-18-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/101426-tickets-hot-water-music-so36-berlin-am-18-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:d465b8841e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270430T190000
+DURATION:PT3H
+SUMMARY:🤘 Sociedad Armada / Scarves & Fire 🤘
+DESCRIPTION:Sociedad Armada\, Scarves & Fire\nHardcore · Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:f392c21c2c@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270430T193000
+DURATION:PT3H
+SUMMARY:🤘 BREAKDOWN OF SANITY 🤘
+DESCRIPTION:Hardcore · Metal\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-30-breakdown-of-sanity/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-30-breakdown-of-sanity/
+END:VEVENT
+BEGIN:VEVENT
+UID:3a93f79e89@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270917T200000
+DURATION:PT3H
+SUMMARY:🤘 THE CHATS 🤘
+DESCRIPTION:Hardcore · Punk · Garage · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-09-17-the-chats\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-09-17-the-chats
+END:VEVENT
+BEGIN:VEVENT
+UID:cb753ee789@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271022T190000
+DURATION:PT3H
+SUMMARY:🤘 FEMALE-FRONTED IS NOT A GENRE 6 🤘
+DESCRIPTION:Hardcore · Punk\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 22\,40 €\nInfos & Tickets: https://www.so36.com/produkte/103170-tickets-female-fronted-is-not-a-genre-6-so36-berlin-am-22-10-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103170-tickets-female-fronted-is-not-a-genre-6-so36-berlin-am-22-10-2027
+END:VEVENT
+END:VCALENDAR

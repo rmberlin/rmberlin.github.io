@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:766ae0f23f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270305T200000
+DURATION:PT3H
+SUMMARY:🤘 PUNKROCK EXPLOSION VOL. 5 🤘
+DESCRIPTION:Hardcore · Oi! · Punk · Folk\nArchiv Potsdam\, Leipziger Straße 60\, 14473 Potsdam\nEintritt: Abendkasse\nInfos & Tickets: https://archiv-potsdam.de/events/event/punkrock-explosion-vol-5/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Leipziger Straße 60\, 14473 Potsdam
+URL:https://archiv-potsdam.de/events/event/punkrock-explosion-vol-5/
+END:VEVENT
+END:VCALENDAR

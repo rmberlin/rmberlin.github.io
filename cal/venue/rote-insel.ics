@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Rote Insel · RMB
+NAME:Rote Insel · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:37212c86ce@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T190000
+DURATION:PT3H
+SUMMARY:🤘 Soli Concert 🤘
+DESCRIPTION:Folk · Country · Pop · Hip-Hop\nRote Insel\, Mansteinstr. 10\, near S1 / U7 Yorckstrasse\, Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/event/berlin/rote-insel/2026-12-19/soli-concert\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Mansteinstr. 10\, near S1 / U7 Yorckstrasse\, Berlin
+URL:https://radar.squat.net/en/event/berlin/rote-insel/2026-12-19/soli-concert
+END:VEVENT
+END:VCALENDAR

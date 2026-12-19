@@ -1,0 +1,432 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Cassiopeia · RMB
+NAME:Cassiopeia · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:1d1318e013@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T220000
+DURATION:PT3H
+SUMMARY:🤘 IRRENHOUSE BY NINA 🤘
+DESCRIPTION:Pop · Elektro\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/irrenhouse-by-nina-111637373\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/irrenhouse-by-nina-111637373
+END:VEVENT
+BEGIN:VEVENT
+UID:1c913500ae@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261226T220000
+DURATION:PT3H
+SUMMARY:🤘 Stay Wild Party 🤘
+DESCRIPTION:Pop\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/stay-wild-party-111730335\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/stay-wild-party-111730335
+END:VEVENT
+BEGIN:VEVENT
+UID:d629839a60@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261227T220000
+DURATION:PT3H
+SUMMARY:🤘 Tomorrow is Heartbreak Party 🤘
+DESCRIPTION:Indie · Rock\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/tomorrow-is-heartbreak-party-111693349\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/tomorrow-is-heartbreak-party-111693349
+END:VEVENT
+BEGIN:VEVENT
+UID:66a22f4934@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261228T220000
+DURATION:PT3H
+SUMMARY:🤘 I'm Still Standing Party 🤘
+DESCRIPTION:Cassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/i-m-still-standing-party-111704236\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/i-m-still-standing-party-111704236
+END:VEVENT
+BEGIN:VEVENT
+UID:d333957a21@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261229T230000
+DURATION:PT3H
+SUMMARY:🤘 Super Tuesday 🤘
+DESCRIPTION:Hip-Hop · Disco\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/super-tuesday-111693344\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/super-tuesday-111693344
+END:VEVENT
+BEGIN:VEVENT
+UID:310b83ce3a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261230T220000
+DURATION:PT3H
+SUMMARY:🤘 Indie.FM Party 🤘
+DESCRIPTION:Indie · Pop\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/indie-fm-party-111693345\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/indie-fm-party-111693345
+END:VEVENT
+BEGIN:VEVENT
+UID:19d666e80a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261231T220000
+DURATION:PT3H
+SUMMARY:🤘 NYE PARTY 🤘
+DESCRIPTION:Indie · Rock · Pop · Hip-Hop\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/nye-party-111637375\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/nye-party-111637375
+END:VEVENT
+BEGIN:VEVENT
+UID:bef0161b65@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270101T220000
+DURATION:PT3H
+SUMMARY:🤘 I Can't Stop Dancing Party 🤘
+DESCRIPTION:Pop\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/i-can-t-stop-dancing-party-111687986\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/i-can-t-stop-dancing-party-111687986
+END:VEVENT
+BEGIN:VEVENT
+UID:69b5c025e9@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270102T220000
+DURATION:PT3H
+SUMMARY:🤘 DTB Maximum Rock Night mit Musseldog 🤘
+DESCRIPTION:Indie · Rock\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/dtb-maximum-rock-night-mit-musseldog-111687980\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/dtb-maximum-rock-night-mit-musseldog-111687980
+END:VEVENT
+BEGIN:VEVENT
+UID:3c5fa96baa@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270108T230000
+DURATION:PT3H
+SUMMARY:🤘 INDIE CLUB BERLIN 🤘
+DESCRIPTION:Indie · Pop\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/indie-club-berlin-111687987\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/indie-club-berlin-111687987
+END:VEVENT
+BEGIN:VEVENT
+UID:ebf51b8dd6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270109T220000
+DURATION:PT3H
+SUMMARY:🤘 Dirty Dancing Party 🤘
+DESCRIPTION:Cassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/dirty-dancing-party-111687981\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/dirty-dancing-party-111687981
+END:VEVENT
+BEGIN:VEVENT
+UID:e39f64abe6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270117T200000
+DURATION:PT3H
+SUMMARY:🤘 Blacktoothed 🤘
+DESCRIPTION:Metal\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/blacktoothed-111656473\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/blacktoothed-111656473
+END:VEVENT
+BEGIN:VEVENT
+UID:07cbaaac5a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270122T230000
+DURATION:PT3H
+SUMMARY:🤘 Forever Young Party 🤘
+DESCRIPTION:Rock\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/forever-young-party-111719952\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/forever-young-party-111719952
+END:VEVENT
+BEGIN:VEVENT
+UID:ebc45c8f07@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270205T200000
+DURATION:PT3H
+SUMMARY:🤘 Pain of Truth 🤘
+DESCRIPTION:Hardcore · Metal\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/pain-of-truth-111731269\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/pain-of-truth-111731269
+END:VEVENT
+BEGIN:VEVENT
+UID:4d64f3ed2f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270211T200000
+DURATION:PT3H
+SUMMARY:🤘 BSK. 🤘
+DESCRIPTION:Punk\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/bsk-111651972\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/bsk-111651972
+END:VEVENT
+BEGIN:VEVENT
+UID:c2c08ec7ed@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270218T200000
+DURATION:PT3H
+SUMMARY:🤘 Brighter Death Now 🤘
+DESCRIPTION:Darkwave\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/brighter-death-now-111696289\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/brighter-death-now-111696289
+END:VEVENT
+BEGIN:VEVENT
+UID:b96833861d@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270220T190000
+DURATION:PT3H
+SUMMARY:🤘 Turmion Kätilöt 🤘
+DESCRIPTION:Metal · Industrial\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/turmion-kaetiloet-111692764\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/turmion-kaetiloet-111692764
+END:VEVENT
+BEGIN:VEVENT
+UID:b6d25d945f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270220T220000
+DURATION:PT3H
+SUMMARY:🤘 Super Schwarzes Berlin 🤘
+DESCRIPTION:Darkwave\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/super-schwarzes-berlin-111719956\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/super-schwarzes-berlin-111719956
+END:VEVENT
+BEGIN:VEVENT
+UID:65e63bda11@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270225T200000
+DURATION:PT3H
+SUMMARY:🤘 Matze Rossi & Band 🤘
+DESCRIPTION:Cassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/matze-rossi-band-111664365\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/matze-rossi-band-111664365
+END:VEVENT
+BEGIN:VEVENT
+UID:4cee833405@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270226T200000
+DURATION:PT3H
+SUMMARY:🤘 Union 1850 & Lupus & Lucky L 🤘
+DESCRIPTION:Hip-Hop\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/union-1850-lupus-lucky-l-111651509\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/union-1850-lupus-lucky-l-111651509
+END:VEVENT
+BEGIN:VEVENT
+UID:268c91a9b5@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270307T200000
+DURATION:PT3H
+SUMMARY:🤘 Dead Butterflies 🤘
+DESCRIPTION:Emo · Elektro\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/dead-butterflies-111664555\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/dead-butterflies-111664555
+END:VEVENT
+BEGIN:VEVENT
+UID:0da2a52a0f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270312T200000
+DURATION:PT3H
+SUMMARY:🤘 Inwiefern 🤘
+DESCRIPTION:Punk\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/inwiefern-111692841\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/inwiefern-111692841
+END:VEVENT
+BEGIN:VEVENT
+UID:63cf8cae91@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270315T200000
+DURATION:PT3H
+SUMMARY:🤘 Hex Girlfriend 🤘
+DESCRIPTION:Rock\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/hex-girlfriend-111707371\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/hex-girlfriend-111707371
+END:VEVENT
+BEGIN:VEVENT
+UID:43b59ebae8@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270319T200000
+DURATION:PT3H
+SUMMARY:🤘 ACCVUSED 🤘
+DESCRIPTION:Metal\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/accvused-111698417\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/accvused-111698417
+END:VEVENT
+BEGIN:VEVENT
+UID:64614129d0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270321T200000
+DURATION:PT3H
+SUMMARY:🤘 TWOCOLORS 🤘
+DESCRIPTION:Elektro\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/twocolors-111662355\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/twocolors-111662355
+END:VEVENT
+BEGIN:VEVENT
+UID:3c5f83a8cd@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270325T200000
+DURATION:PT3H
+SUMMARY:🤘 Fallujah 🤘
+DESCRIPTION:Metal\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/fallujah-111726334\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/fallujah-111726334
+END:VEVENT
+BEGIN:VEVENT
+UID:2465ee667e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270410T200000
+DURATION:PT3H
+SUMMARY:🤘 I Hate Elephants Sitting On Children 🤘
+DESCRIPTION:Cassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/i-hate-elephants-sitting-on-children-111728270\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/i-hate-elephants-sitting-on-children-111728270
+END:VEVENT
+BEGIN:VEVENT
+UID:53c7924dd3@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270413T200000
+DURATION:PT3H
+SUMMARY:🤘 TEMMIS 🤘
+DESCRIPTION:Post-Punk\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/temmis-111695145\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/temmis-111695145
+END:VEVENT
+BEGIN:VEVENT
+UID:31a343e3b5@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270415T200000
+DURATION:PT3H
+SUMMARY:🤘 The good the bad and the zugly 🤘
+DESCRIPTION:Punk · Rock\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/the-good-the-bad-and-the-zugly-111644102\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/the-good-the-bad-and-the-zugly-111644102
+END:VEVENT
+BEGIN:VEVENT
+UID:88b5ba6637@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270417T200000
+DURATION:PT3H
+SUMMARY:🤘 Do Nothing 🤘
+DESCRIPTION:Indie\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/do-nothing-111709805\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/do-nothing-111709805
+END:VEVENT
+BEGIN:VEVENT
+UID:7a746f56c1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270423T200000
+DURATION:PT3H
+SUMMARY:🤘 Haggefugg 🤘
+DESCRIPTION:Rock · Folk\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/haggefugg-111656484\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/haggefugg-111656484
+END:VEVENT
+BEGIN:VEVENT
+UID:1c852ee283@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270509T200000
+DURATION:PT3H
+SUMMARY:🤘 Delta Sleep 🤘
+DESCRIPTION:Indie\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/delta-sleep-111714888\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/delta-sleep-111714888
+END:VEVENT
+BEGIN:VEVENT
+UID:9e01160812@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270524T200000
+DURATION:PT3H
+SUMMARY:🤘 SAVINGS & PæRISH 🤘
+DESCRIPTION:Pop\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/savings-p-rish-111703410\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/savings-p-rish-111703410
+END:VEVENT
+BEGIN:VEVENT
+UID:b74eb4cf87@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270529T200000
+DURATION:PT3H
+SUMMARY:🤘 Klangstabil + Bakterielle Infektion 🤘
+DESCRIPTION:Klangstabil\, Bakterielle Infektion\nElektro\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/klangstabil-bakterielle-infektion-111686985\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/klangstabil-bakterielle-infektion-111686985
+END:VEVENT
+BEGIN:VEVENT
+UID:bf4141fd32@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271112T200000
+DURATION:PT3H
+SUMMARY:🤘 Maximilian 86 🤘
+DESCRIPTION:Cassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/maximilian-86-111733876\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/maximilian-86-111733876
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,167 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Reggae · RMB
+NAME:Reggae · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:bb09c69787@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T190000
+DURATION:PT3H
+SUMMARY:🤘 The Special Guests feat. Willie Ocean 🤘
+DESCRIPTION:Ska · Reggae\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20261219\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261219
+END:VEVENT
+BEGIN:VEVENT
+UID:97f128447d@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261221T190000
+DURATION:PT3H
+SUMMARY:🤘 Eddy Breaks - Darkest Days 🤘
+DESCRIPTION:Punk · Elektro · Ambient · Reggae\nDrugstore\, Buchberger Str. 6\, 10365 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/607831\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Buchberger Str. 6\, 10365 Berlin
+URL:https://radar.squat.net/en/node/607831
+END:VEVENT
+BEGIN:VEVENT
+UID:c17cbca2db@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261226T233000
+DURATION:PT3H
+SUMMARY:🤘 PERREO GALACTIKO 🤘
+DESCRIPTION:Funk · Reggae\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/perreo-galactiko-6/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/perreo-galactiko-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:af82b92d55@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270101T010000
+DURATION:PT3H
+SUMMARY:🤘 ATR 31.12 FIESTA FIN DE AÑO | NYE 🤘
+DESCRIPTION:Weltmusik · Reggae\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/atr-31-12-fiesta-fin-de-ano-nye/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/atr-31-12-fiesta-fin-de-ano-nye/
+END:VEVENT
+BEGIN:VEVENT
+UID:5f6331cfaf@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270102T220000
+DURATION:PT3H
+SUMMARY:🤘 Roots Corner 🤘
+DESCRIPTION:Reggae\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/11192/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/11192/
+END:VEVENT
+BEGIN:VEVENT
+UID:36ddb385c6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270109T200000
+DURATION:PT3H
+SUMMARY:🤘 Ska Konzert: Buster Beat 🤘
+DESCRIPTION:Ska · Punk · Reggae\nArcanoa\, Am Tempelhofer Berg 8\, 10965 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/604284\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Am Tempelhofer Berg 8\, 10965 Berlin
+URL:https://radar.squat.net/en/node/604284
+END:VEVENT
+BEGIN:VEVENT
+UID:077301dd8c@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270123T233000
+DURATION:PT3H
+SUMMARY:🤘 Heads Up High 🤘
+DESCRIPTION:Reggae\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/heads-up-high-11/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/heads-up-high-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:9579e524ca@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:🤘 Euroteuro / Uzimoto 🤘
+DESCRIPTION:Euroteuro\, Uzimoto\nPost-Punk · Punk · Pop · Reggae\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270127\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270127
+END:VEVENT
+BEGIN:VEVENT
+UID:e81d78a3f0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270205T190000
+DURATION:PT3H
+SUMMARY:🤘 PAIN OF TRUTH 🤘
+DESCRIPTION:PAIN OF TRUTH\, BIG BOY\, HEADBUSSA\nHardcore · Metal · Reggae\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/97727-tickets-pain-of-truth-so36-berlin-am-05-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/97727-tickets-pain-of-truth-so36-berlin-am-05-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:6534c6bbe9@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270213T200000
+DURATION:PT3H
+SUMMARY:🤘 EEK A MOUSE 🤘
+DESCRIPTION:Indie · Rock · Reggae\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2026-12-18-eek-a-mouse-1\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2026-12-18-eek-a-mouse-1
+END:VEVENT
+BEGIN:VEVENT
+UID:cb4f3fb6d4@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270219T233000
+DURATION:PT3H
+SUMMARY:🤘 ¡Wepa! Bunny 🤘
+DESCRIPTION:Hip-Hop · Reggae\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/wepa-bunny-2/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/wepa-bunny-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:664fce53c1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270319T200000
+DURATION:PT3H
+SUMMARY:🤘 JAYA THE CAT 🤘
+DESCRIPTION:JAYA THE CAT\, Special Guest\nSka · Punk · Rock · Reggae\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 35\,90 €\nInfos & Tickets: https://www.so36.com/produkte/100951-tickets-jaya-the-cat-so36-berlin-am-19-03-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/100951-tickets-jaya-the-cat-so36-berlin-am-19-03-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:209e287d9d@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270618T200000
+DURATION:PT3H
+SUMMARY:🤘 CHE SUDAKA 🤘
+DESCRIPTION:CHE SUDAKA\, Special Guests\nSka · Punk · Weltmusik · Reggae\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 32\,50 €\nInfos & Tickets: https://www.so36.com/produkte/104531-tickets-che-sudaka-so36-berlin-am-18-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104531-tickets-che-sudaka-so36-berlin-am-18-06-2027
+END:VEVENT
+END:VCALENDAR

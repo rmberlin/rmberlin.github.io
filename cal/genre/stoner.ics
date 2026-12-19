@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Stoner · RMB
+NAME:Stoner · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ca97c5a3fc@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270109T190000
+DURATION:PT3H
+SUMMARY:🤘 Dustown Fest 🤘
+DESCRIPTION:Stoner · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad82fd5d6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:🤘 Kolosser / Zweikant 🤘
+DESCRIPTION:Kolosser\, Zweikant\nHardcore · Punk · Metal · Stoner\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270113\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270113
+END:VEVENT
+BEGIN:VEVENT
+UID:2cedc83c5f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270123T190000
+DURATION:PT3H
+SUMMARY:🤘 Hellzel + Crashpad + Tough Mother 🤘
+DESCRIPTION:Hellzel\, Crashpad\, Tough Mother\nMetal · Stoner · Noise · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a3c02affa1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270124T190000
+DURATION:PT3H
+SUMMARY:🤘 Kaery Ann + Julia Witas + Hannah Louve Benedum 🤘
+DESCRIPTION:Kaery Ann\, Julia Witas\, Hannah Louve Benedum\nPost-Punk · Metal · Stoner · Psych\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e7bbfe68aa@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270126
+SUMMARY:🤘 Yur mum 🤘
+DESCRIPTION:Stoner · Psych · Rock · Experimental\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270126\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270126
+END:VEVENT
+BEGIN:VEVENT
+UID:c95e479465@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270206T190000
+DURATION:PT3H
+SUMMARY:🤘 Dope Purple 🤘
+DESCRIPTION:Punk · Stoner · Psych · Noise\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:4d36da7a31@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270213T190000
+DURATION:PT3H
+SUMMARY:🤘 Skyjoggers 🤘
+DESCRIPTION:Stoner · Rock · Experimental\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:45459d0cfe@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270527T200000
+DURATION:PT3H
+SUMMARY:🤘 TRUCKFIGHTERS 🤘
+DESCRIPTION:Metal · Stoner · Psych · Rock\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/103738-tickets-truckfighters-so36-berlin-am-27-05-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103738-tickets-truckfighters-so36-berlin-am-27-05-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:48db1d44c0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270611T190000
+DURATION:PT3H
+SUMMARY:🤘 Mondo Generator / Gorelem 🤘
+DESCRIPTION:Mondo Generator\, Gorelem\nStoner · Noise · Rock\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:a5d52244a5@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270615T200000
+DURATION:PT3H
+SUMMARY:🤘 FU MANCHU 🤘
+DESCRIPTION:Stoner · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-06-15-fu-manchu\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-06-15-fu-manchu
+END:VEVENT
+END:VCALENDAR

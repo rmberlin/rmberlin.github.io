@@ -1,0 +1,1743 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Punk · RMB
+NAME:Punk · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:d5285dbb36@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T190000
+DURATION:PT3H
+SUMMARY:🤘 TOXPACK 🤘
+DESCRIPTION:TOXPACK\, Very Special Guests\nOi! · Punk · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2026-12-19-toxpack\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2026-12-19-toxpack
+END:VEVENT
+BEGIN:VEVENT
+UID:c93bef1161@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T190000
+DURATION:PT3H
+SUMMARY:🤘 D*B*S 🤘
+DESCRIPTION:Punk · Garage\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f2eb0c7a99@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T190000
+DURATION:PT3H
+SUMMARY:🤘 ANGRY KIDS / DOPE END 🤘
+DESCRIPTION:ANGRY KIDS\, DOPE END\nHardcore · Punk\nK19 Café\, Kreutzigerstr. 19\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/603963\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kreutzigerstr. 19\, 10247 Berlin
+URL:https://radar.squat.net/en/node/603963
+END:VEVENT
+BEGIN:VEVENT
+UID:56515b531a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T200000
+DURATION:PT3H
+SUMMARY:🤘 Last Konzert im Freiraum $@#@riterviertel 🤘
+DESCRIPTION:Last Konzert im Freiraum $@#@riterviertel\, Last\, Dauer Durst\, Leberschaden\, Asozial Zugezogen\nPunk\nSama32\, Samariterstr. 32\, 10247 Berlin\nEintritt: Spende\nInfos & Tickets: https://radar.squat.net/en/node/597053\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Samariterstr. 32\, 10247 Berlin
+URL:https://radar.squat.net/en/node/597053
+END:VEVENT
+BEGIN:VEVENT
+UID:d5d57b4533@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T200000
+DURATION:PT3H
+SUMMARY:🤘 Solikonzert für die ULM5 🤘
+DESCRIPTION:Solikonzert für die ULM5\, Infrarot\, Schlechte Zeiten Schlechte Zeiten\, Johny Übersee\nHardcore · Punk\nBRUNO\, Berlin\nEintritt: Spende\nInfos & Tickets: https://radar.squat.net/en/event/berlin/bruno-ist-dagegen/2026-12-19/solikonzert-fur-die-ulm5\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Berlin
+URL:https://radar.squat.net/en/event/berlin/bruno-ist-dagegen/2026-12-19/solikonzert-fur-die-ulm5
+END:VEVENT
+BEGIN:VEVENT
+UID:350cc2685e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T213000
+DURATION:PT3H
+SUMMARY:🤘 Oferta Especial / Knattertones 🤘
+DESCRIPTION:Oferta Especial\, Knattertones\nSka · Punk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202612192130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202612192130
+END:VEVENT
+BEGIN:VEVENT
+UID:97f128447d@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261221T190000
+DURATION:PT3H
+SUMMARY:🤘 Eddy Breaks - Darkest Days 🤘
+DESCRIPTION:Punk · Elektro · Ambient · Reggae\nDrugstore\, Buchberger Str. 6\, 10365 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/607831\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Buchberger Str. 6\, 10365 Berlin
+URL:https://radar.squat.net/en/node/607831
+END:VEVENT
+BEGIN:VEVENT
+UID:44216954ef@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261222T190000
+DURATION:PT3H
+SUMMARY:🤘 Poledance / Milo030 🤘
+DESCRIPTION:Poledance\, Milo030\nEmo · Punk · Rock · Singer-Songwriter\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20261222\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261222
+END:VEVENT
+BEGIN:VEVENT
+UID:cd6d139e7c@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261224T220000
+DURATION:PT3H
+SUMMARY:🤘 DANCE UNTIL YOU DROP X-MAS SPECIAL 🤘
+DESCRIPTION:Punk\nClash\, Gneisenaustr. 2a\, 10961 Berlin\nEintritt: 5 €\nInfos & Tickets: https://clash-berlin.de/#events\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Gneisenaustr. 2a\, 10961 Berlin
+URL:https://clash-berlin.de/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:283e15fb41@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261224T220000
+DURATION:PT3H
+SUMMARY:🤘 DANCE UNTIL YOU DROP X-MAS SPECIAL 🤘
+DESCRIPTION:Punk\nMehringhof\, Gneisenaustr. 2a\, 10961 Berlin\nEintritt: 5 €\nInfos & Tickets: https://radar.squat.net/en/node/605208\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Gneisenaustr. 2a\, 10961 Berlin
+URL:https://radar.squat.net/en/node/605208
+END:VEVENT
+BEGIN:VEVENT
+UID:af6af94b36@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261225T190000
+DURATION:PT3H
+SUMMARY:🤘 Klinge Komplex / Carmel Zoum 🤘
+DESCRIPTION:Klinge Komplex\, Carmel Zoum\nPunk · Hip-Hop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20261225\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261225
+END:VEVENT
+BEGIN:VEVENT
+UID:df7c8d70a0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261226T190000
+DURATION:PT3H
+SUMMARY:🤘 Solikonzert Hardcore & Punk 🤘
+DESCRIPTION:Solikonzert Hardcore & Punk\, BITTER JEAN\, HABGIER\nHardcore · Punk\nK19 Café\, Kreutzigerstr. 19\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/606784\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kreutzigerstr. 19\, 10247 Berlin
+URL:https://radar.squat.net/en/node/606784
+END:VEVENT
+BEGIN:VEVENT
+UID:703a74976b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261226T220000
+DURATION:PT3H
+SUMMARY:🤘 Independent Tanzmusik 🤘
+DESCRIPTION:DJ Spy\, DJ Diefeder\nPunk · Metal · Indie · Rock\nDunckerclub\, Dunckerstraße 64\, 10439 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.dunckerclub.de/start.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Dunckerstraße 64\, 10439 Berlin
+URL:https://www.dunckerclub.de/start.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ba974fd2c1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20261226
+SUMMARY:🤘 Menstruationsmassaker / Krankenschwester 🤘
+DESCRIPTION:Menstruationsmassaker\, Krankenschwester\nPunk · Psych · Indie · Soul\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20261226\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261226
+END:VEVENT
+BEGIN:VEVENT
+UID:f87f2b6600@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261228T183000
+DURATION:PT3H
+SUMMARY:🤘 Alltagsdasein / Soko-M / Imbiß 🤘
+DESCRIPTION:Alltagsdasein\, Soko-M\, Imbiß\nPunk · Pop\nCafe Köpenick\, Seelenbinderstr. 54\, 12555 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/604937\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Seelenbinderstr. 54\, 12555 Berlin
+URL:https://radar.squat.net/en/node/604937
+END:VEVENT
+BEGIN:VEVENT
+UID:72d1988eaf@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261228T190000
+DURATION:PT3H
+SUMMARY:🤘 Sempf / Bistro 11 🤘
+DESCRIPTION:Sempf\, Bistro 11\nPunk · Garage · Indie · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20261228\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261228
+END:VEVENT
+BEGIN:VEVENT
+UID:696702e6e7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261229T183000
+DURATION:PT3H
+SUMMARY:🤘 B-Aspärger / Pet the Cat / Cruor Hilla 🤘
+DESCRIPTION:B-Aspärger\, Pet the Cat\, Cruor Hilla\nPunk · Hip-Hop\nCafe Köpenick\, Seelenbinderstr. 54\, 12555 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/604938\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Seelenbinderstr. 54\, 12555 Berlin
+URL:https://radar.squat.net/en/node/604938
+END:VEVENT
+BEGIN:VEVENT
+UID:6a22b16484@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261229T200000
+DURATION:PT3H
+SUMMARY:🤘 RUMMELSNUFF 🤘
+DESCRIPTION:RUMMELSNUFF\, Sachsen-Anhalt Rechtsaußen: Ein antifaschistisches Podium\nPunk · Elektro\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: ab 23\,50 €\nInfos & Tickets: https://www.so36.com/produkte/97069-tickets-rummelsnuff-so36-berlin-am-29-12-2026\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/97069-tickets-rummelsnuff-so36-berlin-am-29-12-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:9ed3ca0454@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261229T200000
+DURATION:PT3H
+SUMMARY:🤘 EXTRABREIT 🤘
+DESCRIPTION:Punk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2026-12-29-extrabreit/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2026-12-29-extrabreit/
+END:VEVENT
+BEGIN:VEVENT
+UID:9b94e639a5@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261230T190000
+DURATION:PT3H
+SUMMARY:🤘 She-Male Trouble / Angora Club 🤘
+DESCRIPTION:She-Male Trouble\, Angora Club\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:e0c83b111b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20261230
+SUMMARY:🤘 SHEENA IS - Open Stage Punk Drag Night - hosted by Bleach 🤘
+DESCRIPTION:Punk · Elektro · Disco\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20261230\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261230
+END:VEVENT
+BEGIN:VEVENT
+UID:f0e2934e87@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261231T190000
+DURATION:PT3H
+SUMMARY:🤘 Third Lung / Big Gainer 🤘
+DESCRIPTION:Third Lung\, Big Gainer\, Milemarker\nPunk · Shoegaze · Noise · Funk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Spende\nInfos & Tickets: https://schokoladen-mitte.de/#e20261231\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261231
+END:VEVENT
+BEGIN:VEVENT
+UID:5d907465d1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261231T190000
+DURATION:PT3H
+SUMMARY:🤘 Klingonz / Evil Devil / Church Of Confidence 🤘
+DESCRIPTION:Klingonz\, Evil Devil\, Church Of Confidence\nPunk · Psych\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:96ab54e72e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270102T213000
+DURATION:PT3H
+SUMMARY:🤘 Leistungsträger / Krise 🤘
+DESCRIPTION:Leistungsträger\, Krise\nHardcore · Punk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701022130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701022130
+END:VEVENT
+BEGIN:VEVENT
+UID:13bef36703@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270102T220000
+DURATION:PT3H
+SUMMARY:🤘 Independent Tanzmusik 🤘
+DESCRIPTION:Punk · Metal · Grunge · Indie\nDunckerclub\, Dunckerstraße 64\, 10439 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.dunckerclub.de/start.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Dunckerstraße 64\, 10439 Berlin
+URL:https://www.dunckerclub.de/start.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a14ac9e33d@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270104
+SUMMARY:🤘 Slowraw / Lucy Francesca Dron 🤘
+DESCRIPTION:Slowraw\, Lucy Francesca Dron\nPost-Punk · Emo · Punk · Shoegaze\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270104\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270104
+END:VEVENT
+BEGIN:VEVENT
+UID:ae81fed4a0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:🤘 Death Party / Bikinizone 🤘
+DESCRIPTION:Death Party\, Bikinizone\nPunk · Garage · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270107\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270107
+END:VEVENT
+BEGIN:VEVENT
+UID:60981e880c@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270108T190000
+DURATION:PT3H
+SUMMARY:🤘 Veto / Barking Spiders 🤘
+DESCRIPTION:Veto\, Barking Spiders\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:16ff0797e7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270108T210000
+DURATION:PT3H
+SUMMARY:🤘 DIE VERLIERER 🤘
+DESCRIPTION:DIE VERLIERER\, Tense\, Dear Omen\, Aftershow mit DJ Teenage Depression\nPost-Punk · Punk · Garage\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 23 €\nInfos & Tickets: https://www.so36.com/produkte/99367-tickets-die-verlierer-so36-berlin-am-08-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/99367-tickets-die-verlierer-so36-berlin-am-08-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:b48e862c39@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270108T213000
+DURATION:PT3H
+SUMMARY:🤘 Pornobalken / Bei Bedarf 🤘
+DESCRIPTION:Pornobalken\, Bei Bedarf\nPunk · Rock\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701082130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701082130
+END:VEVENT
+BEGIN:VEVENT
+UID:18a342eda0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270109T190000
+DURATION:PT3H
+SUMMARY:🤘 Springless / Uncle Dave 🤘
+DESCRIPTION:Springless\, Uncle Dave\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:4c58050e64@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270109T190000
+DURATION:PT3H
+SUMMARY:🤘 Doppelkonzert 🤘
+DESCRIPTION:Punk\nRegenbogenfabrik\, Lausitzer Str. 21a\, 10999 Berlin\nEintritt: Spende\nInfos & Tickets: https://radar.squat.net/en/node/607725\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Lausitzer Str. 21a\, 10999 Berlin
+URL:https://radar.squat.net/en/node/607725
+END:VEVENT
+BEGIN:VEVENT
+UID:89300f3acd@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270109T200000
+DURATION:PT3H
+SUMMARY:🤘 Death Over Potsdam 🤘
+DESCRIPTION:Crust · Punk · Metal\nArchiv Potsdam\, Leipziger Straße 60\, 14473 Potsdam\nEintritt: Abendkasse\nInfos & Tickets: https://archiv-potsdam.de/events/event/death-over-potsdam/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Leipziger Straße 60\, 14473 Potsdam
+URL:https://archiv-potsdam.de/events/event/death-over-potsdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:36ddb385c6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270109T200000
+DURATION:PT3H
+SUMMARY:🤘 Ska Konzert: Buster Beat 🤘
+DESCRIPTION:Ska · Punk · Reggae\nArcanoa\, Am Tempelhofer Berg 8\, 10965 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/604284\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Am Tempelhofer Berg 8\, 10965 Berlin
+URL:https://radar.squat.net/en/node/604284
+END:VEVENT
+BEGIN:VEVENT
+UID:3ad0913683@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270109T213000
+DURATION:PT3H
+SUMMARY:🤘 Klavier Punk Abend / Leonore Lilja / The B-Sides Gang / Nicki Smirnoff 🤘
+DESCRIPTION:Klavier Punk Abend\, Leonore Lilja\, The B-Sides Gang\, Nicki Smirnoff\, Niki Smirnoff\nPunk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701092130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701092130
+END:VEVENT
+BEGIN:VEVENT
+UID:8f97b31547@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270109
+SUMMARY:🤘 Rat Hole / Not The Ones 🤘
+DESCRIPTION:Rat Hole\, Not The Ones\nPost-Punk · Punk · Noise · Indie\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270109\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270109
+END:VEVENT
+BEGIN:VEVENT
+UID:f947c10aa6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270110T190000
+DURATION:PT3H
+SUMMARY:🤘 Lelee 🤘
+DESCRIPTION:Post-Punk · Punk · Indie · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2c6e8eca00@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270113T210000
+DURATION:PT3H
+SUMMARY:🤘 Die dunkle Seite der Discokugel 🤘
+DESCRIPTION:Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: frei\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad82fd5d6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:🤘 Kolosser / Zweikant 🤘
+DESCRIPTION:Kolosser\, Zweikant\nHardcore · Punk · Metal · Stoner\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270113\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270113
+END:VEVENT
+BEGIN:VEVENT
+UID:f571722f30@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270114
+SUMMARY:🤘 MIGHT / Alphatrip 🤘
+DESCRIPTION:MIGHT\, Alphatrip\nPunk · Metal · Psych · Noise\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270114\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270114
+END:VEVENT
+BEGIN:VEVENT
+UID:b7498c1686@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270115T190000
+DURATION:PT3H
+SUMMARY:🤘 Eight Piece Box / Pornscars 🤘
+DESCRIPTION:Eight Piece Box\, Pornscars\nPunk · Garage · Rock\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:dc297f1f8e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270115T190000
+DURATION:PT3H
+SUMMARY:🤘 Lost in Transition + Blowjobs Are Real Jobs + Kostenfalle + Schwund 🤘
+DESCRIPTION:Lost in Transition\, Blowjobs Are Real Jobs\, Kostenfalle\, Schwund\nPunk\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ca528be6ac@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270115T203000
+DURATION:PT3H
+SUMMARY:🤘 Konzert: Krycek\, Bluthuf\, Nerf\, Peitsche 🤘
+DESCRIPTION:Konzert: Krycek\, Bluthuf\, Nerf\, Peitsche\, Bluthuf\, Krycek\, Nerf\, Peitsche\nHardcore · Emo · Punk · Disco\nTRXXXTER\, Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/607958\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Berlin
+URL:https://radar.squat.net/en/node/607958
+END:VEVENT
+BEGIN:VEVENT
+UID:d46be754ff@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270115T213000
+DURATION:PT3H
+SUMMARY:🤘 Gruftschlampen / Rosa Beton 🤘
+DESCRIPTION:Gruftschlampen\, Rosa Beton\nPunk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701152130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701152130
+END:VEVENT
+BEGIN:VEVENT
+UID:b7d16c7293@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T190000
+DURATION:PT3H
+SUMMARY:🤘 The Zipheads / The Infamous Rob Raw Combo 🤘
+DESCRIPTION:The Zipheads\, The Infamous Rob Raw Combo\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:7e95957585@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T190000
+DURATION:PT3H
+SUMMARY:🤘 Kohti Tuhoa + Koridor + Urin + Industry 🤘
+DESCRIPTION:Kohti Tuhoa\, Koridor\, Urin\, Industry\nPost-Punk · Hardcore · Punk\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:160d013a00@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T193000
+DURATION:PT3H
+SUMMARY:🤘 sog. ANARCHISTISCHE MUSIKWIRTSCHAFT 🤘
+DESCRIPTION:sog. ANARCHISTISCHE MUSIKWIRTSCHAFT\, GRÜNATEN\nPunk · Rock · Weltmusik · Funk\nABC Hirschgarten\, Hirschgartenstr. 14\, 12555 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/604615\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hirschgartenstr. 14\, 12555 Berlin
+URL:https://radar.squat.net/en/node/604615
+END:VEVENT
+BEGIN:VEVENT
+UID:56dd6d6c48@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T200000
+DURATION:PT3H
+SUMMARY:🤘 Destroy Preussisch Disneyland 🤘
+DESCRIPTION:Oi! · Punk\nArchiv Potsdam\, Leipziger Straße 60\, 14473 Potsdam\nEintritt: Abendkasse\nInfos & Tickets: https://archiv-potsdam.de/events/event/destroy-preussisch-disneyland/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Leipziger Straße 60\, 14473 Potsdam
+URL:https://archiv-potsdam.de/events/event/destroy-preussisch-disneyland/
+END:VEVENT
+BEGIN:VEVENT
+UID:c5e870bd1f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T213000
+DURATION:PT3H
+SUMMARY:🤘 Wojczech aus Rostock / Struggle manifesto aus Poznan / Alison Walks aus Berlin 🤘
+DESCRIPTION:Wojczech aus Rostock\, Struggle manifesto aus Poznan\, Alison Walks aus Berlin\, Wojczeck\, Struggle Manifesto\nHardcore · Grind · Punk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701162130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701162130
+END:VEVENT
+BEGIN:VEVENT
+UID:7e1d7edc61@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T235900
+DURATION:PT3H
+SUMMARY:🤘 HEADLESS • The Home of Core\, Nu Metal\, Punk & Alternative 🤘
+DESCRIPTION:Punk · Metal\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-01-16-headless---the-home-of-core--nu-metal--punk---alternative\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-01-16-headless---the-home-of-core--nu-metal--punk---alternative
+END:VEVENT
+BEGIN:VEVENT
+UID:b2c79bfe69@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270116
+SUMMARY:🤘 Angelika Express / Power Müsli of Death 🤘
+DESCRIPTION:Angelika Express\, Power Müsli of Death\nPunk · Psych · Indie · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270116\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270116
+END:VEVENT
+BEGIN:VEVENT
+UID:fbcbfc3e11@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270121
+SUMMARY:🤘 AKa Rinde (Akustik JazzPunk\, Berlin) + tba 🤘
+DESCRIPTION:AKa Rinde (Akustik JazzPunk\, Berlin)\, tba\nPunk · Rock · Jazz\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270121\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270121
+END:VEVENT
+BEGIN:VEVENT
+UID:3466007753@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270122T190000
+DURATION:PT3H
+SUMMARY:🤘 Void Queen / Nize 🤘
+DESCRIPTION:Void Queen\, Nize\nPunk · Rock · Pop\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:7588e9c0d9@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270122T213000
+DURATION:PT3H
+SUMMARY:🤘 A Pony Named Olga / The Trainwrecks 🤘
+DESCRIPTION:A Pony Named Olga\, The Trainwrecks\nPunk · Garage · Rock · Blues\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701222130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701222130
+END:VEVENT
+BEGIN:VEVENT
+UID:9579e524ca@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:🤘 Euroteuro / Uzimoto 🤘
+DESCRIPTION:Euroteuro\, Uzimoto\nPost-Punk · Punk · Pop · Reggae\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270127\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270127
+END:VEVENT
+BEGIN:VEVENT
+UID:8b3b5c632e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270129T200000
+DURATION:PT3H
+SUMMARY:🤘 KILLERPILZE 🤘
+DESCRIPTION:Punk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-01-29-killerpilze/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-01-29-killerpilze/
+END:VEVENT
+BEGIN:VEVENT
+UID:35ae67ee14@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270129T213000
+DURATION:PT3H
+SUMMARY:🤘 OMIXLI / Tooth and Nail / The Unmarked 🤘
+DESCRIPTION:OMIXLI\, Tooth and Nail\, The Unmarked\nPunk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701292130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701292130
+END:VEVENT
+BEGIN:VEVENT
+UID:d4461d34b7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:🤘 Emperor X 🤘
+DESCRIPTION:Post-Punk · Punk · Psych · Noise\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270129\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270129
+END:VEVENT
+BEGIN:VEVENT
+UID:caea0175ae@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270130T213000
+DURATION:PT3H
+SUMMARY:🤘 BudZillus / Grütze & Brei 🤘
+DESCRIPTION:BudZillus\, Grütze & Brei\nPunk · Chanson · Elektro\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701302130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701302130
+END:VEVENT
+BEGIN:VEVENT
+UID:2480ccb3ec@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270203T190000
+DURATION:PT3H
+SUMMARY:🤘 Gallus 🤘
+DESCRIPTION:Punk · Indie\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f66df9d2d2@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270204T190000
+DURATION:PT3H
+SUMMARY:🤘 Blush Always 🤘
+DESCRIPTION:Punk · Indie · Pop\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:b21802b997@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270204T200000
+DURATION:PT3H
+SUMMARY:🤘 GRAVE DIGGER 🤘
+DESCRIPTION:Punk · Metal · Rock\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-04-grave-digger/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-04-grave-digger/
+END:VEVENT
+BEGIN:VEVENT
+UID:45baf8d8a6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270205T190000
+DURATION:PT3H
+SUMMARY:🤘 Vicious Victorious / Not Your Mother 🤘
+DESCRIPTION:Vicious Victorious\, Not Your Mother\nPunk · Rock\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:dc496dd97a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270205T200000
+DURATION:PT3H
+SUMMARY:🤘 Dina Summer 🤘
+DESCRIPTION:Post-Punk · Punk · Darkwave · Indie\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-05-dina-summer/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-05-dina-summer/
+END:VEVENT
+BEGIN:VEVENT
+UID:31e8cc688b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270205
+SUMMARY:🤘 Snake Wine 🤘
+DESCRIPTION:Punk · Garage · Rock · Country\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270205\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270205
+END:VEVENT
+BEGIN:VEVENT
+UID:76cf194865@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270206T190000
+DURATION:PT3H
+SUMMARY:🤘 HERE WE ARE - BRIGADE LOCO 🤘
+DESCRIPTION:HERE WE ARE - BRIGADE LOCO\, CRIM\, BULL BRIGADE\, AÑUBE\, STREETWISE\nPunk\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 28 €\nInfos & Tickets: https://www.so36.com/produkte/97728-tickets-here-we-are-brigade-loco-so36-berlin-am-06-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/97728-tickets-here-we-are-brigade-loco-so36-berlin-am-06-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:c95e479465@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270206T190000
+DURATION:PT3H
+SUMMARY:🤘 Dope Purple 🤘
+DESCRIPTION:Punk · Stoner · Psych · Noise\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e6f6c834ad@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270206T193000
+DURATION:PT3H
+SUMMARY:🤘 unpeople 🤘
+DESCRIPTION:Punk · Metal · Rock\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 22 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/unpeople-berlin-urban-spree.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/unpeople-berlin-urban-spree.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f73e6b4f20@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270206T200000
+DURATION:PT3H
+SUMMARY:🤘 FAKE NAMES 🤘
+DESCRIPTION:Punk\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-06-fake-names\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-06-fake-names
+END:VEVENT
+BEGIN:VEVENT
+UID:87055a7fd2@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270206
+SUMMARY:🤘 Litbarski 🤘
+DESCRIPTION:Hardcore · Punk · Indie\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270206\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270206
+END:VEVENT
+BEGIN:VEVENT
+UID:b7fc947a92@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270208
+SUMMARY:🤘 Venin Carmin 🤘
+DESCRIPTION:Punk · Darkwave · Grunge · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270208\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270208
+END:VEVENT
+BEGIN:VEVENT
+UID:c9aab392bf@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270209T190000
+DURATION:PT3H
+SUMMARY:🤘 Tramhaus 🤘
+DESCRIPTION:Hardcore · Punk · Shoegaze · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:00ef65ebb7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270210
+SUMMARY:🤘 Daniel Benyamin 🤘
+DESCRIPTION:Punk · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270210\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270210
+END:VEVENT
+BEGIN:VEVENT
+UID:4d64f3ed2f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270211T200000
+DURATION:PT3H
+SUMMARY:🤘 BSK. 🤘
+DESCRIPTION:Punk\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/bsk-111651972\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/bsk-111651972
+END:VEVENT
+BEGIN:VEVENT
+UID:7922e8c38b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270213T170000
+DURATION:PT3H
+SUMMARY:🤘 MONSTERS OF PUNK 🤘
+DESCRIPTION:MONSTERS OF PUNK\, DEZERTER\, SHELL SHOCKED\, MANEGE FREI\nPunk\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-02-13-monsters-of-punk-vol--2\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-02-13-monsters-of-punk-vol--2
+END:VEVENT
+BEGIN:VEVENT
+UID:9267df7148@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270213T190000
+DURATION:PT3H
+SUMMARY:🤘 WHAT / The Resets / Sprung Ins Leere 🤘
+DESCRIPTION:WHAT\, The Resets\, Sprung Ins Leere\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:a6185ad1a6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:🤘 GLUT 'BURN' Tour 2027 + Die Schlüppis 🤘
+DESCRIPTION:GLUT 'BURN' Tour 2027\, Die Schlüppis\nPunk · Elektro\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270215\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270215
+END:VEVENT
+BEGIN:VEVENT
+UID:cdabb156fd@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270216T190000
+DURATION:PT3H
+SUMMARY:🤘 Prince Daddy & The Hyena 🤘
+DESCRIPTION:Emo · Punk · Indie · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:09f4b3e5b0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270217T210000
+DURATION:PT3H
+SUMMARY:🤘 Franziskas Erben 🤘
+DESCRIPTION:Punk · Pop\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: frei\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:380ef585ac@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270217
+SUMMARY:🤘 Alien Chicks / Bellevue Blood 🤘
+DESCRIPTION:Alien Chicks\, Bellevue Blood\nPost-Punk · Punk · Indie · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270217\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270217
+END:VEVENT
+BEGIN:VEVENT
+UID:f08cf328cb@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270218T200000
+DURATION:PT3H
+SUMMARY:🤘 SAMIAM 🤘
+DESCRIPTION:SAMIAM\, FRAGILE\nHardcore · Punk · Rock · Pop\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/101731-tickets-samiam-so36-berlin-am-18-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/101731-tickets-samiam-so36-berlin-am-18-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:d4db34037b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270218
+SUMMARY:🤘 The Klittens / Matching Outfits 🤘
+DESCRIPTION:The Klittens\, Matching Outfits\nPost-Punk · Punk · Metal · Indie\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270218\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270218
+END:VEVENT
+BEGIN:VEVENT
+UID:1db195c992@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270219T190000
+DURATION:PT3H
+SUMMARY:🤘 Farveblind + Cevil 🤘
+DESCRIPTION:Farveblind\, Cevil\nPunk · Industrial · Elektro\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cbe752c73d@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270219T200000
+DURATION:PT3H
+SUMMARY:🤘 TX2 🤘
+DESCRIPTION:TX2\, BAILEY SPINN\nPunk · Rock · Pop\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 44\,90 €\nInfos & Tickets: https://www.so36.com/produkte/95653-tickets-tx2-so36-berlin-am-19-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/95653-tickets-tx2-so36-berlin-am-19-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:5afc025337@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270220T193000
+DURATION:PT3H
+SUMMARY:🤘 TALCO 🤘
+DESCRIPTION:TALCO\, THE RUMPLED\nSka · Punk\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-02-20-talco\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-02-20-talco
+END:VEVENT
+BEGIN:VEVENT
+UID:5fd8563c17@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270220
+SUMMARY:🤘 HERBST IN PEKING / TJ WHITE RABBIT 🤘
+DESCRIPTION:HERBST IN PEKING\, TJ WHITE RABBIT\nPost-Punk · Punk · Metal · Psych\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270220\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270220
+END:VEVENT
+BEGIN:VEVENT
+UID:7b0d32ef97@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270223T200000
+DURATION:PT3H
+SUMMARY:🤘 SLEEPING WITH SIRENS 🤘
+DESCRIPTION:SLEEPING WITH SIRENS\, ARM'S LENGHT\, LIKE ROSES\nHardcore · Punk · Metal · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-02-23-sleeping-with-sirens\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-02-23-sleeping-with-sirens
+END:VEVENT
+BEGIN:VEVENT
+UID:c406a5f198@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270223
+SUMMARY:🤘 P.O. BOX 🤘
+DESCRIPTION:Ska · Punk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270223\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270223
+END:VEVENT
+BEGIN:VEVENT
+UID:51d6804518@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270224
+SUMMARY:🤘 Coup Dur / Luna Vega 🤘
+DESCRIPTION:Coup Dur\, Luna Vega\nPunk · Garage · Psych · Indie\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270224\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270224
+END:VEVENT
+BEGIN:VEVENT
+UID:a26edea7c7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270226
+SUMMARY:🤘 Der Wankende Wolf 🤘
+DESCRIPTION:Ska · Punk · Rock · Folk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270226\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270226
+END:VEVENT
+BEGIN:VEVENT
+UID:b8dafe0c8a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270227T190000
+DURATION:PT3H
+SUMMARY:🤘 The Crimson Ghosts / Derry 🤘
+DESCRIPTION:The Crimson Ghosts\, Derry\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:94feadbb5d@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270301
+SUMMARY:🤘 The Overjoyed 🤘
+DESCRIPTION:Punk · Rock · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270301\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270301
+END:VEVENT
+BEGIN:VEVENT
+UID:109a6730cc@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270302T190000
+DURATION:PT3H
+SUMMARY:🤘 THE MENZINGERS 🤘
+DESCRIPTION:THE MENZINGERS\, The Flatliners\nPunk · Indie · Rock · Pop\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 47\,95 €\nInfos & Tickets: https://www.so36.com/produkte/100562-tickets-the-menzingers-so36-berlin-am-02-03-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/100562-tickets-the-menzingers-so36-berlin-am-02-03-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:e162a360f1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270302T200000
+DURATION:PT3H
+SUMMARY:🤘 PISS 🤘
+DESCRIPTION:Hardcore · Punk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-02-piss/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-02-piss/
+END:VEVENT
+BEGIN:VEVENT
+UID:37d3e8e538@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270304T190000
+DURATION:PT3H
+SUMMARY:🤘 Los Fastidios / Kackbratze 🤘
+DESCRIPTION:Los Fastidios\, Kackbratze\nSka · Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:f24ac0a78b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270305T190000
+DURATION:PT3H
+SUMMARY:🤘 Mad Lynx / Bonsai Kitten 🤘
+DESCRIPTION:Mad Lynx\, Bonsai Kitten\nPunk · Rock\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:766ae0f23f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270305T200000
+DURATION:PT3H
+SUMMARY:🤘 PUNKROCK EXPLOSION VOL. 5 🤘
+DESCRIPTION:Hardcore · Oi! · Punk · Folk\nArchiv Potsdam\, Leipziger Straße 60\, 14473 Potsdam\nEintritt: Abendkasse\nInfos & Tickets: https://archiv-potsdam.de/events/event/punkrock-explosion-vol-5/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Leipziger Straße 60\, 14473 Potsdam
+URL:https://archiv-potsdam.de/events/event/punkrock-explosion-vol-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:c7fed73d38@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270305T200000
+DURATION:PT3H
+SUMMARY:🤘 VERLEGT: SOUTH ARCADE 🤘
+DESCRIPTION:Punk · Rock · Pop\nLido\, Cuvrystraße 7\, 10997 Berlin\nVERLEGT\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-05-south-arcade\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-05-south-arcade
+END:VEVENT
+BEGIN:VEVENT
+UID:aec7d6e298@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270306T190000
+DURATION:PT3H
+SUMMARY:🤘 The Jackets / SuxSuxSux / The Viceroyes 🤘
+DESCRIPTION:The Jackets\, SuxSuxSux\, The Viceroyes\nPunk · Garage\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:958b18c996@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270306
+SUMMARY:🤘 DORFTERROR / Pastor Gerald 🤘
+DESCRIPTION:DORFTERROR\, Pastor Gerald\nPunk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270306\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270306
+END:VEVENT
+BEGIN:VEVENT
+UID:298fc57a94@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270307T190000
+DURATION:PT3H
+SUMMARY:🤘 TV Smith & The Bored Teenagers / Hell Angry 🤘
+DESCRIPTION:TV Smith & The Bored Teenagers\, Hell Angry\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:0a7089ebac@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270311
+SUMMARY:🤘 Death By Horse 🤘
+DESCRIPTION:Hardcore · Punk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270311\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270311
+END:VEVENT
+BEGIN:VEVENT
+UID:0da2a52a0f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270312T200000
+DURATION:PT3H
+SUMMARY:🤘 Inwiefern 🤘
+DESCRIPTION:Punk\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/inwiefern-111692841\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/inwiefern-111692841
+END:VEVENT
+BEGIN:VEVENT
+UID:8e0879f285@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270318T200000
+DURATION:PT3H
+SUMMARY:🤘 Au Pairs 🤘
+DESCRIPTION:Post-Punk · Punk\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-18-au-pairs\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-18-au-pairs
+END:VEVENT
+BEGIN:VEVENT
+UID:664fce53c1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270319T200000
+DURATION:PT3H
+SUMMARY:🤘 JAYA THE CAT 🤘
+DESCRIPTION:JAYA THE CAT\, Special Guest\nSka · Punk · Rock · Reggae\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 35\,90 €\nInfos & Tickets: https://www.so36.com/produkte/100951-tickets-jaya-the-cat-so36-berlin-am-19-03-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/100951-tickets-jaya-the-cat-so36-berlin-am-19-03-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:6999398881@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270319
+SUMMARY:🤘 Die Ausreden / Spandau 🤘
+DESCRIPTION:Die Ausreden\, Spandau\nPost-Punk · Punk · Indie\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270319\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270319
+END:VEVENT
+BEGIN:VEVENT
+UID:f7dc3e75c4@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270320T200000
+DURATION:PT3H
+SUMMARY:🤘 GRADE 2 🤘
+DESCRIPTION:Punk · Rock\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-20-grade-2\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-20-grade-2
+END:VEVENT
+BEGIN:VEVENT
+UID:075c15f8a0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270320T200000
+DURATION:PT3H
+SUMMARY:🤘 April Art 🤘
+DESCRIPTION:Punk · Metal · Rock · Elektro\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-20-april-art/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-20-april-art/
+END:VEVENT
+BEGIN:VEVENT
+UID:c5189799d3@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270322T200000
+DURATION:PT3H
+SUMMARY:🤘 Squeeze 🤘
+DESCRIPTION:Punk · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-22-squeeze/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-22-squeeze/
+END:VEVENT
+BEGIN:VEVENT
+UID:be7fe6c6ca@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270326T190000
+DURATION:PT3H
+SUMMARY:🤘 Antagonizers ATL / The Bouletzz 🤘
+DESCRIPTION:Antagonizers ATL\, The Bouletzz\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:99b71ec2cf@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270327T190000
+DURATION:PT3H
+SUMMARY:🤘 Hoist The Colors / The Hornets 🤘
+DESCRIPTION:Hoist The Colors\, The Hornets\nPunk · Garage · Folk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:9f024656ea@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270401T190000
+DURATION:PT3H
+SUMMARY:🤘 The Empire Strikes / The Love Rockets 🤘
+DESCRIPTION:The Empire Strikes\, The Love Rockets\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:0ac7dea047@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270402T190000
+DURATION:PT3H
+SUMMARY:🤘 Old Thieves / Faster Disaster 🤘
+DESCRIPTION:Old Thieves\, Faster Disaster\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:de0e149ec2@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270402T200000
+DURATION:PT3H
+SUMMARY:🤘 Dead Pioneers 🤘
+DESCRIPTION:Punk\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-02-dead-pioneers\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-02-dead-pioneers
+END:VEVENT
+BEGIN:VEVENT
+UID:2d5e9fe9f0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270402T200000
+DURATION:PT3H
+SUMMARY:🤘 DEADLINE 🤘
+DESCRIPTION:Oi! · Punk · Rock · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-02-deadline/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-02-deadline/
+END:VEVENT
+BEGIN:VEVENT
+UID:46397888da@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270402
+SUMMARY:🤘 Materazi Future Club 🤘
+DESCRIPTION:Post-Punk · Punk · Soul · Elektro\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270402\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270402
+END:VEVENT
+BEGIN:VEVENT
+UID:8daa4040b7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270405
+SUMMARY:🤘 SHTËPI 🤘
+DESCRIPTION:Post-Punk · Punk · Industrial · Garage\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270405\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270405
+END:VEVENT
+BEGIN:VEVENT
+UID:0b73debc2a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270406T200000
+DURATION:PT3H
+SUMMARY:🤘 CHARLOTTE SANDS 🤘
+DESCRIPTION:Punk · Rock · Pop\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 28 €\nInfos & Tickets: https://www.so36.com/produkte/102019-tickets-charlotte-sands-so36-berlin-am-06-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/102019-tickets-charlotte-sands-so36-berlin-am-06-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:4bf0227671@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270409T190000
+DURATION:PT3H
+SUMMARY:🤘 OHL / Vorsicht Stufe 🤘
+DESCRIPTION:OHL\, Vorsicht Stufe\nOi! · Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:cbee687bfb@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270414T190000
+DURATION:PT3H
+SUMMARY:🤘 Venerea / Dankeschatz 🤘
+DESCRIPTION:Venerea\, Dankeschatz\nHardcore · Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:93fc0a6f94@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270415T190000
+DURATION:PT3H
+SUMMARY:🤘 Riot City Radio 🤘
+DESCRIPTION:Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:31a343e3b5@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270415T200000
+DURATION:PT3H
+SUMMARY:🤘 The good the bad and the zugly 🤘
+DESCRIPTION:Punk · Rock\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/the-good-the-bad-and-the-zugly-111644102\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/the-good-the-bad-and-the-zugly-111644102
+END:VEVENT
+BEGIN:VEVENT
+UID:4b20e96928@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270418T200000
+DURATION:PT3H
+SUMMARY:🤘 HOT WATER MUSIC 🤘
+DESCRIPTION:Hardcore · Punk · Rock\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 46\,95 €\nInfos & Tickets: https://www.so36.com/produkte/101426-tickets-hot-water-music-so36-berlin-am-18-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/101426-tickets-hot-water-music-so36-berlin-am-18-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:a5534686a8@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270419T200000
+DURATION:PT3H
+SUMMARY:🤘 JACK KAYS AND HIS BAND 🤘
+DESCRIPTION:Emo · Punk · Indie · Singer-Songwriter\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-19-jack-kays-and-his-band/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-19-jack-kays-and-his-band/
+END:VEVENT
+BEGIN:VEVENT
+UID:5d23296ad9@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270422T190000
+DURATION:PT3H
+SUMMARY:🤘 KINGDOM OF GIANTS 🤘
+DESCRIPTION:Punk · Metal · Darkwave · Elektro\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-22-kingdom-of-giants/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-22-kingdom-of-giants/
+END:VEVENT
+BEGIN:VEVENT
+UID:622a0d0ed6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270424T200000
+DURATION:PT3H
+SUMMARY:🤘 The Lainey Wilson Experience 🤘
+DESCRIPTION:Punk · Country · Funk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-24-the-lainey-wilson-experience/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-24-the-lainey-wilson-experience/
+END:VEVENT
+BEGIN:VEVENT
+UID:dede17d443@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270426T200000
+DURATION:PT3H
+SUMMARY:🤘 BAD NERVES 🤘
+DESCRIPTION:BAD NERVES\, Special Guests\nPunk · Garage · Rock\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 27 €\nInfos & Tickets: https://www.so36.com/produkte/103708-tickets-bad-nerves-so36-berlin-am-26-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103708-tickets-bad-nerves-so36-berlin-am-26-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:d465b8841e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270430T190000
+DURATION:PT3H
+SUMMARY:🤘 Sociedad Armada / Scarves & Fire 🤘
+DESCRIPTION:Sociedad Armada\, Scarves & Fire\nHardcore · Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:275d03b839@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270430
+SUMMARY:🤘 Hatless Cat 🤘
+DESCRIPTION:Ska · Punk · Pop · Jazz\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270430\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270430
+END:VEVENT
+BEGIN:VEVENT
+UID:8031a54ab7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270501T200000
+DURATION:PT3H
+SUMMARY:🤘 Rantanplan 🤘
+DESCRIPTION:Ska · Punk\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-01-rantanplan\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-01-rantanplan
+END:VEVENT
+BEGIN:VEVENT
+UID:cf674d2520@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270503
+SUMMARY:🤘 Lilac Attitude 🤘
+DESCRIPTION:Punk · Indie · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270503\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270503
+END:VEVENT
+BEGIN:VEVENT
+UID:74ca16a5fc@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270508T190000
+DURATION:PT3H
+SUMMARY:🤘 The Peacocks 🤘
+DESCRIPTION:Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:f722fa66f6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270514T200000
+DURATION:PT3H
+SUMMARY:🤘 LAMBRINI GIRLS 🤘
+DESCRIPTION:Punk · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-05-14-lambrini-girls\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-05-14-lambrini-girls
+END:VEVENT
+BEGIN:VEVENT
+UID:1e4a1ee06b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270515T190000
+DURATION:PT3H
+SUMMARY:🤘 The DeRellas 🤘
+DESCRIPTION:Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:4b28e24f77@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270516
+SUMMARY:🤘 Malmequer & Friends 🤘
+DESCRIPTION:Punk · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270516\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270516
+END:VEVENT
+BEGIN:VEVENT
+UID:b3238b6261@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270521T190000
+DURATION:PT3H
+SUMMARY:🤘 Argies / Allee Der Diktatoren 🤘
+DESCRIPTION:Argies\, Allee Der Diktatoren\nPunk · Rock\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:6cd4549864@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270529T190000
+DURATION:PT3H
+SUMMARY:🤘 Total Chaos 🤘
+DESCRIPTION:Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:930a710483@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270604
+SUMMARY:🤘 Dosenstolz / Eddie 🤘
+DESCRIPTION:Dosenstolz\, Eddie\nPunk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270604\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270604
+END:VEVENT
+BEGIN:VEVENT
+UID:a18cab9e43@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270605T200000
+DURATION:PT3H
+SUMMARY:🤘 ACHT EIMER HÜHNERHERZEN 🤘
+DESCRIPTION:Punk\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 31\,40 €\nInfos & Tickets: https://www.so36.com/produkte/99056-tickets-acht-eimer-huehnerherzen-so36-berlin-am-05-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/99056-tickets-acht-eimer-huehnerherzen-so36-berlin-am-05-06-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:693447e487@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270613T200000
+DURATION:PT3H
+SUMMARY:🤘 THE TOY DOLLS 🤘
+DESCRIPTION:THE TOY DOLLS\, RED DONS\nPunk\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/103933-tickets-the-toy-dolls-so36-berlin-am-13-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103933-tickets-the-toy-dolls-so36-berlin-am-13-06-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:209e287d9d@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270618T200000
+DURATION:PT3H
+SUMMARY:🤘 CHE SUDAKA 🤘
+DESCRIPTION:CHE SUDAKA\, Special Guests\nSka · Punk · Weltmusik · Reggae\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 32\,50 €\nInfos & Tickets: https://www.so36.com/produkte/104531-tickets-che-sudaka-so36-berlin-am-18-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104531-tickets-che-sudaka-so36-berlin-am-18-06-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:ff31669816@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270716T193000
+DURATION:PT3H
+SUMMARY:🤘 THE SPITS 🤘
+DESCRIPTION:Punk · Rock\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-07-16-the-spits\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-07-16-the-spits
+END:VEVENT
+BEGIN:VEVENT
+UID:3e21d575b1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270724T190000
+DURATION:PT3H
+SUMMARY:🤘 Avengers 🤘
+DESCRIPTION:Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:923c71082a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270727
+SUMMARY:🤘 RATSALAD. 🤘
+DESCRIPTION:Punk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270727\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270727
+END:VEVENT
+BEGIN:VEVENT
+UID:3a93f79e89@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270917T200000
+DURATION:PT3H
+SUMMARY:🤘 THE CHATS 🤘
+DESCRIPTION:Hardcore · Punk · Garage · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-09-17-the-chats\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-09-17-the-chats
+END:VEVENT
+BEGIN:VEVENT
+UID:cb753ee789@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271022T190000
+DURATION:PT3H
+SUMMARY:🤘 FEMALE-FRONTED IS NOT A GENRE 6 🤘
+DESCRIPTION:Hardcore · Punk\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 22\,40 €\nInfos & Tickets: https://www.so36.com/produkte/103170-tickets-female-fronted-is-not-a-genre-6-so36-berlin-am-22-10-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103170-tickets-female-fronted-is-not-a-genre-6-so36-berlin-am-22-10-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:22e5780497@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271128T200000
+DURATION:PT3H
+SUMMARY:🤘 FEHLFARBEN 🤘
+DESCRIPTION:Punk\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-11-28-fehlfarben\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-11-28-fehlfarben
+END:VEVENT
+END:VCALENDAR

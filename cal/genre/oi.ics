@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Oi! · RMB
+NAME:Oi! · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:d5285dbb36@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T190000
+DURATION:PT3H
+SUMMARY:🤘 TOXPACK 🤘
+DESCRIPTION:TOXPACK\, Very Special Guests\nOi! · Punk · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2026-12-19-toxpack\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2026-12-19-toxpack
+END:VEVENT
+BEGIN:VEVENT
+UID:56dd6d6c48@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T200000
+DURATION:PT3H
+SUMMARY:🤘 Destroy Preussisch Disneyland 🤘
+DESCRIPTION:Oi! · Punk\nArchiv Potsdam\, Leipziger Straße 60\, 14473 Potsdam\nEintritt: Abendkasse\nInfos & Tickets: https://archiv-potsdam.de/events/event/destroy-preussisch-disneyland/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Leipziger Straße 60\, 14473 Potsdam
+URL:https://archiv-potsdam.de/events/event/destroy-preussisch-disneyland/
+END:VEVENT
+BEGIN:VEVENT
+UID:882cc150c6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270212T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: OXO86 / UNDERDOGZ / OI!STURM ASOZIAL 🤘
+DESCRIPTION:OXO86\, UNDERDOGZ\, OI!STURM ASOZIAL\nOi!\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 33\,60 €\nAUSVERKAUFT\nInfos & Tickets: https://www.so36.com/produkte/97453-tickets-oxo86-underdogz-oi-sturm-asozial-so36-berlin-am-12-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/97453-tickets-oxo86-underdogz-oi-sturm-asozial-so36-berlin-am-12-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:766ae0f23f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270305T200000
+DURATION:PT3H
+SUMMARY:🤘 PUNKROCK EXPLOSION VOL. 5 🤘
+DESCRIPTION:Hardcore · Oi! · Punk · Folk\nArchiv Potsdam\, Leipziger Straße 60\, 14473 Potsdam\nEintritt: Abendkasse\nInfos & Tickets: https://archiv-potsdam.de/events/event/punkrock-explosion-vol-5/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Leipziger Straße 60\, 14473 Potsdam
+URL:https://archiv-potsdam.de/events/event/punkrock-explosion-vol-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d5e9fe9f0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270402T200000
+DURATION:PT3H
+SUMMARY:🤘 DEADLINE 🤘
+DESCRIPTION:Oi! · Punk · Rock · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-02-deadline/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-02-deadline/
+END:VEVENT
+BEGIN:VEVENT
+UID:4bf0227671@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270409T190000
+DURATION:PT3H
+SUMMARY:🤘 OHL / Vorsicht Stufe 🤘
+DESCRIPTION:OHL\, Vorsicht Stufe\nOi! · Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+END:VCALENDAR

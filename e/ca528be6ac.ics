@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca528be6ac@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270115T203000
+DURATION:PT3H
+SUMMARY:🤘 Konzert: Krycek\, Bluthuf\, Nerf\, Peitsche 🤘
+DESCRIPTION:Konzert: Krycek\, Bluthuf\, Nerf\, Peitsche\, Bluthuf\, Krycek\, Nerf\, Peitsche\nHardcore · Emo · Punk · Disco\nTRXXXTER\, Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/607958\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Berlin
+URL:https://radar.squat.net/en/node/607958
+END:VEVENT
+END:VCALENDAR

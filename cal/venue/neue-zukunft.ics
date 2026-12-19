@@ -1,0 +1,432 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Neue Zukunft · RMB
+NAME:Neue Zukunft · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:c93bef1161@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T190000
+DURATION:PT3H
+SUMMARY:🤘 D*B*S 🤘
+DESCRIPTION:Punk · Garage\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cde88c90dc@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T190000
+DURATION:PT3H
+SUMMARY:🤘 Ninamarie + Fluppe 🤘
+DESCRIPTION:Ninamarie\, Fluppe\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:222aaef8da@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270106T190000
+DURATION:PT3H
+SUMMARY:🤘 Afsky 🤘
+DESCRIPTION:Metal · Folk · Soul\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ca97c5a3fc@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270109T190000
+DURATION:PT3H
+SUMMARY:🤘 Dustown Fest 🤘
+DESCRIPTION:Stoner · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f947c10aa6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270110T190000
+DURATION:PT3H
+SUMMARY:🤘 Lelee 🤘
+DESCRIPTION:Post-Punk · Punk · Indie · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dc297f1f8e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270115T190000
+DURATION:PT3H
+SUMMARY:🤘 Lost in Transition + Blowjobs Are Real Jobs + Kostenfalle + Schwund 🤘
+DESCRIPTION:Lost in Transition\, Blowjobs Are Real Jobs\, Kostenfalle\, Schwund\nPunk\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:b7a8c6d089@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T190000
+DURATION:PT3H
+SUMMARY:🤘 GADOGADO #1 - ĀNJÍ + BAERK. + Leng Seong 🤘
+DESCRIPTION:GADOGADO #1 - ĀNJÍ\, BAERK.\, Leng Seong\nFolk · Pop · Hip-Hop · Elektro\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: ab 10 €\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:7e95957585@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T190000
+DURATION:PT3H
+SUMMARY:🤘 Kohti Tuhoa + Koridor + Urin + Industry 🤘
+DESCRIPTION:Kohti Tuhoa\, Koridor\, Urin\, Industry\nPost-Punk · Hardcore · Punk\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:338f0b47c3@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270122T190000
+DURATION:PT3H
+SUMMARY:🤘 Dramatist + Gebrüder Manns 🤘
+DESCRIPTION:Dramatist\, Gebrüder Manns\nMetal · Hip-Hop\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2cedc83c5f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270123T190000
+DURATION:PT3H
+SUMMARY:🤘 Hellzel + Crashpad + Tough Mother 🤘
+DESCRIPTION:Hellzel\, Crashpad\, Tough Mother\nMetal · Stoner · Noise · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a3c02affa1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270124T190000
+DURATION:PT3H
+SUMMARY:🤘 Kaery Ann + Julia Witas + Hannah Louve Benedum 🤘
+DESCRIPTION:Kaery Ann\, Julia Witas\, Hannah Louve Benedum\nPost-Punk · Metal · Stoner · Psych\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a8bcebbf66@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270131T190000
+DURATION:PT3H
+SUMMARY:🤘 Fennesz + The Nent + Munsha & Skrei 🤘
+DESCRIPTION:Fennesz\, The Nent\, Munsha & Skrei\nElektro · Ambient\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2325c141ee@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270201T190000
+DURATION:PT3H
+SUMMARY:🤘 Donkey Kid + aska 🤘
+DESCRIPTION:Donkey Kid\, aska\nIndie · Pop · Disco\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:3f51343eb4@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270202T190000
+DURATION:PT3H
+SUMMARY:🤘 Beaks 🤘
+DESCRIPTION:Post-Punk · Experimental\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2480ccb3ec@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270203T190000
+DURATION:PT3H
+SUMMARY:🤘 Gallus 🤘
+DESCRIPTION:Punk · Indie\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f66df9d2d2@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270204T190000
+DURATION:PT3H
+SUMMARY:🤘 Blush Always 🤘
+DESCRIPTION:Punk · Indie · Pop\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:addd727210@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270205T190000
+DURATION:PT3H
+SUMMARY:🤘 Upupayama 🤘
+DESCRIPTION:Psych · Rock · Folk\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:c95e479465@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270206T190000
+DURATION:PT3H
+SUMMARY:🤘 Dope Purple 🤘
+DESCRIPTION:Punk · Stoner · Psych · Noise\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:317a80c5a2@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270206T190000
+DURATION:PT3H
+SUMMARY:🤘 Voodoo Beach 🤘
+DESCRIPTION:Post-Punk · Noise · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:c9aab392bf@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270209T190000
+DURATION:PT3H
+SUMMARY:🤘 Tramhaus 🤘
+DESCRIPTION:Hardcore · Punk · Shoegaze · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:9c9595d347@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270211T190000
+DURATION:PT3H
+SUMMARY:🤘 Theo Vandenhoff + Body Shop 🤘
+DESCRIPTION:Theo Vandenhoff\, Body Shop\nPost-Punk · Metal · Darkwave · Pop\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: 22\,40 €\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2c09ff9e84@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270212T190000
+DURATION:PT3H
+SUMMARY:🤘 Ophis + For Victory + Belligerence 🤘
+DESCRIPTION:Ophis\, For Victory\, Belligerence\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:4d36da7a31@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270213T190000
+DURATION:PT3H
+SUMMARY:🤘 Skyjoggers 🤘
+DESCRIPTION:Stoner · Rock · Experimental\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cdabb156fd@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270216T190000
+DURATION:PT3H
+SUMMARY:🤘 Prince Daddy & The Hyena 🤘
+DESCRIPTION:Emo · Punk · Indie · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1db195c992@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270219T190000
+DURATION:PT3H
+SUMMARY:🤘 Farveblind + Cevil 🤘
+DESCRIPTION:Farveblind\, Cevil\nPunk · Industrial · Elektro\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:97ea5bed6c@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270220T190000
+DURATION:PT3H
+SUMMARY:🤘 Fauna 🤘
+DESCRIPTION:Neue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:81bb376c18@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270220T190000
+DURATION:PT3H
+SUMMARY:🤘 Personal Trainer 🤘
+DESCRIPTION:Neue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:082ce8fed6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270223T190000
+DURATION:PT3H
+SUMMARY:🤘 Sidus + Ausklang + D'CO 🤘
+DESCRIPTION:Sidus\, Ausklang\, D'CO\nMetal · Psych\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:28bbcf7ea7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270223T190000
+DURATION:PT3H
+SUMMARY:🤘 The Wytches 🤘
+DESCRIPTION:Garage · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:22d385b419@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270224T190000
+DURATION:PT3H
+SUMMARY:🤘 Forever Pavot 🤘
+DESCRIPTION:Pop · Hip-Hop · Elektro\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:573b235b85@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270225T190000
+DURATION:PT3H
+SUMMARY:🤘 Stone Sober 🤘
+DESCRIPTION:Garage · Psych · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:154f67f777@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270225T190000
+DURATION:PT3H
+SUMMARY:🤘 Doodseskader 🤘
+DESCRIPTION:Metal · Hip-Hop\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:4bac801117@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270226T190000
+DURATION:PT3H
+SUMMARY:🤘 Mad Foxes 🤘
+DESCRIPTION:Garage · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2e8b4d1d07@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270227T190000
+DURATION:PT3H
+SUMMARY:🤘 Blues Bumps Festival 🤘
+DESCRIPTION:Blues\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2899f5752e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270228T190000
+DURATION:PT3H
+SUMMARY:🤘 The Velveteers + Lady Lazarus 🤘
+DESCRIPTION:The Velveteers\, Lady Lazarus\nGarage · Indie · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Archiv Potsdam · RMB
+NAME:Archiv Potsdam · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:89300f3acd@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270109T200000
+DURATION:PT3H
+SUMMARY:🤘 Death Over Potsdam 🤘
+DESCRIPTION:Crust · Punk · Metal\nArchiv Potsdam\, Leipziger Straße 60\, 14473 Potsdam\nEintritt: Abendkasse\nInfos & Tickets: https://archiv-potsdam.de/events/event/death-over-potsdam/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Leipziger Straße 60\, 14473 Potsdam
+URL:https://archiv-potsdam.de/events/event/death-over-potsdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:56dd6d6c48@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T200000
+DURATION:PT3H
+SUMMARY:🤘 Destroy Preussisch Disneyland 🤘
+DESCRIPTION:Oi! · Punk\nArchiv Potsdam\, Leipziger Straße 60\, 14473 Potsdam\nEintritt: Abendkasse\nInfos & Tickets: https://archiv-potsdam.de/events/event/destroy-preussisch-disneyland/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Leipziger Straße 60\, 14473 Potsdam
+URL:https://archiv-potsdam.de/events/event/destroy-preussisch-disneyland/
+END:VEVENT
+BEGIN:VEVENT
+UID:766ae0f23f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270305T200000
+DURATION:PT3H
+SUMMARY:🤘 PUNKROCK EXPLOSION VOL. 5 🤘
+DESCRIPTION:Hardcore · Oi! · Punk · Folk\nArchiv Potsdam\, Leipziger Straße 60\, 14473 Potsdam\nEintritt: Abendkasse\nInfos & Tickets: https://archiv-potsdam.de/events/event/punkrock-explosion-vol-5/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Leipziger Straße 60\, 14473 Potsdam
+URL:https://archiv-potsdam.de/events/event/punkrock-explosion-vol-5/
+END:VEVENT
+END:VCALENDAR

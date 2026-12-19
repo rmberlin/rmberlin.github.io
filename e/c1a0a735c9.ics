@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c1a0a735c9@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270112T210000
+DURATION:PT3H
+SUMMARY:🤘 Night Slasher 🤘
+DESCRIPTION:Metal\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/607955\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/607955
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a5d52244a5@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270615T200000
+DURATION:PT3H
+SUMMARY:🤘 FU MANCHU 🤘
+DESCRIPTION:Stoner · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-06-15-fu-manchu\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-06-15-fu-manchu
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6cb49d209d@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270403T200000
+DURATION:PT3H
+SUMMARY:🤘 30 JAHRE TIEFENRAUSCH 🤘
+DESCRIPTION:30 JAHRE TIEFENRAUSCH\, The Garlic We Crush\, Especias en Extinción\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 33\,60 €\nInfos & Tickets: https://www.so36.com/produkte/104950-tickets-30-jahre-tiefenrausch-so36-berlin-am-03-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104950-tickets-30-jahre-tiefenrausch-so36-berlin-am-03-04-2027
+END:VEVENT
+END:VCALENDAR

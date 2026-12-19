@@ -1,0 +1,1141 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Lido · RMB
+NAME:Lido · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:03f9ecb757@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T200000
+DURATION:PT3H
+SUMMARY:🤘 DIE TOTEN ÄRZTE & BERNWARD BÜKER BANDE 🤘
+DESCRIPTION:DIE TOTEN ÄRZTE & BERNWARD BÜKER BANDE\, SUPERGAST: SCHWEINERÖCK\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2026-12-19-die-toten--rzte---bernward-b-ker-bande-\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2026-12-19-die-toten--rzte---bernward-b-ker-bande-
+END:VEVENT
+BEGIN:VEVENT
+UID:5ce18600b9@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261222T200000
+DURATION:PT3H
+SUMMARY:🤘 Mola 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2026-12-22-mola\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2026-12-22-mola
+END:VEVENT
+BEGIN:VEVENT
+UID:791a41fb7e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261226T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: SHE PAST AWAY 🤘
+DESCRIPTION:Post-Punk · Rock\nLido\, Cuvrystraße 7\, 10997 Berlin\nAUSVERKAUFT\nInfos & Tickets: https://www.lido-berlin.de/events/2026-12-26-she-past-away\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2026-12-26-she-past-away
+END:VEVENT
+BEGIN:VEVENT
+UID:11beee24a4@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261231T230000
+DURATION:PT3H
+SUMMARY:🤘 FURIOSA – QUEER INTERNATIONAL NEW YEARS EVE 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2026-12-31-furiosa---queer-international-new-years-eve\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2026-12-31-furiosa---queer-international-new-years-eve
+END:VEVENT
+BEGIN:VEVENT
+UID:7e1d7edc61@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T235900
+DURATION:PT3H
+SUMMARY:🤘 HEADLESS • The Home of Core\, Nu Metal\, Punk & Alternative 🤘
+DESCRIPTION:Punk · Metal\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-01-16-headless---the-home-of-core--nu-metal--punk---alternative\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-01-16-headless---the-home-of-core--nu-metal--punk---alternative
+END:VEVENT
+BEGIN:VEVENT
+UID:5300789e29@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270120T200000
+DURATION:PT3H
+SUMMARY:🤘 J. BERNARDT 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-01-20-j--bernardt\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-01-20-j--bernardt
+END:VEVENT
+BEGIN:VEVENT
+UID:1b7ff519e0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270124T170000
+DURATION:PT3H
+SUMMARY:🤘 SHRED FEST 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-01-27-shred-fest-\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-01-27-shred-fest-
+END:VEVENT
+BEGIN:VEVENT
+UID:bf9f6cc928@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270128T193000
+DURATION:PT3H
+SUMMARY:🤘 CALLEJON 🤘
+DESCRIPTION:Metal\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-01-28-callejon\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-01-28-callejon
+END:VEVENT
+BEGIN:VEVENT
+UID:62b217f433@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270129T200000
+DURATION:PT3H
+SUMMARY:🤘 ABGESAGT: REVEREND HARDY HARDON & THE CHURCH OF ELVIS 🤘
+DESCRIPTION:Rock\nLido\, Cuvrystraße 7\, 10997 Berlin\nABGESAGT\nInfos & Tickets: https://www.lido-berlin.de/events/2027-01-29-reverend-hardy-hardon---the-church-of-elvis\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+STATUS:CANCELLED
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-01-29-reverend-hardy-hardon---the-church-of-elvis
+END:VEVENT
+BEGIN:VEVENT
+UID:5b4a963144@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270130T200000
+DURATION:PT3H
+SUMMARY:🤘 DEMENTED ARE GO 🤘
+DESCRIPTION:DEMENTED ARE GO\, DAMAGE DONE BY WORMS\nPsych\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2026-06-30-demented-are-go-\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2026-06-30-demented-are-go-
+END:VEVENT
+BEGIN:VEVENT
+UID:15494dc8d0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270130T235900
+DURATION:PT3H
+SUMMARY:🤘 YOU'VE GOT THE LOVE! 🤘
+DESCRIPTION:Indie · Pop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-01-30-you-ve-got-the-love-\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-01-30-you-ve-got-the-love-
+END:VEVENT
+BEGIN:VEVENT
+UID:fb8d6eeac7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270202T200000
+DURATION:PT3H
+SUMMARY:🤘 GILES COREY 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-02-giles-corey\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-02-giles-corey
+END:VEVENT
+BEGIN:VEVENT
+UID:715fdab2e1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270204T200000
+DURATION:PT3H
+SUMMARY:🤘 BAD COMPANY LEGACY – Dave Colwell & Robert Hart 🤘
+DESCRIPTION:BAD COMPANY LEGACY – Dave Colwell & Robert Hart\, M.O.N.O.K.E.L.\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-04-bad-company-legacy---dave-colwell---robert-hart\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-04-bad-company-legacy---dave-colwell---robert-hart
+END:VEVENT
+BEGIN:VEVENT
+UID:b5d5dba4dc@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270205T200000
+DURATION:PT3H
+SUMMARY:🤘 ANTIFUCHS 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-05-antifuchs\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-05-antifuchs
+END:VEVENT
+BEGIN:VEVENT
+UID:af140f410e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270205T235900
+DURATION:PT3H
+SUMMARY:🤘 THE EARLY DAYS • LET'S DANCE TO JOY DIVISION 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-05-the-early-days---let-s-dance-to-joy-division\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-05-the-early-days---let-s-dance-to-joy-division
+END:VEVENT
+BEGIN:VEVENT
+UID:f73e6b4f20@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270206T200000
+DURATION:PT3H
+SUMMARY:🤘 FAKE NAMES 🤘
+DESCRIPTION:Punk\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-06-fake-names\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-06-fake-names
+END:VEVENT
+BEGIN:VEVENT
+UID:7aeaee75ea@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270206T233000
+DURATION:PT3H
+SUMMARY:🤘 DANCING WITH MYSELF! 🤘
+DESCRIPTION:Pop · Disco\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-06-dancing-with-myself-\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-06-dancing-with-myself-
+END:VEVENT
+BEGIN:VEVENT
+UID:3b1e612e41@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270212T200000
+DURATION:PT3H
+SUMMARY:🤘 DIRTY HONEY 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-12-dirty-honey\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-12-dirty-honey
+END:VEVENT
+BEGIN:VEVENT
+UID:6534c6bbe9@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270213T200000
+DURATION:PT3H
+SUMMARY:🤘 EEK A MOUSE 🤘
+DESCRIPTION:Indie · Rock · Reggae\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2026-12-18-eek-a-mouse-1\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2026-12-18-eek-a-mouse-1
+END:VEVENT
+BEGIN:VEVENT
+UID:4785638eda@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270214T200000
+DURATION:PT3H
+SUMMARY:🤘 Alex Sampson 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-14-alex-sampson-1\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-14-alex-sampson-1
+END:VEVENT
+BEGIN:VEVENT
+UID:f0d97ce998@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270215T200000
+DURATION:PT3H
+SUMMARY:🤘 СOIOЗ (SOYUZ) 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-15--oio---soyuz-\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-15--oio---soyuz-
+END:VEVENT
+BEGIN:VEVENT
+UID:b3f473da4b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270217T200000
+DURATION:PT3H
+SUMMARY:🤘 Ghinzu 🤘
+DESCRIPTION:Indie · Rock\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-17-ghinzu\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-17-ghinzu
+END:VEVENT
+BEGIN:VEVENT
+UID:5735619723@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270219T193000
+DURATION:PT3H
+SUMMARY:🤘 DRACONIAN 🤘
+DESCRIPTION:DRACONIAN\, SATURNUS\, ANN MY GUARD\nMetal\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-19-draconian\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-19-draconian
+END:VEVENT
+BEGIN:VEVENT
+UID:2b05a13922@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270220T180000
+DURATION:PT3H
+SUMMARY:🤘 FROZEN SOUL 🤘
+DESCRIPTION:Soul\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-20-frozen-soul\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-20-frozen-soul
+END:VEVENT
+BEGIN:VEVENT
+UID:6a35b1f968@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270221T200000
+DURATION:PT3H
+SUMMARY:🤘 SEAFRET 🤘
+DESCRIPTION:Indie · Rock · Folk · Pop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-21-seafret\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-21-seafret
+END:VEVENT
+BEGIN:VEVENT
+UID:39af1f4f9f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270223T200000
+DURATION:PT3H
+SUMMARY:🤘 CHARLOTTE WESSELS & THE OBSESSION 🤘
+DESCRIPTION:CHARLOTTE WESSELS & THE OBSESSION\, MELISSA BONNY\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-23-charlotte-wessels---the-obsession\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-23-charlotte-wessels---the-obsession
+END:VEVENT
+BEGIN:VEVENT
+UID:28a013ab63@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270224T200000
+DURATION:PT3H
+SUMMARY:🤘 GLASPERLENSPIEL 🤘
+DESCRIPTION:Pop · Elektro\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-24-glasperlenspiel\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-24-glasperlenspiel
+END:VEVENT
+BEGIN:VEVENT
+UID:c7cffe22d0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270225T200000
+DURATION:PT3H
+SUMMARY:🤘 VERLEGT: jaschu 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nVERLEGT\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-25-jaschu\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-25-jaschu
+END:VEVENT
+BEGIN:VEVENT
+UID:d1c93664a8@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270226T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: ISOLATION BERLIN 🤘
+DESCRIPTION:Pop\nLido\, Cuvrystraße 7\, 10997 Berlin\nAUSVERKAUFT\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-26-isolation-berlin\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-26-isolation-berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:f657487840@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270227T200000
+DURATION:PT3H
+SUMMARY:🤘 LIAZE 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-27-liaze\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-27-liaze
+END:VEVENT
+BEGIN:VEVENT
+UID:667b029e94@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270303T200000
+DURATION:PT3H
+SUMMARY:🤘 VERLEGT: J.A.W with THE WOMACK SISTERS (live) 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nVERLEGT\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-03-j-a-w-with-the-womack-sisters--live--\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-03-j-a-w-with-the-womack-sisters--live--
+END:VEVENT
+BEGIN:VEVENT
+UID:c7fed73d38@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270305T200000
+DURATION:PT3H
+SUMMARY:🤘 VERLEGT: SOUTH ARCADE 🤘
+DESCRIPTION:Punk · Rock · Pop\nLido\, Cuvrystraße 7\, 10997 Berlin\nVERLEGT\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-05-south-arcade\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-05-south-arcade
+END:VEVENT
+BEGIN:VEVENT
+UID:6cd268fafb@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270305T235900
+DURATION:PT3H
+SUMMARY:🤘 THE EARLY DAYS • LET'S DANCE TO JOY DIVISION 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-05-the-early-days---let-s-dance-to-joy-division\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-05-the-early-days---let-s-dance-to-joy-division
+END:VEVENT
+BEGIN:VEVENT
+UID:c8b8d7eca6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270306T200000
+DURATION:PT3H
+SUMMARY:🤘 AHZUMJOT 🤘
+DESCRIPTION:Hip-Hop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-06-ahzumjot\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-06-ahzumjot
+END:VEVENT
+BEGIN:VEVENT
+UID:5deabcfaa4@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270307T200000
+DURATION:PT3H
+SUMMARY:🤘 CUNNINLYNGUISTS 🤘
+DESCRIPTION:Hip-Hop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-07-cunninlynguists\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-07-cunninlynguists
+END:VEVENT
+BEGIN:VEVENT
+UID:3df48b8e5c@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270309T200000
+DURATION:PT3H
+SUMMARY:🤘 FINE 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-09-fine-1\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-09-fine-1
+END:VEVENT
+BEGIN:VEVENT
+UID:fe9253c3bb@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270310T194500
+DURATION:PT3H
+SUMMARY:🤘 HAMMER KING 🤘
+DESCRIPTION:Metal\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-10-hammer-king\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-10-hammer-king
+END:VEVENT
+BEGIN:VEVENT
+UID:a19527015b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270311T200000
+DURATION:PT3H
+SUMMARY:🤘 OCEAN GROVE 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-11-ocean-grove\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-11-ocean-grove
+END:VEVENT
+BEGIN:VEVENT
+UID:7a91cf6d96@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270312T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: EX:RE 🤘
+DESCRIPTION:Indie · Rock · Singer-Songwriter\nLido\, Cuvrystraße 7\, 10997 Berlin\nAUSVERKAUFT\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-12-ex-re\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-12-ex-re
+END:VEVENT
+BEGIN:VEVENT
+UID:79407095a6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270313T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: PAUL SIES 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nAUSVERKAUFT\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-13-paul-ses\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-13-paul-ses
+END:VEVENT
+BEGIN:VEVENT
+UID:4fa2903307@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270315T200000
+DURATION:PT3H
+SUMMARY:🤘 DEA MATRONA 🤘
+DESCRIPTION:Rock\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-15-dea-matrona\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-15-dea-matrona
+END:VEVENT
+BEGIN:VEVENT
+UID:8e0879f285@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270318T200000
+DURATION:PT3H
+SUMMARY:🤘 Au Pairs 🤘
+DESCRIPTION:Post-Punk · Punk\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-18-au-pairs\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-18-au-pairs
+END:VEVENT
+BEGIN:VEVENT
+UID:f7dc3e75c4@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270320T200000
+DURATION:PT3H
+SUMMARY:🤘 GRADE 2 🤘
+DESCRIPTION:Punk · Rock\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-20-grade-2\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-20-grade-2
+END:VEVENT
+BEGIN:VEVENT
+UID:761bf759a6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270323T200000
+DURATION:PT3H
+SUMMARY:🤘 POKEY LAFARGE 🤘
+DESCRIPTION:Folk\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-23-pokey-lafarge\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-23-pokey-lafarge
+END:VEVENT
+BEGIN:VEVENT
+UID:de0e149ec2@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270402T200000
+DURATION:PT3H
+SUMMARY:🤘 Dead Pioneers 🤘
+DESCRIPTION:Punk\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-02-dead-pioneers\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-02-dead-pioneers
+END:VEVENT
+BEGIN:VEVENT
+UID:8bbb5c49c1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270402T235900
+DURATION:PT3H
+SUMMARY:🤘 THE EARLY DAYS • LET'S DANCE TO JOY DIVISION 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-02-the-early-days---let-s-dance-to-joy-division\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-02-the-early-days---let-s-dance-to-joy-division
+END:VEVENT
+BEGIN:VEVENT
+UID:74d1d219f8@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270403T200000
+DURATION:PT3H
+SUMMARY:🤘 PAPKE 🤘
+DESCRIPTION:Hip-Hop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-03-papke\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-03-papke
+END:VEVENT
+BEGIN:VEVENT
+UID:7fc31423d1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270403T233000
+DURATION:PT3H
+SUMMARY:🤘 DANCING WITH MYSELF! 🤘
+DESCRIPTION:Pop · Disco\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-03-dancing-with-myself-\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-03-dancing-with-myself-
+END:VEVENT
+BEGIN:VEVENT
+UID:5584fb9910@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270404T200000
+DURATION:PT3H
+SUMMARY:🤘 YUNGMON & LYRAN DASZ 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2026-04-04-yungmon---lyran-dasz\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2026-04-04-yungmon---lyran-dasz
+END:VEVENT
+BEGIN:VEVENT
+UID:7716f8b6ee@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270406T200000
+DURATION:PT3H
+SUMMARY:🤘 ALBERTA CROSS 🤘
+DESCRIPTION:Indie · Rock\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-06-alberta-cross\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-06-alberta-cross
+END:VEVENT
+BEGIN:VEVENT
+UID:3b0f4fa02f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270408T200000
+DURATION:PT3H
+SUMMARY:🤘 GHOST61 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-08-ghost61\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-08-ghost61
+END:VEVENT
+BEGIN:VEVENT
+UID:d91e242fc6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270409T193000
+DURATION:PT3H
+SUMMARY:🤘 END OF GREEN 🤘
+DESCRIPTION:Rock\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-09-end-of-green\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-09-end-of-green
+END:VEVENT
+BEGIN:VEVENT
+UID:e8133e47a0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270410T200000
+DURATION:PT3H
+SUMMARY:🤘 TULPE 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-10-tulpe\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-10-tulpe
+END:VEVENT
+BEGIN:VEVENT
+UID:24fe69c195@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270413T200000
+DURATION:PT3H
+SUMMARY:🤘 HAGANE 🤘
+DESCRIPTION:Metal\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-13-hagane\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-13-hagane
+END:VEVENT
+BEGIN:VEVENT
+UID:d57724bca2@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270418T200000
+DURATION:PT3H
+SUMMARY:🤘 RAMZEY 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2026-04-18-ramzey\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2026-04-18-ramzey
+END:VEVENT
+BEGIN:VEVENT
+UID:e8436f68c5@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270421T200000
+DURATION:PT3H
+SUMMARY:🤘 UDO WEST 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-21-udo-west\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-21-udo-west
+END:VEVENT
+BEGIN:VEVENT
+UID:5a8d15b209@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270425T200000
+DURATION:PT3H
+SUMMARY:🤘 VERLEGT: AUDIO88 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nVERLEGT\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-25-audio88\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-25-audio88
+END:VEVENT
+BEGIN:VEVENT
+UID:a46988baaf@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270429T200000
+DURATION:PT3H
+SUMMARY:🤘 BDRMM 🤘
+DESCRIPTION:Shoegaze · Indie · Rock · Elektro\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-29-bdrmm\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-29-bdrmm
+END:VEVENT
+BEGIN:VEVENT
+UID:92ead509a8@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270430T193000
+DURATION:PT3H
+SUMMARY:🤘 VERLEGT: NICHTSEATTLE 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nVERLEGT\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-30-nichtseattle\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-30-nichtseattle
+END:VEVENT
+BEGIN:VEVENT
+UID:dc1ace6480@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270430T235900
+DURATION:PT3H
+SUMMARY:🤘 RAP ÜBER HASS! - PARTY 🤘
+DESCRIPTION:Hip-Hop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-30-rap--ber-hass----party\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-30-rap--ber-hass----party
+END:VEVENT
+BEGIN:VEVENT
+UID:8031a54ab7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270501T200000
+DURATION:PT3H
+SUMMARY:🤘 Rantanplan 🤘
+DESCRIPTION:Ska · Punk\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-01-rantanplan\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-01-rantanplan
+END:VEVENT
+BEGIN:VEVENT
+UID:a13c480980@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270507T235900
+DURATION:PT3H
+SUMMARY:🤘 THE EARLY DAYS • LET'S DANCE TO JOY DIVISION 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-07-the-early-days---let-s-dance-to-joy-division\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-07-the-early-days---let-s-dance-to-joy-division
+END:VEVENT
+BEGIN:VEVENT
+UID:f92fa97e9f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270508T200000
+DURATION:PT3H
+SUMMARY:🤘 THE NERVES 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-08-the-nerves\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-08-the-nerves
+END:VEVENT
+BEGIN:VEVENT
+UID:258f98fe7c@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270512T200000
+DURATION:PT3H
+SUMMARY:🤘 TEXTURES 🤘
+DESCRIPTION:Metal\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-12-textures\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-12-textures
+END:VEVENT
+BEGIN:VEVENT
+UID:5d0cd5a1d5@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270513T200000
+DURATION:PT3H
+SUMMARY:🤘 JAY-JAY JOHANSON 🤘
+DESCRIPTION:Pop · Elektro\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-13-jay-jay-johanson\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-13-jay-jay-johanson
+END:VEVENT
+BEGIN:VEVENT
+UID:d5dcc6e032@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270515T200000
+DURATION:PT3H
+SUMMARY:🤘 CHASING ABBEY 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-15-chasing-abbey\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-15-chasing-abbey
+END:VEVENT
+BEGIN:VEVENT
+UID:226025bae4@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270516T200000
+DURATION:PT3H
+SUMMARY:🤘 SVANEBORG KARDYB 🤘
+DESCRIPTION:Elektro · Jazz\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-16-svaneborg-kardyb\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-16-svaneborg-kardyb
+END:VEVENT
+BEGIN:VEVENT
+UID:976dd28e48@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270519T194500
+DURATION:PT3H
+SUMMARY:🤘 beslik 🤘
+DESCRIPTION:Hip-Hop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-19-beslik\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-19-beslik
+END:VEVENT
+BEGIN:VEVENT
+UID:dcca3a2221@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270522T200000
+DURATION:PT3H
+SUMMARY:🤘 BLEECH 9:3 🤘
+DESCRIPTION:Indie · Rock\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-22-bleech-9-3\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-22-bleech-9-3
+END:VEVENT
+BEGIN:VEVENT
+UID:06f4b59ea9@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270523T194500
+DURATION:PT3H
+SUMMARY:🤘 DANI LIA x YOLA 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-23-dani-lia-x-yola\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-23-dani-lia-x-yola
+END:VEVENT
+BEGIN:VEVENT
+UID:68361e21ea@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270528T200000
+DURATION:PT3H
+SUMMARY:🤘 FEWJAR 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-28-fewjar\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-28-fewjar
+END:VEVENT
+BEGIN:VEVENT
+UID:890cd42bc3@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270529T200000
+DURATION:PT3H
+SUMMARY:🤘 CRIPPLED BLACK PHOENIX 🤘
+DESCRIPTION:Psych · Rock · Experimental\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-29-crippled-black-phoenix\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-29-crippled-black-phoenix
+END:VEVENT
+BEGIN:VEVENT
+UID:d34d91bc03@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270531T200000
+DURATION:PT3H
+SUMMARY:🤘 RACING MOUNT PLEASANT 🤘
+DESCRIPTION:RACING MOUNT PLEASANT\, Corin V\nRock · Pop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-31-racing-mount-pleasant\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-31-racing-mount-pleasant
+END:VEVENT
+BEGIN:VEVENT
+UID:188d609299@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270605T200000
+DURATION:PT3H
+SUMMARY:🤘 KAUTA 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-06-05-kauta\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-06-05-kauta
+END:VEVENT
+BEGIN:VEVENT
+UID:d0d9ce4031@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270625T200000
+DURATION:PT3H
+SUMMARY:🤘 Dirty Projectors (solo) 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-06-25-dirty-projectors\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-06-25-dirty-projectors
+END:VEVENT
+BEGIN:VEVENT
+UID:ff31669816@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270716T193000
+DURATION:PT3H
+SUMMARY:🤘 THE SPITS 🤘
+DESCRIPTION:Punk · Rock\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-07-16-the-spits\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-07-16-the-spits
+END:VEVENT
+BEGIN:VEVENT
+UID:e687d272c9@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270729T200000
+DURATION:PT3H
+SUMMARY:🤘 JOHN BUSH 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-07-29-john-bush\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-07-29-john-bush
+END:VEVENT
+BEGIN:VEVENT
+UID:10120870fe@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270916T200000
+DURATION:PT3H
+SUMMARY:🤘 SIAMESE 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-09-16-siamese\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-09-16-siamese
+END:VEVENT
+BEGIN:VEVENT
+UID:960fb538e1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270925T200000
+DURATION:PT3H
+SUMMARY:🤘 Dekker 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-09-25-dekker\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-09-25-dekker
+END:VEVENT
+BEGIN:VEVENT
+UID:258588f0ba@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270930T193000
+DURATION:PT3H
+SUMMARY:🤘 NEW WAVES DAY CLUB EDITION 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-09-30-new-waves-day-club-edition\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-09-30-new-waves-day-club-edition
+END:VEVENT
+BEGIN:VEVENT
+UID:e936d96938@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271005T200000
+DURATION:PT3H
+SUMMARY:🤘 FANFARE CIOCARLIA 🤘
+DESCRIPTION:Weltmusik\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-10-17-fanfare-ciocarlia\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-10-17-fanfare-ciocarlia
+END:VEVENT
+BEGIN:VEVENT
+UID:041b9fd00c@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271019T200000
+DURATION:PT3H
+SUMMARY:🤘 KLEPTOS 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-10-19-kleptos\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-10-19-kleptos
+END:VEVENT
+BEGIN:VEVENT
+UID:b7c708750d@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271021T200000
+DURATION:PT3H
+SUMMARY:🤘 GRAILKNIGHTS 🤘
+DESCRIPTION:Metal\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-10-21-grailknights\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-10-21-grailknights
+END:VEVENT
+BEGIN:VEVENT
+UID:927d56f356@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271022T200000
+DURATION:PT3H
+SUMMARY:🤘 Gianni Suave 🤘
+DESCRIPTION:Hip-Hop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-10-22-gianni-suave\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-10-22-gianni-suave
+END:VEVENT
+BEGIN:VEVENT
+UID:ee9fff4ea6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271023T200000
+DURATION:PT3H
+SUMMARY:🤘 TONBANDGERÄT 🤘
+DESCRIPTION:Indie · Rock · Pop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-10-23-tonbandger-t\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-10-23-tonbandger-t
+END:VEVENT
+BEGIN:VEVENT
+UID:9d546ec0b9@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271025T200000
+DURATION:PT3H
+SUMMARY:🤘 BRUCHBUDE 🤘
+DESCRIPTION:Pop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-10-25-bruchbude\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-10-25-bruchbude
+END:VEVENT
+BEGIN:VEVENT
+UID:e9c8ce17a6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271030T200000
+DURATION:PT3H
+SUMMARY:🤘 SPILIF 🤘
+DESCRIPTION:Hip-Hop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-10-30-spilif\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-10-30-spilif
+END:VEVENT
+BEGIN:VEVENT
+UID:203f3c69f7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271111T200000
+DURATION:PT3H
+SUMMARY:🤘 En6O 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-11-11-en6o\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-11-11-en6o
+END:VEVENT
+BEGIN:VEVENT
+UID:145c82a45f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271113T200000
+DURATION:PT3H
+SUMMARY:🤘 LAURA COX 🤘
+DESCRIPTION:Rock · Country\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-11-13-laura-cox\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-11-13-laura-cox
+END:VEVENT
+BEGIN:VEVENT
+UID:147db0be11@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271116T200000
+DURATION:PT3H
+SUMMARY:🤘 JASCHU 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-11-16-jaschu\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-11-16-jaschu
+END:VEVENT
+BEGIN:VEVENT
+UID:0b67ba8673@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271117T200000
+DURATION:PT3H
+SUMMARY:🤘 EISBLUME 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-11-17-eisblume\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-11-17-eisblume
+END:VEVENT
+BEGIN:VEVENT
+UID:22e5780497@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271128T200000
+DURATION:PT3H
+SUMMARY:🤘 FEHLFARBEN 🤘
+DESCRIPTION:Punk\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-11-28-fehlfarben\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-11-28-fehlfarben
+END:VEVENT
+BEGIN:VEVENT
+UID:168df3fd95@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271204T200000
+DURATION:PT3H
+SUMMARY:🤘 MYLE 🤘
+DESCRIPTION:Lido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-12-04-myle\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-12-04-myle
+END:VEVENT
+BEGIN:VEVENT
+UID:7914c24f61@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271215T200000
+DURATION:PT3H
+SUMMARY:🤘 CLOUDY JUNE 🤘
+DESCRIPTION:Singer-Songwriter · Pop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-12-15-cloudy-june\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-12-15-cloudy-june
+END:VEVENT
+END:VCALENDAR

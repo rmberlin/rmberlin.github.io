@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5de8ae59ec@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270107T200000
+DURATION:PT3H
+SUMMARY:🤘 DIE VERLIERER *ZUSATZSHOW* 🤘
+DESCRIPTION:DIE VERLIERER *ZUSATZSHOW*\, Jeff Clarke\, Gina D'Orio mit Chris Imler\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: ab 15 €\nInfos & Tickets: https://www.so36.com/produkte/105160-tickets-die-verlierer-zusatzshow-so36-berlin-am-07-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/105160-tickets-die-verlierer-zusatzshow-so36-berlin-am-07-01-2027
+END:VEVENT
+END:VCALENDAR

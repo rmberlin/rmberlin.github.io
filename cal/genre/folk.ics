@@ -1,0 +1,283 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Folk · RMB
+NAME:Folk · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:1e7bfae754@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T180000
+DURATION:PT3H
+SUMMARY:🤘 ABGESAGT: Tir Nan Og - Born to Folk (ABGESAGT) 🤘
+DESCRIPTION:Folk\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nABGESAGT\nInfos & Tickets: https://badehaus-berlin.com/events/tir-nan-og-born-to-folk/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+STATUS:CANCELLED
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/tir-nan-og-born-to-folk/
+END:VEVENT
+BEGIN:VEVENT
+UID:37212c86ce@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T190000
+DURATION:PT3H
+SUMMARY:🤘 Soli Concert 🤘
+DESCRIPTION:Folk · Country · Pop · Hip-Hop\nRote Insel\, Mansteinstr. 10\, near S1 / U7 Yorckstrasse\, Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/event/berlin/rote-insel/2026-12-19/soli-concert\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Mansteinstr. 10\, near S1 / U7 Yorckstrasse\, Berlin
+URL:https://radar.squat.net/en/event/berlin/rote-insel/2026-12-19/soli-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:e929a03422@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261222T193000
+DURATION:PT3H
+SUMMARY:🤘 Konzert DUO AQUAMARINE AVE MARIS STELLA 🤘
+DESCRIPTION:Folk\nBaiz\, Schönhauser Allee 26 A\, 10435 Berlin\nEintritt: Spende\nInfos & Tickets: https://radar.squat.net/en/node/604609\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Schönhauser Allee 26 A\, 10435 Berlin
+URL:https://radar.squat.net/en/node/604609
+END:VEVENT
+BEGIN:VEVENT
+UID:222aaef8da@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270106T190000
+DURATION:PT3H
+SUMMARY:🤘 Afsky 🤘
+DESCRIPTION:Metal · Folk · Soul\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f064c88045@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270112
+SUMMARY:🤘 Ida the Young 🤘
+DESCRIPTION:Psych · Indie · Rock · Folk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270112\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270112
+END:VEVENT
+BEGIN:VEVENT
+UID:b7a8c6d089@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T190000
+DURATION:PT3H
+SUMMARY:🤘 GADOGADO #1 - ĀNJÍ + BAERK. + Leng Seong 🤘
+DESCRIPTION:GADOGADO #1 - ĀNJÍ\, BAERK.\, Leng Seong\nFolk · Pop · Hip-Hop · Elektro\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: ab 10 €\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:c60d6dd073@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T200000
+DURATION:PT3H
+SUMMARY:🤘 KUPFERGOLD 🤘
+DESCRIPTION:Folk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-01-16-kupfergold/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-01-16-kupfergold/
+END:VEVENT
+BEGIN:VEVENT
+UID:f7f268e676@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270122T200000
+DURATION:PT3H
+SUMMARY:🤘 GÖTZ WIDMANN 🤘
+DESCRIPTION:Folk\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 30\,30 €\nInfos & Tickets: https://www.so36.com/produkte/92402-tickets-goetz-widmann-so36-berlin-am-22-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/92402-tickets-goetz-widmann-so36-berlin-am-22-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:016d1b3e0a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270123T190000
+DURATION:PT3H
+SUMMARY:🤘 Transsylvanians 🤘
+DESCRIPTION:Folk\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/transsylvanians-5/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/transsylvanians-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:addd727210@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270205T190000
+DURATION:PT3H
+SUMMARY:🤘 Upupayama 🤘
+DESCRIPTION:Psych · Rock · Folk\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:4035329a64@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270219T200000
+DURATION:PT3H
+SUMMARY:🤘 HUDSON FREEMAN 🤘
+DESCRIPTION:Emo · Shoegaze · Grunge · Folk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-19-hudson-freeman/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-19-hudson-freeman/
+END:VEVENT
+BEGIN:VEVENT
+UID:6a35b1f968@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270221T200000
+DURATION:PT3H
+SUMMARY:🤘 SEAFRET 🤘
+DESCRIPTION:Indie · Rock · Folk · Pop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-02-21-seafret\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-02-21-seafret
+END:VEVENT
+BEGIN:VEVENT
+UID:01999f4344@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270222
+SUMMARY:🤘 Honig & Meursault - stupid love tour 2027! (2x folk / indie-pop / songwriter) 🤘
+DESCRIPTION:Honig & Meursault - stupid love tour 2027! (2x folk\, indie-pop\, songwriter)\nNoise · Indie · Rock · Folk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270222\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270222
+END:VEVENT
+BEGIN:VEVENT
+UID:a26edea7c7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270226
+SUMMARY:🤘 Der Wankende Wolf 🤘
+DESCRIPTION:Ska · Punk · Rock · Folk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270226\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270226
+END:VEVENT
+BEGIN:VEVENT
+UID:3ee45183cf@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270303
+SUMMARY:🤘 Palinstar 🤘
+DESCRIPTION:Indie · Rock · Folk · Country\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270303\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270303
+END:VEVENT
+BEGIN:VEVENT
+UID:766ae0f23f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270305T200000
+DURATION:PT3H
+SUMMARY:🤘 PUNKROCK EXPLOSION VOL. 5 🤘
+DESCRIPTION:Hardcore · Oi! · Punk · Folk\nArchiv Potsdam\, Leipziger Straße 60\, 14473 Potsdam\nEintritt: Abendkasse\nInfos & Tickets: https://archiv-potsdam.de/events/event/punkrock-explosion-vol-5/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Leipziger Straße 60\, 14473 Potsdam
+URL:https://archiv-potsdam.de/events/event/punkrock-explosion-vol-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:761bf759a6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270323T200000
+DURATION:PT3H
+SUMMARY:🤘 POKEY LAFARGE 🤘
+DESCRIPTION:Folk\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-23-pokey-lafarge\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-23-pokey-lafarge
+END:VEVENT
+BEGIN:VEVENT
+UID:99b71ec2cf@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270327T190000
+DURATION:PT3H
+SUMMARY:🤘 Hoist The Colors / The Hornets 🤘
+DESCRIPTION:Hoist The Colors\, The Hornets\nPunk · Garage · Folk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:892a8ce589@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270328T190000
+DURATION:PT3H
+SUMMARY:🤘 Josh & The Dirty Rags 🤘
+DESCRIPTION:Folk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:81141e5099@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270410T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: Keo 🤘
+DESCRIPTION:Grunge · Rock · Folk\nHole44\, Hermannstraße 146\, 12051 Berlin\nAUSVERKAUFT\nInfos & Tickets: https://hole-berlin.de/event/2027-04-10-keo/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-10-keo/
+END:VEVENT
+BEGIN:VEVENT
+UID:f85650db51@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270421
+SUMMARY:🤘 Marla Moya 🤘
+DESCRIPTION:Psych · Indie · Singer-Songwriter · Folk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270421\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270421
+END:VEVENT
+BEGIN:VEVENT
+UID:7a746f56c1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270423T200000
+DURATION:PT3H
+SUMMARY:🤘 Haggefugg 🤘
+DESCRIPTION:Rock · Folk\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/haggefugg-111656484\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/haggefugg-111656484
+END:VEVENT
+BEGIN:VEVENT
+UID:ece3463b8e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270513
+SUMMARY:🤘 Naima Bock 🤘
+DESCRIPTION:Indie · Folk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270513\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270513
+END:VEVENT
+END:VCALENDAR

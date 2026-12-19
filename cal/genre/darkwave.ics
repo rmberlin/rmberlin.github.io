@@ -1,0 +1,167 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Darkwave · RMB
+NAME:Darkwave · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:364e26d2bd@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261221T210000
+DURATION:PT3H
+SUMMARY:🤘 Jul Club 2026 🤘
+DESCRIPTION:Post-Punk · Industrial · Darkwave · Indie\nDunckerclub\, Dunckerstraße 64\, 10439 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.dunckerclub.de/start.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Dunckerstraße 64\, 10439 Berlin
+URL:https://www.dunckerclub.de/start.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e3a5c6d3d6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261228T210000
+DURATION:PT3H
+SUMMARY:🤘 Dark Mønday 🤘
+DESCRIPTION:Post-Punk · Industrial · Darkwave · Indie\nDunckerclub\, Dunckerstraße 64\, 10439 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.dunckerclub.de/start.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Dunckerstraße 64\, 10439 Berlin
+URL:https://www.dunckerclub.de/start.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dc496dd97a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270205T200000
+DURATION:PT3H
+SUMMARY:🤘 Dina Summer 🤘
+DESCRIPTION:Post-Punk · Punk · Darkwave · Indie\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-05-dina-summer/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-05-dina-summer/
+END:VEVENT
+BEGIN:VEVENT
+UID:b7fc947a92@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270208
+SUMMARY:🤘 Venin Carmin 🤘
+DESCRIPTION:Punk · Darkwave · Grunge · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270208\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270208
+END:VEVENT
+BEGIN:VEVENT
+UID:9c9595d347@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270211T190000
+DURATION:PT3H
+SUMMARY:🤘 Theo Vandenhoff + Body Shop 🤘
+DESCRIPTION:Theo Vandenhoff\, Body Shop\nPost-Punk · Metal · Darkwave · Pop\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: 22\,40 €\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:c2c08ec7ed@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270218T200000
+DURATION:PT3H
+SUMMARY:🤘 Brighter Death Now 🤘
+DESCRIPTION:Darkwave\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/brighter-death-now-111696289\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/brighter-death-now-111696289
+END:VEVENT
+BEGIN:VEVENT
+UID:f7eeae6707@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270220T203000
+DURATION:PT3H
+SUMMARY:🤘 DARKWAYS (Dark Wave Es) 🤘
+DESCRIPTION:Darkwave\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 22 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/darkways-(dark-wave-es).html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/darkways-(dark-wave-es).html
+END:VEVENT
+BEGIN:VEVENT
+UID:b6d25d945f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270220T220000
+DURATION:PT3H
+SUMMARY:🤘 Super Schwarzes Berlin 🤘
+DESCRIPTION:Darkwave\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/super-schwarzes-berlin-111719956\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/super-schwarzes-berlin-111719956
+END:VEVENT
+BEGIN:VEVENT
+UID:967a56028c@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270413T200000
+DURATION:PT3H
+SUMMARY:🤘 GHØSTKID 🤘
+DESCRIPTION:Metal · Industrial · Darkwave · Psych\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-13-ghostkid/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-13-ghostkid/
+END:VEVENT
+BEGIN:VEVENT
+UID:45574eb45e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270416T200000
+DURATION:PT3H
+SUMMARY:🤘 GIRLS UNDER GLASS + SUPPORT 🤘
+DESCRIPTION:Darkwave\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 25\,75 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/girls-under-glass-support.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/girls-under-glass-support.html
+END:VEVENT
+BEGIN:VEVENT
+UID:5d23296ad9@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270422T190000
+DURATION:PT3H
+SUMMARY:🤘 KINGDOM OF GIANTS 🤘
+DESCRIPTION:Punk · Metal · Darkwave · Elektro\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-22-kingdom-of-giants/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-22-kingdom-of-giants/
+END:VEVENT
+BEGIN:VEVENT
+UID:d2997c8cde@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270423T200000
+DURATION:PT3H
+SUMMARY:🤘 Pure Obsessions & Red Nights + Nico Amara… 🤘
+DESCRIPTION:Industrial · Darkwave · Rock\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 17 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/pure-obsessions-and-red-nights-nico-amara-urban-spree-berlin.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/pure-obsessions-and-red-nights-nico-amara-urban-spree-berlin.html
+END:VEVENT
+BEGIN:VEVENT
+UID:88afc5a085@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271001T200000
+DURATION:PT3H
+SUMMARY:🤘 PROJECT PITCHFORK 🤘
+DESCRIPTION:PROJECT PITCHFORK\, HER OWN WORLD\nDarkwave · Pop · Elektro · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-10-01-project-pitchfork\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-10-01-project-pitchfork
+END:VEVENT
+END:VCALENDAR

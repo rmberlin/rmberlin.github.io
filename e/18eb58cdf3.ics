@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:18eb58cdf3@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270509T190000
+DURATION:PT3H
+SUMMARY:🤘 ENDE TRUBEL & GRANT – Tour 2027 🤘
+DESCRIPTION:Urban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 22\,17 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/ende-trubel-and-grant-%E2%80%93-tour-2027.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/ende-trubel-and-grant-%E2%80%93-tour-2027.html
+END:VEVENT
+END:VCALENDAR

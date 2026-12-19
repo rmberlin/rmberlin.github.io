@@ -1,0 +1,720 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Wild at Heart · RMB
+NAME:Wild at Heart · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:568bb14f54@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T190000
+DURATION:PT3H
+SUMMARY:🤘 Organic Fat / Tomas Tulpe 🤘
+DESCRIPTION:Organic Fat\, Tomas Tulpe\nRock · Pop\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:9b94e639a5@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261230T190000
+DURATION:PT3H
+SUMMARY:🤘 She-Male Trouble / Angora Club 🤘
+DESCRIPTION:She-Male Trouble\, Angora Club\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:5d907465d1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261231T190000
+DURATION:PT3H
+SUMMARY:🤘 Klingonz / Evil Devil / Church Of Confidence 🤘
+DESCRIPTION:Klingonz\, Evil Devil\, Church Of Confidence\nPunk · Psych\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:bb8def85ba@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270102T190000
+DURATION:PT3H
+SUMMARY:🤘 Knattertones 🤘
+DESCRIPTION:Ska\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:8e6511f583@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270106T210000
+DURATION:PT3H
+SUMMARY:🤘 Eden Cami 🤘
+DESCRIPTION:Indie\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: frei\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:60981e880c@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270108T190000
+DURATION:PT3H
+SUMMARY:🤘 Veto / Barking Spiders 🤘
+DESCRIPTION:Veto\, Barking Spiders\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:18a342eda0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270109T190000
+DURATION:PT3H
+SUMMARY:🤘 Springless / Uncle Dave 🤘
+DESCRIPTION:Springless\, Uncle Dave\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:2c6e8eca00@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270113T210000
+DURATION:PT3H
+SUMMARY:🤘 Die dunkle Seite der Discokugel 🤘
+DESCRIPTION:Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: frei\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:b7498c1686@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270115T190000
+DURATION:PT3H
+SUMMARY:🤘 Eight Piece Box / Pornscars 🤘
+DESCRIPTION:Eight Piece Box\, Pornscars\nPunk · Garage · Rock\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:b7d16c7293@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T190000
+DURATION:PT3H
+SUMMARY:🤘 The Zipheads / The Infamous Rob Raw Combo 🤘
+DESCRIPTION:The Zipheads\, The Infamous Rob Raw Combo\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:44970ee9cd@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270120T210000
+DURATION:PT3H
+SUMMARY:🤘 Undead Abuelas 🤘
+DESCRIPTION:Rock\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: frei\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:3466007753@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270122T190000
+DURATION:PT3H
+SUMMARY:🤘 Void Queen / Nize 🤘
+DESCRIPTION:Void Queen\, Nize\nPunk · Rock · Pop\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:9b7a7b443e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270123T190000
+DURATION:PT3H
+SUMMARY:🤘 Acuario Cosmico 🤘
+DESCRIPTION:Wild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:751b8d24e2@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270127T190000
+DURATION:PT3H
+SUMMARY:🤘 Lowmind 🤘
+DESCRIPTION:Wild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: frei\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:01fa111153@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270129T190000
+DURATION:PT3H
+SUMMARY:🤘 The Blue Velvets / Romp`n`Stomp 🤘
+DESCRIPTION:The Blue Velvets\, Romp`n`Stomp\nRock · Country\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:48080369bb@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270130T190000
+DURATION:PT3H
+SUMMARY:🤘 Los Banditos / Werner Brown & The Rocket Flames 🤘
+DESCRIPTION:Los Banditos\, Werner Brown & The Rocket Flames\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:45baf8d8a6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270205T190000
+DURATION:PT3H
+SUMMARY:🤘 Vicious Victorious / Not Your Mother 🤘
+DESCRIPTION:Vicious Victorious\, Not Your Mother\nPunk · Rock\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:956097c1df@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270206T190000
+DURATION:PT3H
+SUMMARY:🤘 The Devil N Us / Blue Rockin / Roadkill Munchers 🤘
+DESCRIPTION:The Devil N Us\, Blue Rockin\, Roadkill Munchers\nPsych\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:807064defa@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270210T210000
+DURATION:PT3H
+SUMMARY:🤘 Lutzilla 🤘
+DESCRIPTION:Indie · Pop\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: frei\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:3f37902dde@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270212T190000
+DURATION:PT3H
+SUMMARY:🤘 Kon Sameti / Blacksmith 🤘
+DESCRIPTION:Kon Sameti\, Blacksmith\nPsych · Rock\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:9267df7148@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270213T190000
+DURATION:PT3H
+SUMMARY:🤘 WHAT / The Resets / Sprung Ins Leere 🤘
+DESCRIPTION:WHAT\, The Resets\, Sprung Ins Leere\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:09f4b3e5b0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270217T210000
+DURATION:PT3H
+SUMMARY:🤘 Franziskas Erben 🤘
+DESCRIPTION:Punk · Pop\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: frei\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:9e5cb7b6c3@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270219T190000
+DURATION:PT3H
+SUMMARY:🤘 Black Magic Six / Top Secret Rock Stars 🤘
+DESCRIPTION:Black Magic Six\, Top Secret Rock Stars\nRock · Blues\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:4c8c378d1e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270220T190000
+DURATION:PT3H
+SUMMARY:🤘 Phantom Rockers / The Ripmen 🤘
+DESCRIPTION:Phantom Rockers\, The Ripmen\nPsych\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:1ea819d92d@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270224T210000
+DURATION:PT3H
+SUMMARY:🤘 Lunar Space Tapes 🤘
+DESCRIPTION:Psych · Rock\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: frei\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:3436a379a6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270226T190000
+DURATION:PT3H
+SUMMARY:🤘 King Kong Calls / Arvid Noir 🤘
+DESCRIPTION:King Kong Calls\, Arvid Noir\nIndie · Rock · Blues\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:b8dafe0c8a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270227T190000
+DURATION:PT3H
+SUMMARY:🤘 The Crimson Ghosts / Derry 🤘
+DESCRIPTION:The Crimson Ghosts\, Derry\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:cb1f0e7e9f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270303T210000
+DURATION:PT3H
+SUMMARY:🤘 Ghost Moon Echo 🤘
+DESCRIPTION:Indie\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: frei\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:37d3e8e538@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270304T190000
+DURATION:PT3H
+SUMMARY:🤘 Los Fastidios / Kackbratze 🤘
+DESCRIPTION:Los Fastidios\, Kackbratze\nSka · Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:f24ac0a78b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270305T190000
+DURATION:PT3H
+SUMMARY:🤘 Mad Lynx / Bonsai Kitten 🤘
+DESCRIPTION:Mad Lynx\, Bonsai Kitten\nPunk · Rock\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:aec7d6e298@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270306T190000
+DURATION:PT3H
+SUMMARY:🤘 The Jackets / SuxSuxSux / The Viceroyes 🤘
+DESCRIPTION:The Jackets\, SuxSuxSux\, The Viceroyes\nPunk · Garage\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:298fc57a94@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270307T190000
+DURATION:PT3H
+SUMMARY:🤘 TV Smith & The Bored Teenagers / Hell Angry 🤘
+DESCRIPTION:TV Smith & The Bored Teenagers\, Hell Angry\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:8f2ec7d382@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270310T210000
+DURATION:PT3H
+SUMMARY:🤘 Attacke Pankow 🤘
+DESCRIPTION:Indie\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: frei\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:630e4427bf@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270312T190000
+DURATION:PT3H
+SUMMARY:🤘 South Sardinian Scum / Slackers Bunch 🤘
+DESCRIPTION:South Sardinian Scum\, Slackers Bunch\nPsych\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:a496348355@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270313T190000
+DURATION:PT3H
+SUMMARY:🤘 Van Tastik 🤘
+DESCRIPTION:Wild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:5ce28f287f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270319T190000
+DURATION:PT3H
+SUMMARY:🤘 Spa Tacos & The Flamingos / Lucerna 🤘
+DESCRIPTION:Spa Tacos & The Flamingos\, Lucerna\nPsych · Rock\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:e13130a31a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270320T190000
+DURATION:PT3H
+SUMMARY:🤘 Andrew James SDG alias Ski-King 🤘
+DESCRIPTION:Country\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:7d1e2d70c5@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270324T190000
+DURATION:PT3H
+SUMMARY:🤘 Karonte 🤘
+DESCRIPTION:Metal\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: frei\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:be7fe6c6ca@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270326T190000
+DURATION:PT3H
+SUMMARY:🤘 Antagonizers ATL / The Bouletzz 🤘
+DESCRIPTION:Antagonizers ATL\, The Bouletzz\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:99b71ec2cf@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270327T190000
+DURATION:PT3H
+SUMMARY:🤘 Hoist The Colors / The Hornets 🤘
+DESCRIPTION:Hoist The Colors\, The Hornets\nPunk · Garage · Folk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:892a8ce589@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270328T190000
+DURATION:PT3H
+SUMMARY:🤘 Josh & The Dirty Rags 🤘
+DESCRIPTION:Folk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:9f024656ea@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270401T190000
+DURATION:PT3H
+SUMMARY:🤘 The Empire Strikes / The Love Rockets 🤘
+DESCRIPTION:The Empire Strikes\, The Love Rockets\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:0ac7dea047@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270402T190000
+DURATION:PT3H
+SUMMARY:🤘 Old Thieves / Faster Disaster 🤘
+DESCRIPTION:Old Thieves\, Faster Disaster\nPunk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:4651697a2d@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270407T210000
+DURATION:PT3H
+SUMMARY:🤘 Trash Trucks 🤘
+DESCRIPTION:Pop\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: frei\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:4bf0227671@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270409T190000
+DURATION:PT3H
+SUMMARY:🤘 OHL / Vorsicht Stufe 🤘
+DESCRIPTION:OHL\, Vorsicht Stufe\nOi! · Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:a866ecd3e1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270410T190000
+DURATION:PT3H
+SUMMARY:🤘 The Devils 🤘
+DESCRIPTION:Rock\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:cbee687bfb@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270414T190000
+DURATION:PT3H
+SUMMARY:🤘 Venerea / Dankeschatz 🤘
+DESCRIPTION:Venerea\, Dankeschatz\nHardcore · Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:93fc0a6f94@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270415T190000
+DURATION:PT3H
+SUMMARY:🤘 Riot City Radio 🤘
+DESCRIPTION:Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:b865746291@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270416T190000
+DURATION:PT3H
+SUMMARY:🤘 Black Rock 🤘
+DESCRIPTION:Psych\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:c5903e4c25@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270423T190000
+DURATION:PT3H
+SUMMARY:🤘 The Psychonauts 🤘
+DESCRIPTION:Wild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:cd2c2a8a83@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270424T190000
+DURATION:PT3H
+SUMMARY:🤘 The Movement / Sonic Beat Explosion 🤘
+DESCRIPTION:The Movement\, Sonic Beat Explosion\nRock · Pop\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:d465b8841e@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270430T190000
+DURATION:PT3H
+SUMMARY:🤘 Sociedad Armada / Scarves & Fire 🤘
+DESCRIPTION:Sociedad Armada\, Scarves & Fire\nHardcore · Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:e00399f921@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270507T190000
+DURATION:PT3H
+SUMMARY:🤘 Melones 🤘
+DESCRIPTION:Wild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:74ca16a5fc@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270508T190000
+DURATION:PT3H
+SUMMARY:🤘 The Peacocks 🤘
+DESCRIPTION:Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:1e4a1ee06b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270515T190000
+DURATION:PT3H
+SUMMARY:🤘 The DeRellas 🤘
+DESCRIPTION:Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:b3238b6261@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270521T190000
+DURATION:PT3H
+SUMMARY:🤘 Argies / Allee Der Diktatoren 🤘
+DESCRIPTION:Argies\, Allee Der Diktatoren\nPunk · Rock\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:6cd4549864@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270529T190000
+DURATION:PT3H
+SUMMARY:🤘 Total Chaos 🤘
+DESCRIPTION:Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:48db1d44c0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270611T190000
+DURATION:PT3H
+SUMMARY:🤘 Mondo Generator / Gorelem 🤘
+DESCRIPTION:Mondo Generator\, Gorelem\nStoner · Noise · Rock\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:3e21d575b1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270724T190000
+DURATION:PT3H
+SUMMARY:🤘 Avengers 🤘
+DESCRIPTION:Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+END:VCALENDAR

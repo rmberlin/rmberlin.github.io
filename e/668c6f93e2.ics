@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:668c6f93e2@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271023T200000
+DURATION:PT3H
+SUMMARY:🤘 24/7 DIVA HEAVEN (DIVA FEST) 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 28 €\nInfos & Tickets: https://www.so36.com/produkte/104984-tickets-24-7-diva-heaven-diva-fest-so36-berlin-am-23-10-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104984-tickets-24-7-diva-heaven-diva-fest-so36-berlin-am-23-10-2027
+END:VEVENT
+END:VCALENDAR

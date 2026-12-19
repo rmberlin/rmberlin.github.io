@@ -1,0 +1,371 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Hip-Hop · RMB
+NAME:Hip-Hop · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:37212c86ce@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T190000
+DURATION:PT3H
+SUMMARY:🤘 Soli Concert 🤘
+DESCRIPTION:Folk · Country · Pop · Hip-Hop\nRote Insel\, Mansteinstr. 10\, near S1 / U7 Yorckstrasse\, Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/event/berlin/rote-insel/2026-12-19/soli-concert\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Mansteinstr. 10\, near S1 / U7 Yorckstrasse\, Berlin
+URL:https://radar.squat.net/en/event/berlin/rote-insel/2026-12-19/soli-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:cd185ae122@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T200000
+DURATION:PT3H
+SUMMARY:🤘 VEYSEL 🤘
+DESCRIPTION:Hip-Hop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2026-12-19-veysel/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2026-12-19-veysel/
+END:VEVENT
+BEGIN:VEVENT
+UID:af6af94b36@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261225T190000
+DURATION:PT3H
+SUMMARY:🤘 Klinge Komplex / Carmel Zoum 🤘
+DESCRIPTION:Klinge Komplex\, Carmel Zoum\nPunk · Hip-Hop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20261225\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261225
+END:VEVENT
+BEGIN:VEVENT
+UID:696702e6e7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261229T183000
+DURATION:PT3H
+SUMMARY:🤘 B-Aspärger / Pet the Cat / Cruor Hilla 🤘
+DESCRIPTION:B-Aspärger\, Pet the Cat\, Cruor Hilla\nPunk · Hip-Hop\nCafe Köpenick\, Seelenbinderstr. 54\, 12555 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/604938\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Seelenbinderstr. 54\, 12555 Berlin
+URL:https://radar.squat.net/en/node/604938
+END:VEVENT
+BEGIN:VEVENT
+UID:d333957a21@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261229T230000
+DURATION:PT3H
+SUMMARY:🤘 Super Tuesday 🤘
+DESCRIPTION:Hip-Hop · Disco\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/super-tuesday-111693344\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/super-tuesday-111693344
+END:VEVENT
+BEGIN:VEVENT
+UID:b8e1728379@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261230T220000
+DURATION:PT3H
+SUMMARY:🤘 End of Year RUMBLE 🤘
+DESCRIPTION:Hip-Hop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/end-of-year-rumble-3/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/end-of-year-rumble-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:19d666e80a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261231T220000
+DURATION:PT3H
+SUMMARY:🤘 NYE PARTY 🤘
+DESCRIPTION:Indie · Rock · Pop · Hip-Hop\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/nye-party-111637375\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/nye-party-111637375
+END:VEVENT
+BEGIN:VEVENT
+UID:ba9b333672@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270108T190000
+DURATION:PT3H
+SUMMARY:🤘 Antinationaler Neujahrsempfang – Power Puff Antifa Party! 🤘
+DESCRIPTION:Pop · Hip-Hop\nabout blank\, Markgrafendamm 24c\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/607291\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Markgrafendamm 24c\, 10245 Berlin
+URL:https://radar.squat.net/en/node/607291
+END:VEVENT
+BEGIN:VEVENT
+UID:b7a8c6d089@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T190000
+DURATION:PT3H
+SUMMARY:🤘 GADOGADO #1 - ĀNJÍ + BAERK. + Leng Seong 🤘
+DESCRIPTION:GADOGADO #1 - ĀNJÍ\, BAERK.\, Leng Seong\nFolk · Pop · Hip-Hop · Elektro\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: ab 10 €\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:338f0b47c3@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270122T190000
+DURATION:PT3H
+SUMMARY:🤘 Dramatist + Gebrüder Manns 🤘
+DESCRIPTION:Dramatist\, Gebrüder Manns\nMetal · Hip-Hop\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:38063c70c1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:🤘 ASTORE 🤘
+DESCRIPTION:Hip-Hop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270128\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270128
+END:VEVENT
+BEGIN:VEVENT
+UID:fe1d215235@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270129T190000
+DURATION:PT3H
+SUMMARY:🤘 Berlin Rap Night & Friends 🤘
+DESCRIPTION:Hip-Hop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/berlin-rap-night-friends/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/berlin-rap-night-friends/
+END:VEVENT
+BEGIN:VEVENT
+UID:d768888e11@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270211T190000
+DURATION:PT3H
+SUMMARY:🤘 Off the Rails #10: D.$ahin & BAT ZOO 🤘
+DESCRIPTION:Soul · Hip-Hop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/off-the-rails-10-d-ahin-bat-zoo/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/off-the-rails-10-d-ahin-bat-zoo/
+END:VEVENT
+BEGIN:VEVENT
+UID:b78b81f837@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270218T190000
+DURATION:PT3H
+SUMMARY:🤘 Timey 🤘
+DESCRIPTION:Hip-Hop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/timey/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/timey/
+END:VEVENT
+BEGIN:VEVENT
+UID:cb4f3fb6d4@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270219T233000
+DURATION:PT3H
+SUMMARY:🤘 ¡Wepa! Bunny 🤘
+DESCRIPTION:Hip-Hop · Reggae\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/wepa-bunny-2/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/wepa-bunny-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:22d385b419@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270224T190000
+DURATION:PT3H
+SUMMARY:🤘 Forever Pavot 🤘
+DESCRIPTION:Pop · Hip-Hop · Elektro\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:154f67f777@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270225T190000
+DURATION:PT3H
+SUMMARY:🤘 Doodseskader 🤘
+DESCRIPTION:Metal · Hip-Hop\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:4cee833405@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270226T200000
+DURATION:PT3H
+SUMMARY:🤘 Union 1850 & Lupus & Lucky L 🤘
+DESCRIPTION:Hip-Hop\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/union-1850-lupus-lucky-l-111651509\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/union-1850-lupus-lucky-l-111651509
+END:VEVENT
+BEGIN:VEVENT
+UID:39e5e4f53f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270227T190000
+DURATION:PT3H
+SUMMARY:🤘 Max Grimm 🤘
+DESCRIPTION:Pop · Hip-Hop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/max-grimm-3/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/max-grimm-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:31004ea51a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270305T181500
+DURATION:PT3H
+SUMMARY:🤘 Silla & Friends 🤘
+DESCRIPTION:Hip-Hop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/silla-friends/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/silla-friends/
+END:VEVENT
+BEGIN:VEVENT
+UID:36aa47c05f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270306T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: HINTERLANDGANG 🤘
+DESCRIPTION:Hip-Hop\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 25\,30 €\nAUSVERKAUFT\nInfos & Tickets: https://www.so36.com/produkte/92038-tickets-hinterlandgang-so36-berlin-am-06-03-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/92038-tickets-hinterlandgang-so36-berlin-am-06-03-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:c8b8d7eca6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270306T200000
+DURATION:PT3H
+SUMMARY:🤘 AHZUMJOT 🤘
+DESCRIPTION:Hip-Hop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-06-ahzumjot\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-06-ahzumjot
+END:VEVENT
+BEGIN:VEVENT
+UID:5deabcfaa4@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270307T200000
+DURATION:PT3H
+SUMMARY:🤘 CUNNINLYNGUISTS 🤘
+DESCRIPTION:Hip-Hop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-07-cunninlynguists\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-07-cunninlynguists
+END:VEVENT
+BEGIN:VEVENT
+UID:36c40868b5@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270319T200000
+DURATION:PT3H
+SUMMARY:🤘 PA SPORTS 🤘
+DESCRIPTION:Hip-Hop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-19-pa-sports/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-19-pa-sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:74d1d219f8@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270403T200000
+DURATION:PT3H
+SUMMARY:🤘 PAPKE 🤘
+DESCRIPTION:Hip-Hop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-03-papke\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-03-papke
+END:VEVENT
+BEGIN:VEVENT
+UID:dc1ace6480@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270430T235900
+DURATION:PT3H
+SUMMARY:🤘 RAP ÜBER HASS! - PARTY 🤘
+DESCRIPTION:Hip-Hop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-04-30-rap--ber-hass----party\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-04-30-rap--ber-hass----party
+END:VEVENT
+BEGIN:VEVENT
+UID:976dd28e48@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270519T194500
+DURATION:PT3H
+SUMMARY:🤘 beslik 🤘
+DESCRIPTION:Hip-Hop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-19-beslik\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-19-beslik
+END:VEVENT
+BEGIN:VEVENT
+UID:033f1194d9@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270528T200000
+DURATION:PT3H
+SUMMARY:🤘 BRAKENCE 🤘
+DESCRIPTION:Pop · Hip-Hop\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-05-28-brakence\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-05-28-brakence
+END:VEVENT
+BEGIN:VEVENT
+UID:927d56f356@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271022T200000
+DURATION:PT3H
+SUMMARY:🤘 Gianni Suave 🤘
+DESCRIPTION:Hip-Hop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-10-22-gianni-suave\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-10-22-gianni-suave
+END:VEVENT
+BEGIN:VEVENT
+UID:e9c8ce17a6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271030T200000
+DURATION:PT3H
+SUMMARY:🤘 SPILIF 🤘
+DESCRIPTION:Hip-Hop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-10-30-spilif\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-10-30-spilif
+END:VEVENT
+END:VCALENDAR

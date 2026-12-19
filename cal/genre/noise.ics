@@ -1,0 +1,197 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Noise · RMB
+NAME:Noise · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:3cdb2e71b7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261221T190000
+DURATION:PT3H
+SUMMARY:🤘 Jaguwar / Crush Tones 🤘
+DESCRIPTION:Jaguwar\, Crush Tones\nShoegaze · Noise · Indie · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20261221\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261221
+END:VEVENT
+BEGIN:VEVENT
+UID:f0e2934e87@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261231T190000
+DURATION:PT3H
+SUMMARY:🤘 Third Lung / Big Gainer 🤘
+DESCRIPTION:Third Lung\, Big Gainer\, Milemarker\nPunk · Shoegaze · Noise · Funk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Spende\nInfos & Tickets: https://schokoladen-mitte.de/#e20261231\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261231
+END:VEVENT
+BEGIN:VEVENT
+UID:8f97b31547@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270109
+SUMMARY:🤘 Rat Hole / Not The Ones 🤘
+DESCRIPTION:Rat Hole\, Not The Ones\nPost-Punk · Punk · Noise · Indie\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270109\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270109
+END:VEVENT
+BEGIN:VEVENT
+UID:f571722f30@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270114
+SUMMARY:🤘 MIGHT / Alphatrip 🤘
+DESCRIPTION:MIGHT\, Alphatrip\nPunk · Metal · Psych · Noise\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270114\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270114
+END:VEVENT
+BEGIN:VEVENT
+UID:2cedc83c5f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270123T190000
+DURATION:PT3H
+SUMMARY:🤘 Hellzel + Crashpad + Tough Mother 🤘
+DESCRIPTION:Hellzel\, Crashpad\, Tough Mother\nMetal · Stoner · Noise · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:b9f8af3a60@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270129T193000
+DURATION:PT3H
+SUMMARY:🤘 GILLA BAND 🤘
+DESCRIPTION:GILLA BAND\, MAKESHIFT ART BAR\nPost-Punk · Noise · Rock\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 27 €\nInfos & Tickets: https://www.so36.com/produkte/93902-tickets-gilla-band-so36-berlin-am-29-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/93902-tickets-gilla-band-so36-berlin-am-29-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:d4461d34b7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:🤘 Emperor X 🤘
+DESCRIPTION:Post-Punk · Punk · Psych · Noise\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270129\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270129
+END:VEVENT
+BEGIN:VEVENT
+UID:d3997cadd2@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270130T190000
+DURATION:PT3H
+SUMMARY:🤘 NAPALM DEATH + MISERY INDEX + AUTHOR & PUNISHER 🤘
+DESCRIPTION:NAPALM DEATH\, MISERY INDEX\, AUTHOR & PUNISHER\, HABAK\, PIECE\nGrind · Metal · Industrial · Noise\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-01-30-napalm-death---misery-index---author---punisher\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-01-30-napalm-death---misery-index---author---punisher
+END:VEVENT
+BEGIN:VEVENT
+UID:8b11b41b55@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270204
+SUMMARY:🤘 KULK 🤘
+DESCRIPTION:Metal · Noise · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270204\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270204
+END:VEVENT
+BEGIN:VEVENT
+UID:c95e479465@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270206T190000
+DURATION:PT3H
+SUMMARY:🤘 Dope Purple 🤘
+DESCRIPTION:Punk · Stoner · Psych · Noise\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:317a80c5a2@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270206T190000
+DURATION:PT3H
+SUMMARY:🤘 Voodoo Beach 🤘
+DESCRIPTION:Post-Punk · Noise · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:05afac6a91@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270215T190000
+DURATION:PT3H
+SUMMARY:🤘 Aerial Salad 🤘
+DESCRIPTION:Post-Punk · Noise · Rock\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/aerial-salad/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/aerial-salad/
+END:VEVENT
+BEGIN:VEVENT
+UID:01999f4344@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270222
+SUMMARY:🤘 Honig & Meursault - stupid love tour 2027! (2x folk / indie-pop / songwriter) 🤘
+DESCRIPTION:Honig & Meursault - stupid love tour 2027! (2x folk\, indie-pop\, songwriter)\nNoise · Indie · Rock · Folk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270222\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270222
+END:VEVENT
+BEGIN:VEVENT
+UID:47abd772fb@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270322
+SUMMARY:🤘 Jamie Perrett 🤘
+DESCRIPTION:Post-Punk · Noise · Indie · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270322\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270322
+END:VEVENT
+BEGIN:VEVENT
+UID:30fe81ca7a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270327
+SUMMARY:🤘 Desperate Journalist / Shoun Shoun 🤘
+DESCRIPTION:Desperate Journalist\, Shoun Shoun\nPost-Punk · Noise · Indie · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270327\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270327
+END:VEVENT
+BEGIN:VEVENT
+UID:48db1d44c0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270611T190000
+DURATION:PT3H
+SUMMARY:🤘 Mondo Generator / Gorelem 🤘
+DESCRIPTION:Mondo Generator\, Gorelem\nStoner · Noise · Rock\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Loge · RMB
+NAME:Loge · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2c1a3536ad@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T190000
+DURATION:PT3H
+SUMMARY:🤘 The Name Abides + Volcano Victims 🤘
+DESCRIPTION:The Name Abides\, Volcano Victims\nLoge\, Kinzigstraße\, 10247 Berlin\nEintritt: 12\,30 €\nInfos & Tickets: https://www.loge-berlin.org/event-details/the-name-abides-volcano-victims\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kinzigstraße\, 10247 Berlin
+URL:https://www.loge-berlin.org/event-details/the-name-abides-volcano-victims
+END:VEVENT
+BEGIN:VEVENT
+UID:450058cf77@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270115T190000
+DURATION:PT3H
+SUMMARY:🤘 WHERE'S FRANKIE + YETZT 🤘
+DESCRIPTION:WHERE'S FRANKIE\, YETZT\nLoge\, Kinzigstraße\, 10247 Berlin\nEintritt: 12\,30 €\nInfos & Tickets: https://www.loge-berlin.org/event-details/wheres-frankie-yetzt\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kinzigstraße\, 10247 Berlin
+URL:https://www.loge-berlin.org/event-details/wheres-frankie-yetzt
+END:VEVENT
+BEGIN:VEVENT
+UID:a885880dff@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270123T190000
+DURATION:PT3H
+SUMMARY:🤘 BANDEJA + WHISKER FOR PRESIDENT + ARA LIL YOON 🤘
+DESCRIPTION:BANDEJA\, WHISKER FOR PRESIDENT\, ARA LIL YOON\nLoge\, Kinzigstraße\, 10247 Berlin\nEintritt: 12\,30 €\nInfos & Tickets: https://www.loge-berlin.org/event-details/bandeja-whisker-for-president-ara-lil-yoon\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kinzigstraße\, 10247 Berlin
+URL:https://www.loge-berlin.org/event-details/bandeja-whisker-for-president-ara-lil-yoon
+END:VEVENT
+BEGIN:VEVENT
+UID:24571650b1@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270219T190000
+DURATION:PT3H
+SUMMARY:🤘 MUD PIT + SUBZEN 🤘
+DESCRIPTION:MUD PIT\, SUBZEN\nLoge\, Kinzigstraße\, 10247 Berlin\nEintritt: 12\,30 €\nInfos & Tickets: https://www.loge-berlin.org/event-details/mud-pit-subzen\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kinzigstraße\, 10247 Berlin
+URL:https://www.loge-berlin.org/event-details/mud-pit-subzen
+END:VEVENT
+BEGIN:VEVENT
+UID:35f5128b95@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270220T190000
+DURATION:PT3H
+SUMMARY:🤘 EYESORES + BERLINER DOOM 🤘
+DESCRIPTION:EYESORES\, BERLINER DOOM\nMetal\nLoge\, Kinzigstraße\, 10247 Berlin\nEintritt: 12\,30 €\nInfos & Tickets: https://www.loge-berlin.org/event-details/eyesores-berliner-doom\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kinzigstraße\, 10247 Berlin
+URL:https://www.loge-berlin.org/event-details/eyesores-berliner-doom
+END:VEVENT
+BEGIN:VEVENT
+UID:3ef67becfc@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270226T190000
+DURATION:PT3H
+SUMMARY:🤘 DIE CIGARETTEN + KITTI CIAO 🤘
+DESCRIPTION:DIE CIGARETTEN\, KITTI CIAO\nLoge\, Kinzigstraße\, 10247 Berlin\nEintritt: 12\,30 €\nInfos & Tickets: https://www.loge-berlin.org/event-details/die-cigaretten-kitti-ciao-2\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kinzigstraße\, 10247 Berlin
+URL:https://www.loge-berlin.org/event-details/die-cigaretten-kitti-ciao-2
+END:VEVENT
+END:VCALENDAR

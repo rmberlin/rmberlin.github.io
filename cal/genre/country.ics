@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Country · RMB
+NAME:Country · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:37212c86ce@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T190000
+DURATION:PT3H
+SUMMARY:🤘 Soli Concert 🤘
+DESCRIPTION:Folk · Country · Pop · Hip-Hop\nRote Insel\, Mansteinstr. 10\, near S1 / U7 Yorckstrasse\, Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/event/berlin/rote-insel/2026-12-19/soli-concert\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Mansteinstr. 10\, near S1 / U7 Yorckstrasse\, Berlin
+URL:https://radar.squat.net/en/event/berlin/rote-insel/2026-12-19/soli-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:01fa111153@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270129T190000
+DURATION:PT3H
+SUMMARY:🤘 The Blue Velvets / Romp`n`Stomp 🤘
+DESCRIPTION:The Blue Velvets\, Romp`n`Stomp\nRock · Country\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:31e8cc688b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270205
+SUMMARY:🤘 Snake Wine 🤘
+DESCRIPTION:Punk · Garage · Rock · Country\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270205\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270205
+END:VEVENT
+BEGIN:VEVENT
+UID:3ee45183cf@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270303
+SUMMARY:🤘 Palinstar 🤘
+DESCRIPTION:Indie · Rock · Folk · Country\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270303\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270303
+END:VEVENT
+BEGIN:VEVENT
+UID:0002d17c82@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270304T200000
+DURATION:PT3H
+SUMMARY:🤘 Chris Stapleton Roadshow Tribute 🤘
+DESCRIPTION:Rock · Singer-Songwriter · Blues · Country\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-04-chris-stapleton-roadshow-tribute/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-04-chris-stapleton-roadshow-tribute/
+END:VEVENT
+BEGIN:VEVENT
+UID:b49824cba0@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270313T200000
+DURATION:PT3H
+SUMMARY:🤘 MORGAN WALLEN TRIBUTE UK 🤘
+DESCRIPTION:Country\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-13-morgan-wallen-tribute-uk/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-13-morgan-wallen-tribute-uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:e13130a31a@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270320T190000
+DURATION:PT3H
+SUMMARY:🤘 Andrew James SDG alias Ski-King 🤘
+DESCRIPTION:Country\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:c4ec08ed19@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270417T200000
+DURATION:PT3H
+SUMMARY:🤘 Mekdes 🤘
+DESCRIPTION:Country · Soul · Pop · Elektro\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-17-mekdes/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-17-mekdes/
+END:VEVENT
+BEGIN:VEVENT
+UID:622a0d0ed6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270424T200000
+DURATION:PT3H
+SUMMARY:🤘 The Lainey Wilson Experience 🤘
+DESCRIPTION:Punk · Country · Funk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-24-the-lainey-wilson-experience/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-24-the-lainey-wilson-experience/
+END:VEVENT
+BEGIN:VEVENT
+UID:145c82a45f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20271113T200000
+DURATION:PT3H
+SUMMARY:🤘 LAURA COX 🤘
+DESCRIPTION:Rock · Country\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-11-13-laura-cox\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-11-13-laura-cox
+END:VEVENT
+END:VCALENDAR

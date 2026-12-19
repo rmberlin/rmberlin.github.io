@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Dunckerclub · RMB
+NAME:Dunckerclub · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:fd948eef43@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T210000
+DURATION:PT3H
+SUMMARY:🤘 Independent Tanzmusik 🤘
+DESCRIPTION:Indie · Rock · Pop\nDunckerclub\, Dunckerstraße 64\, 10439 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.dunckerclub.de/start.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Dunckerstraße 64\, 10439 Berlin
+URL:https://www.dunckerclub.de/start.html
+END:VEVENT
+BEGIN:VEVENT
+UID:364e26d2bd@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261221T210000
+DURATION:PT3H
+SUMMARY:🤘 Jul Club 2026 🤘
+DESCRIPTION:Post-Punk · Industrial · Darkwave · Indie\nDunckerclub\, Dunckerstraße 64\, 10439 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.dunckerclub.de/start.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Dunckerstraße 64\, 10439 Berlin
+URL:https://www.dunckerclub.de/start.html
+END:VEVENT
+BEGIN:VEVENT
+UID:95ba1e0ca7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261224T220000
+DURATION:PT3H
+SUMMARY:🤘 Back to the Sixties präsentiert: – 23 Jahre „with a little help“ 🤘
+DESCRIPTION:DJ Kammer\, DJ Stroko\nGarage · Psych · Rock · Blues\nDunckerclub\, Dunckerstraße 64\, 10439 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.dunckerclub.de/start.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Dunckerstraße 64\, 10439 Berlin
+URL:https://www.dunckerclub.de/start.html
+END:VEVENT
+BEGIN:VEVENT
+UID:c376505386@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261225T220000
+DURATION:PT3H
+SUMMARY:🤘 Strangelove – Die Depeche Mode Party 🤘
+DESCRIPTION:Post-Punk\nDunckerclub\, Dunckerstraße 64\, 10439 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.dunckerclub.de/start.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Dunckerstraße 64\, 10439 Berlin
+URL:https://www.dunckerclub.de/start.html
+END:VEVENT
+BEGIN:VEVENT
+UID:703a74976b@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261226T220000
+DURATION:PT3H
+SUMMARY:🤘 Independent Tanzmusik 🤘
+DESCRIPTION:DJ Spy\, DJ Diefeder\nPunk · Metal · Indie · Rock\nDunckerclub\, Dunckerstraße 64\, 10439 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.dunckerclub.de/start.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Dunckerstraße 64\, 10439 Berlin
+URL:https://www.dunckerclub.de/start.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e3a5c6d3d6@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261228T210000
+DURATION:PT3H
+SUMMARY:🤘 Dark Mønday 🤘
+DESCRIPTION:Post-Punk · Industrial · Darkwave · Indie\nDunckerclub\, Dunckerstraße 64\, 10439 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.dunckerclub.de/start.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Dunckerstraße 64\, 10439 Berlin
+URL:https://www.dunckerclub.de/start.html
+END:VEVENT
+BEGIN:VEVENT
+UID:13bef36703@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270102T220000
+DURATION:PT3H
+SUMMARY:🤘 Independent Tanzmusik 🤘
+DESCRIPTION:Punk · Metal · Grunge · Indie\nDunckerclub\, Dunckerstraße 64\, 10439 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.dunckerclub.de/start.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Dunckerstraße 64\, 10439 Berlin
+URL:https://www.dunckerclub.de/start.html
+END:VEVENT
+END:VCALENDAR

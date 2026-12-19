@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /e/
+Disallow: /*.ics$
+Disallow: /merkliste.html
+Disallow: /de/merkliste.html
+
+Sitemap: https://revolution-music-berlin.de/sitemap.xml

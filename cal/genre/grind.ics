@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Grind · RMB
+NAME:Grind · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:7e1813f3f8@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:🤘 Slow Mass / Outlander 🤘
+DESCRIPTION:Slow Mass\, Outlander\nHardcore · Grind · Indie · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270111\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270111
+END:VEVENT
+BEGIN:VEVENT
+UID:c5e870bd1f@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270116T213000
+DURATION:PT3H
+SUMMARY:🤘 Wojczech aus Rostock / Struggle manifesto aus Poznan / Alison Walks aus Berlin 🤘
+DESCRIPTION:Wojczech aus Rostock\, Struggle manifesto aus Poznan\, Alison Walks aus Berlin\, Wojczeck\, Struggle Manifesto\nHardcore · Grind · Punk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701162130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701162130
+END:VEVENT
+BEGIN:VEVENT
+UID:d3997cadd2@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270130T190000
+DURATION:PT3H
+SUMMARY:🤘 NAPALM DEATH + MISERY INDEX + AUTHOR & PUNISHER 🤘
+DESCRIPTION:NAPALM DEATH\, MISERY INDEX\, AUTHOR & PUNISHER\, HABAK\, PIECE\nGrind · Metal · Industrial · Noise\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-01-30-napalm-death---misery-index---author---punisher\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-01-30-napalm-death---misery-index---author---punisher
+END:VEVENT
+BEGIN:VEVENT
+UID:f94c2345a7@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270305T183000
+DURATION:PT3H
+SUMMARY:🤘 CARCASS + ROTTEN SOUND 🤘
+DESCRIPTION:CARCASS\, ROTTEN SOUND\, BAT\nGrind · Metal\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-03-05-carcass---rotten-sound\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-03-05-carcass---rotten-sound
+END:VEVENT
+END:VCALENDAR

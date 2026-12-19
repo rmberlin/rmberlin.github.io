@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:35ae67ee14@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20270129T213000
+DURATION:PT3H
+SUMMARY:🤘 OMIXLI / Tooth and Nail / The Unmarked 🤘
+DESCRIPTION:OMIXLI\, Tooth and Nail\, The Unmarked\nPunk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701292130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701292130
+END:VEVENT
+END:VCALENDAR

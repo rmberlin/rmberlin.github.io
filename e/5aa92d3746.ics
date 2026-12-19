@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5aa92d3746@berlingigs.codeberg.page
+DTSTAMP:20261219T153653Z
+DTSTART:20261219T200000
+DURATION:PT3H
+SUMMARY:🤘 🎄 The Abstand Christmas Party 🎄 🤘
+DESCRIPTION:Abstand\, Rigaer Straße 78\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/607502\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Rigaer Straße 78\, 10247 Berlin
+URL:https://radar.squat.net/en/node/607502
+END:VEVENT
+END:VCALENDAR
