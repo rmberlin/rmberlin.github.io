@@ -1,0 +1,912 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:SO36 · RMB
+NAME:SO36 · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:193a2d770d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261226T220000
+DURATION:PT3H
+SUMMARY:🤘 GAYHANE 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 15 €\nInfos & Tickets: https://www.so36.com/produkte/97272-tickets-gayhane-so36-berlin-am-26-12-2026\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/97272-tickets-gayhane-so36-berlin-am-26-12-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:3bc6b3085b@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261227T180000
+DURATION:PT3H
+SUMMARY:🤘 CAFÉ FATAL - SPECIAL 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 12 €\nInfos & Tickets: https://www.so36.com/produkte/102871-tickets-cafe-fatal-special-so36-berlin-am-27-12-2026\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/102871-tickets-cafe-fatal-special-so36-berlin-am-27-12-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:186b6c7e24@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261228T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: TZK 🤘
+DESCRIPTION:TZK\, Menstruationsmassaker\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 22 €\nAUSVERKAUFT\nInfos & Tickets: https://www.so36.com/produkte/99626-tickets-tzk-so36-berlin-am-28-12-2026\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/99626-tickets-tzk-so36-berlin-am-28-12-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:6a22b16484@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261229T200000
+DURATION:PT3H
+SUMMARY:🤘 RUMMELSNUFF 🤘
+DESCRIPTION:RUMMELSNUFF\, Sachsen-Anhalt Rechtsaußen: Ein antifaschistisches Podium\nPunk · Elektro\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: ab 23\,50 €\nInfos & Tickets: https://www.so36.com/produkte/97069-tickets-rummelsnuff-so36-berlin-am-29-12-2026\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/97069-tickets-rummelsnuff-so36-berlin-am-29-12-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:fbb7e5e932@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261230T193000
+DURATION:PT3H
+SUMMARY:🤘 BERLINER WEISSE 🤘
+DESCRIPTION:BERLINER WEISSE\, Bernauer Kneipenchor\, Derry\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 32\,50 €\nInfos & Tickets: https://www.so36.com/produkte/98223-tickets-berliner-weisse-so36-berlin-am-30-12-2026\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/98223-tickets-berliner-weisse-so36-berlin-am-30-12-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:529709f755@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261231T220000
+DURATION:PT3H
+SUMMARY:🤘 KREUZBERG CALLING - SILVESTER SAUSE 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: ab 13\,12 €\nInfos & Tickets: https://www.so36.com/produkte/102904-tickets-kreuzberg-calling-silvester-sause-so36-berlin-am-31-12-2026\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/102904-tickets-kreuzberg-calling-silvester-sause-so36-berlin-am-31-12-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:17dd0c0171@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270102T220000
+DURATION:PT3H
+SUMMARY:🤘 IT'S ALL GREEK TO ME 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 12 €\nInfos & Tickets: https://www.so36.com/produkte/105394-tickets-it-s-all-greek-to-me-so36-berlin-am-02-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/105394-tickets-it-s-all-greek-to-me-so36-berlin-am-02-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:5de8ae59ec@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270107T200000
+DURATION:PT3H
+SUMMARY:🤘 DIE VERLIERER *ZUSATZSHOW* 🤘
+DESCRIPTION:DIE VERLIERER *ZUSATZSHOW*\, Jeff Clarke\, Gina D'Orio mit Chris Imler\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: ab 15 €\nInfos & Tickets: https://www.so36.com/produkte/105160-tickets-die-verlierer-zusatzshow-so36-berlin-am-07-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/105160-tickets-die-verlierer-zusatzshow-so36-berlin-am-07-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:16ff0797e7@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270108T210000
+DURATION:PT3H
+SUMMARY:🤘 DIE VERLIERER 🤘
+DESCRIPTION:DIE VERLIERER\, Tense\, Dear Omen\, Aftershow mit DJ Teenage Depression\nPost-Punk · Punk · Garage\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 23 €\nInfos & Tickets: https://www.so36.com/produkte/99367-tickets-die-verlierer-so36-berlin-am-08-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/99367-tickets-die-verlierer-so36-berlin-am-08-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:dcb2b18055@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270109T190000
+DURATION:PT3H
+SUMMARY:🤘 HOT & SEXY AFTER THIRTY 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 15 €\nInfos & Tickets: https://www.so36.com/produkte/103951-tickets-hot-sexy-after-thirty-so36-berlin-am-09-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103951-tickets-hot-sexy-after-thirty-so36-berlin-am-09-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:7a312c09ca@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270110T203000
+DURATION:PT3H
+SUMMARY:🤘 MADRIGAL 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 48 €\nInfos & Tickets: https://www.so36.com/produkte/103809-tickets-madrigal-so36-berlin-am-10-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103809-tickets-madrigal-so36-berlin-am-10-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:c99be3ac16@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270114T200000
+DURATION:PT3H
+SUMMARY:🤘 A'COMA 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 27\,99 €\nInfos & Tickets: https://www.so36.com/produkte/94546-tickets-a-coma-so36-berlin-am-14-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/94546-tickets-a-coma-so36-berlin-am-14-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:5f66d48d16@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270116T210000
+DURATION:PT3H
+SUMMARY:🤘 DANCING WITH TEARS IN YOUR EYES 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 13 €\nInfos & Tickets: https://www.so36.com/produkte/103203-tickets-dancing-with-tears-in-your-eyes-so36-berlin-am-16-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103203-tickets-dancing-with-tears-in-your-eyes-so36-berlin-am-16-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:bafb1a26e7@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270119T200000
+DURATION:PT3H
+SUMMARY:🤘 AFTERHOURS 🤘
+DESCRIPTION:Rock\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 38 €\nInfos & Tickets: https://www.so36.com/produkte/95474-tickets-afterhours-so36-berlin-am-19-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/95474-tickets-afterhours-so36-berlin-am-19-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f7f268e676@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270122T200000
+DURATION:PT3H
+SUMMARY:🤘 GÖTZ WIDMANN 🤘
+DESCRIPTION:Folk\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 30\,30 €\nInfos & Tickets: https://www.so36.com/produkte/92402-tickets-goetz-widmann-so36-berlin-am-22-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/92402-tickets-goetz-widmann-so36-berlin-am-22-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:8e468f9206@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270123T193000
+DURATION:PT3H
+SUMMARY:🤘 FLIEHENDE STÜRME / DER FLUCH / TOTENWALD / ELEKTROKOHLE 🤘
+DESCRIPTION:FLIEHENDE STÜRME\, DER FLUCH\, TOTENWALD\, ELEKTROKOHLE\nElektro\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 26\,40 €\nInfos & Tickets: https://www.so36.com/produkte/94296-tickets-fliehende-stuerme-der-fluch-totenwald-elektrokohle-so36-berlin-am-23-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/94296-tickets-fliehende-stuerme-der-fluch-totenwald-elektrokohle-so36-berlin-am-23-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:24e88274e0@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270124T200000
+DURATION:PT3H
+SUMMARY:🤘 RØRY 🤘
+DESCRIPTION:RØRY\, SEVEN BLOOD\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: ab 29 €\nInfos & Tickets: https://www.so36.com/produkte/97752-tickets-rory-so36-berlin-am-24-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/97752-tickets-rory-so36-berlin-am-24-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:b3cdb04453@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270125T160000
+DURATION:PT3H
+SUMMARY:🤘 ROLLER KIDZ 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: ab 3 €\nInfos & Tickets: https://www.so36.com/produkte/104753-tickets-roller-kidz-so36-berlin-am-25-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104753-tickets-roller-kidz-so36-berlin-am-25-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f931054c2c@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270125T180000
+DURATION:PT3H
+SUMMARY:🤘 ROLLER DISCO 🤘
+DESCRIPTION:Disco\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: ab 7 €\nInfos & Tickets: https://www.so36.com/produkte/104754-tickets-roller-disco-so36-berlin-am-25-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104754-tickets-roller-disco-so36-berlin-am-25-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:ca4d7a4f3d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270126T190000
+DURATION:PT3H
+SUMMARY:🤘 1VERSE 2nd WORLD TOUR 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/100495-tickets-1verse-2nd-world-tour-so36-berlin-am-26-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/100495-tickets-1verse-2nd-world-tour-so36-berlin-am-26-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:b9f8af3a60@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270129T193000
+DURATION:PT3H
+SUMMARY:🤘 GILLA BAND 🤘
+DESCRIPTION:GILLA BAND\, MAKESHIFT ART BAR\nPost-Punk · Noise · Rock\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 27 €\nInfos & Tickets: https://www.so36.com/produkte/93902-tickets-gilla-band-so36-berlin-am-29-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/93902-tickets-gilla-band-so36-berlin-am-29-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:3535b5eedf@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270130T220000
+DURATION:PT3H
+SUMMARY:🤘 GAYHANE 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/104166-tickets-gayhane-so36-berlin-am-30-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104166-tickets-gayhane-so36-berlin-am-30-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:a08edd5171@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270131T200000
+DURATION:PT3H
+SUMMARY:🤘 DEPRESIÓN SONORA 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/101164-tickets-depresion-sonora-neue-zukunft-berlin-am-31-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/101164-tickets-depresion-sonora-neue-zukunft-berlin-am-31-01-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:e81d78a3f0@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270205T190000
+DURATION:PT3H
+SUMMARY:🤘 PAIN OF TRUTH 🤘
+DESCRIPTION:PAIN OF TRUTH\, BIG BOY\, HEADBUSSA\nHardcore · Metal · Reggae\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/97727-tickets-pain-of-truth-so36-berlin-am-05-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/97727-tickets-pain-of-truth-so36-berlin-am-05-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:76cf194865@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270206T190000
+DURATION:PT3H
+SUMMARY:🤘 HERE WE ARE - BRIGADE LOCO 🤘
+DESCRIPTION:HERE WE ARE - BRIGADE LOCO\, CRIM\, BULL BRIGADE\, AÑUBE\, STREETWISE\nPunk\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 28 €\nInfos & Tickets: https://www.so36.com/produkte/97728-tickets-here-we-are-brigade-loco-so36-berlin-am-06-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/97728-tickets-here-we-are-brigade-loco-so36-berlin-am-06-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:5a7774332c@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270211T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: OXO86 / UNDERDOGZ / THE UPPERCUTS 🤘
+DESCRIPTION:OXO86\, UNDERDOGZ\, THE UPPERCUTS\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 33\,60 €\nAUSVERKAUFT\nInfos & Tickets: https://www.so36.com/produkte/100331-tickets-oxo86-underdogz-the-uppercuts-so36-berlin-am-11-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/100331-tickets-oxo86-underdogz-the-uppercuts-so36-berlin-am-11-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:882cc150c6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270212T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: OXO86 / UNDERDOGZ / OI!STURM ASOZIAL 🤘
+DESCRIPTION:OXO86\, UNDERDOGZ\, OI!STURM ASOZIAL\nOi!\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 33\,60 €\nAUSVERKAUFT\nInfos & Tickets: https://www.so36.com/produkte/97453-tickets-oxo86-underdogz-oi-sturm-asozial-so36-berlin-am-12-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/97453-tickets-oxo86-underdogz-oi-sturm-asozial-so36-berlin-am-12-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f08cf328cb@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270218T200000
+DURATION:PT3H
+SUMMARY:🤘 SAMIAM 🤘
+DESCRIPTION:SAMIAM\, FRAGILE\nHardcore · Punk · Rock · Pop\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/101731-tickets-samiam-so36-berlin-am-18-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/101731-tickets-samiam-so36-berlin-am-18-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:cbe752c73d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270219T200000
+DURATION:PT3H
+SUMMARY:🤘 TX2 🤘
+DESCRIPTION:TX2\, BAILEY SPINN\nPunk · Rock · Pop\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 44\,90 €\nInfos & Tickets: https://www.so36.com/produkte/95653-tickets-tx2-so36-berlin-am-19-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/95653-tickets-tx2-so36-berlin-am-19-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:5c9816304c@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270220T210000
+DURATION:PT3H
+SUMMARY:🤘 DANCING WITH TEARS IN YOUR EYES 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 13 €\nInfos & Tickets: https://www.so36.com/produkte/103275-tickets-dancing-with-tears-in-your-eyes-so36-berlin-am-20-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103275-tickets-dancing-with-tears-in-your-eyes-so36-berlin-am-20-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:efbfb7abcb@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270222T200000
+DURATION:PT3H
+SUMMARY:🤘 MC WINDHUND 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 30 €\nInfos & Tickets: https://www.so36.com/produkte/100856-tickets-mc-windhund-so36-berlin-am-22-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/100856-tickets-mc-windhund-so36-berlin-am-22-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f2903b11e1@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270225T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: AGATHA IS DEAD! 🤘
+DESCRIPTION:AGATHA IS DEAD!\, Special Guest\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 25 €\nAUSVERKAUFT\nInfos & Tickets: https://www.so36.com/produkte/92282-tickets-agatha-is-dead-so36-berlin-am-25-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/92282-tickets-agatha-is-dead-so36-berlin-am-25-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f46a561f39@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270226T200000
+DURATION:PT3H
+SUMMARY:🤘 MOTUZ 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 24\,45 €\nInfos & Tickets: https://www.so36.com/produkte/96187-tickets-motuz-so36-berlin-am-26-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/96187-tickets-motuz-so36-berlin-am-26-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:125aeec778@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270228T150000
+DURATION:PT3H
+SUMMARY:🤘 SULI PUSCHBAN - JA\, GENAU! 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: ab 9 €\nInfos & Tickets: https://www.so36.com/produkte/103168-tickets-suli-puschban-ja-genau-so36-berlin-am-28-02-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103168-tickets-suli-puschban-ja-genau-so36-berlin-am-28-02-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:109a6730cc@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270302T190000
+DURATION:PT3H
+SUMMARY:🤘 THE MENZINGERS 🤘
+DESCRIPTION:THE MENZINGERS\, The Flatliners\nPunk · Indie · Rock · Pop\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 47\,95 €\nInfos & Tickets: https://www.so36.com/produkte/100562-tickets-the-menzingers-so36-berlin-am-02-03-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/100562-tickets-the-menzingers-so36-berlin-am-02-03-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:9b1ef13ea0@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270304T200000
+DURATION:PT3H
+SUMMARY:🤘 THE BUSTERS 🤘
+DESCRIPTION:Ska\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: ab 40\,50 €\nInfos & Tickets: https://www.so36.com/produkte/96974-tickets-the-busters-so36-berlin-am-04-03-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/96974-tickets-the-busters-so36-berlin-am-04-03-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:36aa47c05f@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270306T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: HINTERLANDGANG 🤘
+DESCRIPTION:Hip-Hop\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 25\,30 €\nAUSVERKAUFT\nInfos & Tickets: https://www.so36.com/produkte/92038-tickets-hinterlandgang-so36-berlin-am-06-03-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/92038-tickets-hinterlandgang-so36-berlin-am-06-03-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:b8f2b3eed1@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270312T200000
+DURATION:PT3H
+SUMMARY:🤘 MANNARINO 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 38 €\nInfos & Tickets: https://www.so36.com/produkte/101047-tickets-mannarino-so36-berlin-am-12-03-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/101047-tickets-mannarino-so36-berlin-am-12-03-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:b5fbe3b34e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270318T200000
+DURATION:PT3H
+SUMMARY:🤘 ALKINOOS IOANNIDIS 🤘
+DESCRIPTION:ALKINOOS IOANNIDIS\, Special Guest\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 41\,50 €\nInfos & Tickets: https://www.so36.com/produkte/99036-tickets-alkinoos-ioannidis-so36-berlin-am-18-03-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/99036-tickets-alkinoos-ioannidis-so36-berlin-am-18-03-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:664fce53c1@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270319T200000
+DURATION:PT3H
+SUMMARY:🤘 JAYA THE CAT 🤘
+DESCRIPTION:JAYA THE CAT\, Special Guest\nSka · Punk · Rock · Reggae\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 35\,90 €\nInfos & Tickets: https://www.so36.com/produkte/100951-tickets-jaya-the-cat-so36-berlin-am-19-03-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/100951-tickets-jaya-the-cat-so36-berlin-am-19-03-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:dff2827508@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270321T200000
+DURATION:PT3H
+SUMMARY:🤘 DENIZ TEKIN\, SOFT ANALOG 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 36\,49 €\nInfos & Tickets: https://www.so36.com/produkte/100654-tickets-deniz-tekin-soft-analog-so36-berlin-am-21-03-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/100654-tickets-deniz-tekin-soft-analog-so36-berlin-am-21-03-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:7f77f553f5@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270331T200000
+DURATION:PT3H
+SUMMARY:🤘 SPERLING 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 30 €\nInfos & Tickets: https://www.so36.com/produkte/102619-tickets-sperling-so36-berlin-am-31-03-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/102619-tickets-sperling-so36-berlin-am-31-03-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f80aef3479@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270402T200000
+DURATION:PT3H
+SUMMARY:🤘 THE MEFFS 🤘
+DESCRIPTION:THE MEFFS\, Special Guest\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 25 €\nInfos & Tickets: https://www.so36.com/produkte/100253-tickets-the-meffs-so36-berlin-am-02-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/100253-tickets-the-meffs-so36-berlin-am-02-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:6cb49d209d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270403T200000
+DURATION:PT3H
+SUMMARY:🤘 30 JAHRE TIEFENRAUSCH 🤘
+DESCRIPTION:30 JAHRE TIEFENRAUSCH\, The Garlic We Crush\, Especias en Extinción\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 33\,60 €\nInfos & Tickets: https://www.so36.com/produkte/104950-tickets-30-jahre-tiefenrausch-so36-berlin-am-03-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104950-tickets-30-jahre-tiefenrausch-so36-berlin-am-03-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:0b73debc2a@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270406T200000
+DURATION:PT3H
+SUMMARY:🤘 CHARLOTTE SANDS 🤘
+DESCRIPTION:Punk · Rock · Pop\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 28 €\nInfos & Tickets: https://www.so36.com/produkte/102019-tickets-charlotte-sands-so36-berlin-am-06-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/102019-tickets-charlotte-sands-so36-berlin-am-06-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:4c1299ef80@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270414T200000
+DURATION:PT3H
+SUMMARY:🤘 BLACK MARBLE 🤘
+DESCRIPTION:BLACK MARBLE\, Support\nElektro\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 25 €\nInfos & Tickets: https://www.so36.com/produkte/102212-tickets-black-marble-so36-berlin-am-14-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/102212-tickets-black-marble-so36-berlin-am-14-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:c1c0f7886d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270416T180000
+DURATION:PT3H
+SUMMARY:🤘 REVOCATION 🤘
+DESCRIPTION:REVOCATION\, DEFEATED SANITY\, GOROD\, CARNOSUS\nMetal\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 37\,40 €\nInfos & Tickets: https://www.so36.com/produkte/98367-tickets-revocation-so36-berlin-am-16-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/98367-tickets-revocation-so36-berlin-am-16-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:4b20e96928@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270418T200000
+DURATION:PT3H
+SUMMARY:🤘 HOT WATER MUSIC 🤘
+DESCRIPTION:Hardcore · Punk · Rock\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 46\,95 €\nInfos & Tickets: https://www.so36.com/produkte/101426-tickets-hot-water-music-so36-berlin-am-18-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/101426-tickets-hot-water-music-so36-berlin-am-18-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:2b1f68eeee@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270425T183000
+DURATION:PT3H
+SUMMARY:🤘 BOUNDARIES 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 40\,70 €\nInfos & Tickets: https://www.so36.com/produkte/101628-tickets-boundaries-so36-berlin-am-25-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/101628-tickets-boundaries-so36-berlin-am-25-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:dede17d443@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270426T200000
+DURATION:PT3H
+SUMMARY:🤘 BAD NERVES 🤘
+DESCRIPTION:BAD NERVES\, Special Guests\nPunk · Garage · Rock\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 27 €\nInfos & Tickets: https://www.so36.com/produkte/103708-tickets-bad-nerves-so36-berlin-am-26-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103708-tickets-bad-nerves-so36-berlin-am-26-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:1c29974294@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270429T200000
+DURATION:PT3H
+SUMMARY:🤘 ROGERS 🤘
+DESCRIPTION:ROGERS\, ATTIC STORIES\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/101424-tickets-rogers-so36-berlin-am-29-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/101424-tickets-rogers-so36-berlin-am-29-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:ce6556bf08@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270430T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: TREPTOW 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 29 €\nAUSVERKAUFT\nInfos & Tickets: https://www.so36.com/produkte/104275-tickets-treptow-so36-berlin-am-30-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104275-tickets-treptow-so36-berlin-am-30-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:1e11550e11@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270430T235900
+DURATION:PT3H
+SUMMARY:🤘 ELECTRIC BALLROOM 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: ab 10 €\nInfos & Tickets: https://www.so36.com/produkte/101977-tickets-electric-ballroom-so36-berlin-am-30-04-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/101977-tickets-electric-ballroom-so36-berlin-am-30-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:355e3e4321@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270501T210000
+DURATION:PT3H
+SUMMARY:🤘 HGICH.T LIVE + ACID AFTERSHOW 🤘
+DESCRIPTION:HGICH.T LIVE\, ACID AFTERSHOW\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 33\,60 €\nInfos & Tickets: https://www.so36.com/produkte/95329-tickets-hgich-t-live-acid-aftershow-so36-berlin-am-01-05-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/95329-tickets-hgich-t-live-acid-aftershow-so36-berlin-am-01-05-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f0699240d5@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270502T200000
+DURATION:PT3H
+SUMMARY:🤘 TREPTOW 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 29 €\nInfos & Tickets: https://www.so36.com/produkte/105249-tickets-treptow-so36-berlin-am-02-05-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/105249-tickets-treptow-so36-berlin-am-02-05-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:430a7953c0@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270506T200000
+DURATION:PT3H
+SUMMARY:🤘 DOCTOR KRAPULA 🤘
+DESCRIPTION:Rock\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 29\,20 €\nInfos & Tickets: https://www.so36.com/produkte/101345-tickets-doctor-krapula-so36-berlin-am-06-05-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/101345-tickets-doctor-krapula-so36-berlin-am-06-05-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:5126795e2f@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270513T200000
+DURATION:PT3H
+SUMMARY:🤘 DAHABFLEX 🤘
+DESCRIPTION:Hip-Hop\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 29\,20 €\nInfos & Tickets: https://www.so36.com/produkte/105393-tickets-dahabflex-so36-berlin-am-13-05-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/105393-tickets-dahabflex-so36-berlin-am-13-05-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:4c9d384eb6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270516T200000
+DURATION:PT3H
+SUMMARY:🤘 DRAGGED INTO SUNLIGHT 🤘
+DESCRIPTION:DRAGGED INTO SUNLIGHT\, Mizmor\, This Gift is a Curse\nMetal · Ambient\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 39\,90 €\nInfos & Tickets: https://www.so36.com/produkte/102970-tickets-dragged-into-sunlight-so36-berlin-am-16-05-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/102970-tickets-dragged-into-sunlight-so36-berlin-am-16-05-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:4c9edc7942@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270519T200000
+DURATION:PT3H
+SUMMARY:🤘 QUICKSAND 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 30 €\nInfos & Tickets: https://www.so36.com/produkte/103404-tickets-quicksand-so36-berlin-am-19-05-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103404-tickets-quicksand-so36-berlin-am-19-05-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:c4c50e9868@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270520T200000
+DURATION:PT3H
+SUMMARY:🤘 GABI AMARANTOS 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/104267-tickets-gabi-amarantos-so36-berlin-am-20-05-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104267-tickets-gabi-amarantos-so36-berlin-am-20-05-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:45459d0cfe@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270527T200000
+DURATION:PT3H
+SUMMARY:🤘 TRUCKFIGHTERS 🤘
+DESCRIPTION:Metal · Stoner · Psych · Rock\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/103738-tickets-truckfighters-so36-berlin-am-27-05-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103738-tickets-truckfighters-so36-berlin-am-27-05-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:3c76f589fe@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270602T200000
+DURATION:PT3H
+SUMMARY:🤘 SANGUIJUELAS DEL GUADIANA 🤘
+DESCRIPTION:SANGUIJUELAS DEL GUADIANA\, Special Guest\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 22\,40 €\nInfos & Tickets: https://www.so36.com/produkte/102776-tickets-sanguijuelas-del-guadiana-so36-berlin-am-02-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/102776-tickets-sanguijuelas-del-guadiana-so36-berlin-am-02-06-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:a18cab9e43@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270605T200000
+DURATION:PT3H
+SUMMARY:🤘 ACHT EIMER HÜHNERHERZEN 🤘
+DESCRIPTION:Punk\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 31\,40 €\nInfos & Tickets: https://www.so36.com/produkte/99056-tickets-acht-eimer-huehnerherzen-so36-berlin-am-05-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/99056-tickets-acht-eimer-huehnerherzen-so36-berlin-am-05-06-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:ae9b5393ba@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270609T210000
+DURATION:PT3H
+SUMMARY:🤘 FUEGO COLECTIVO 🤘
+DESCRIPTION:Funk\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 26 €\nInfos & Tickets: https://www.so36.com/produkte/105001-tickets-fuego-colectivo-so36-berlin-am-09-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/105001-tickets-fuego-colectivo-so36-berlin-am-09-06-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:693447e487@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270613T200000
+DURATION:PT3H
+SUMMARY:🤘 THE TOY DOLLS 🤘
+DESCRIPTION:THE TOY DOLLS\, RED DONS\nPunk\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/103933-tickets-the-toy-dolls-so36-berlin-am-13-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103933-tickets-the-toy-dolls-so36-berlin-am-13-06-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:209e287d9d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270618T200000
+DURATION:PT3H
+SUMMARY:🤘 CHE SUDAKA 🤘
+DESCRIPTION:CHE SUDAKA\, Special Guests\nSka · Punk · Weltmusik · Reggae\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 32\,50 €\nInfos & Tickets: https://www.so36.com/produkte/104531-tickets-che-sudaka-so36-berlin-am-18-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104531-tickets-che-sudaka-so36-berlin-am-18-06-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:43fe69ce4b@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270622T200000
+DURATION:PT3H
+SUMMARY:🤘 KY-MANI MARLEY – LOVE AND ENERGY 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 40 €\nInfos & Tickets: https://www.so36.com/produkte/104519-tickets-ky-mani-marley-love-and-energy-so36-berlin-am-22-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104519-tickets-ky-mani-marley-love-and-energy-so36-berlin-am-22-06-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:8cbadf634c@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270629T200000
+DURATION:PT3H
+SUMMARY:🤘 BLOOD FOR BLOOD 🤘
+DESCRIPTION:BLOOD FOR BLOOD\, Special Guests\nHardcore · Punk\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: ab 32\,50 €\nInfos & Tickets: https://www.so36.com/produkte/105334-tickets-blood-for-blood-so36-berlin-am-29-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/105334-tickets-blood-for-blood-so36-berlin-am-29-06-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:cb753ee789@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20271022T190000
+DURATION:PT3H
+SUMMARY:🤘 FEMALE-FRONTED IS NOT A GENRE 6 🤘
+DESCRIPTION:Hardcore · Punk\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 22\,40 €\nInfos & Tickets: https://www.so36.com/produkte/103170-tickets-female-fronted-is-not-a-genre-6-so36-berlin-am-22-10-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103170-tickets-female-fronted-is-not-a-genre-6-so36-berlin-am-22-10-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:668c6f93e2@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20271023T200000
+DURATION:PT3H
+SUMMARY:🤘 24/7 DIVA HEAVEN (DIVA FEST) 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 28 €\nInfos & Tickets: https://www.so36.com/produkte/104984-tickets-24-7-diva-heaven-diva-fest-so36-berlin-am-23-10-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104984-tickets-24-7-diva-heaven-diva-fest-so36-berlin-am-23-10-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:9a4f43636b@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20271024T200000
+DURATION:PT3H
+SUMMARY:🤘 PAVES 16 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 32\,04 €\nInfos & Tickets: https://www.so36.com/produkte/104514-tickets-paves-16-so36-berlin-am-24-10-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104514-tickets-paves-16-so36-berlin-am-24-10-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f7d07417ce@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20271118T200000
+DURATION:PT3H
+SUMMARY:🤘 REMOTE BONDAGE 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 32\,50 €\nInfos & Tickets: https://www.so36.com/produkte/103800-tickets-remote-bondage-so36-berlin-am-18-11-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103800-tickets-remote-bondage-so36-berlin-am-18-11-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:16f8486c5f@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20271123T200000
+DURATION:PT3H
+SUMMARY:🤘 SHANTEL & BUCOVINA CLUB SOUNDSYSTEM 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 35\,90 €\nInfos & Tickets: https://www.so36.com/produkte/105295-tickets-shantel-bucovina-club-soundsystem-so36-berlin-am-23-11-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/105295-tickets-shantel-bucovina-club-soundsystem-so36-berlin-am-23-11-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:e035f6960f@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20271203T200000
+DURATION:PT3H
+SUMMARY:🤘 AMEWU 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/103709-tickets-amewu-so36-berlin-am-03-12-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103709-tickets-amewu-so36-berlin-am-03-12-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:542daa7571@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20271208T200000
+DURATION:PT3H
+SUMMARY:🤘 S.3000 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 19\,90 €\nInfos & Tickets: https://www.so36.com/produkte/105164-tickets-s-3000-so36-berlin-am-08-12-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/105164-tickets-s-3000-so36-berlin-am-08-12-2027
+END:VEVENT
+END:VCALENDAR

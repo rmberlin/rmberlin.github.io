@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0da2a52a0f@berlingigs.codeberg.page
+DTSTAMP:20261226T025130Z
+DTSTART:20270312T200000
+DURATION:PT3H
+SUMMARY:🤘 Inwiefern 🤘
+DESCRIPTION:Punk\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/inwiefern-111692841\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/inwiefern-111692841
+END:VEVENT
+END:VCALENDAR

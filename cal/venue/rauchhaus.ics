@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Rauchhaus · RMB
+NAME:Rauchhaus · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:188b17db3f@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270116T203000
+DURATION:PT3H
+SUMMARY:🤘 TERRORREAKTOR / DORFATZEN / KILLING LIZZARDS 🤘
+DESCRIPTION:TERRORREAKTOR\, DORFATZEN\, KILLING LIZZARDS\nPunk\nRauchhaus\, Bethaniendamm 28\, 10997 Berlin\nEintritt: 5 €\nInfos & Tickets: https://radar.squat.net/en/node/608236\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Bethaniendamm 28\, 10997 Berlin
+URL:https://radar.squat.net/en/node/608236
+END:VEVENT
+END:VCALENDAR

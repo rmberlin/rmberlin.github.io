@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dc6a57e671@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270115T220000
+DURATION:PT3H
+SUMMARY:🤘 I'm Still Standing Party 🤘
+DESCRIPTION:Cassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/i-m-still-standing-party-111732436\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/i-m-still-standing-party-111732436
+END:VEVENT
+END:VCALENDAR

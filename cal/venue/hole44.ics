@@ -1,0 +1,612 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Hole44 · RMB
+NAME:Hole44 · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:9ed3ca0454@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261229T200000
+DURATION:PT3H
+SUMMARY:🤘 EXTRABREIT 🤘
+DESCRIPTION:Punk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2026-12-29-extrabreit/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2026-12-29-extrabreit/
+END:VEVENT
+BEGIN:VEVENT
+UID:c60d6dd073@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270116T200000
+DURATION:PT3H
+SUMMARY:🤘 KUPFERGOLD 🤘
+DESCRIPTION:Folk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-01-16-kupfergold/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-01-16-kupfergold/
+END:VEVENT
+BEGIN:VEVENT
+UID:bb1bf38ff8@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270122T190000
+DURATION:PT3H
+SUMMARY:🤘 INGESTED 🤘
+DESCRIPTION:Metal\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-01-22-ingested/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-01-22-ingested/
+END:VEVENT
+BEGIN:VEVENT
+UID:7795b1e881@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270123T200000
+DURATION:PT3H
+SUMMARY:🤘 Jero19 🤘
+DESCRIPTION:Hole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-01-23-jero19/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-01-23-jero19/
+END:VEVENT
+BEGIN:VEVENT
+UID:8b3b5c632e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270129T200000
+DURATION:PT3H
+SUMMARY:🤘 KILLERPILZE 🤘
+DESCRIPTION:Punk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-01-29-killerpilze/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-01-29-killerpilze/
+END:VEVENT
+BEGIN:VEVENT
+UID:e79a6b5d59@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270130T200000
+DURATION:PT3H
+SUMMARY:🤘 Tim Peters 🤘
+DESCRIPTION:Elektro\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-01-30-tim-peters/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-01-30-tim-peters/
+END:VEVENT
+BEGIN:VEVENT
+UID:b21802b997@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270204T200000
+DURATION:PT3H
+SUMMARY:🤘 GRAVE DIGGER 🤘
+DESCRIPTION:Punk · Metal · Rock\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-04-grave-digger/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-04-grave-digger/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc496dd97a@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270205T200000
+DURATION:PT3H
+SUMMARY:🤘 Dina Summer 🤘
+DESCRIPTION:Post-Punk · Punk · Darkwave · Indie\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-05-dina-summer/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-05-dina-summer/
+END:VEVENT
+BEGIN:VEVENT
+UID:c5bdf071a5@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270209T200000
+DURATION:PT3H
+SUMMARY:🤘 ALMOST MONDAY 🤘
+DESCRIPTION:Indie · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-09-almost-monday/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-09-almost-monday/
+END:VEVENT
+BEGIN:VEVENT
+UID:7b974c83b2@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270210T200000
+DURATION:PT3H
+SUMMARY:🤘 MOTHICA 🤘
+DESCRIPTION:Metal · Rock · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-10-mothica/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-10-mothica/
+END:VEVENT
+BEGIN:VEVENT
+UID:6ff498db68@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270212T200000
+DURATION:PT3H
+SUMMARY:🤘 LAUREN SANDERSON 🤘
+DESCRIPTION:Metal · Rock · Soul · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-12-lauren-sanderson/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-12-lauren-sanderson/
+END:VEVENT
+BEGIN:VEVENT
+UID:331d942b87@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270213T200000
+DURATION:PT3H
+SUMMARY:🤘 YC 🤘
+DESCRIPTION:Hole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-13-yc/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-13-yc/
+END:VEVENT
+BEGIN:VEVENT
+UID:ed115a7b3e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270215T200000
+DURATION:PT3H
+SUMMARY:🤘 LOOK MUM NO COMPUTER 🤘
+DESCRIPTION:Elektro\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-15-look-mum-no-computer/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-15-look-mum-no-computer/
+END:VEVENT
+BEGIN:VEVENT
+UID:c7ddd6a2b1@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270216T190000
+DURATION:PT3H
+SUMMARY:🤘 SIGNS OF THE SWARM 🤘
+DESCRIPTION:Metal · Rock · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-16-signs-of-the-swarm/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-16-signs-of-the-swarm/
+END:VEVENT
+BEGIN:VEVENT
+UID:4035329a64@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270219T200000
+DURATION:PT3H
+SUMMARY:🤘 HUDSON FREEMAN 🤘
+DESCRIPTION:Emo · Shoegaze · Grunge · Folk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-19-hudson-freeman/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-19-hudson-freeman/
+END:VEVENT
+BEGIN:VEVENT
+UID:8de656ba14@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270220T200000
+DURATION:PT3H
+SUMMARY:🤘 SATIN JACKETS 🤘
+DESCRIPTION:Funk · Pop · Elektro · Disco\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-20-satin-jackets/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-20-satin-jackets/
+END:VEVENT
+BEGIN:VEVENT
+UID:1292609b86@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270223T200000
+DURATION:PT3H
+SUMMARY:🤘 DJANGO DJANGO 🤘
+DESCRIPTION:Garage · Psych · Indie · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-23-django-django/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-23-django-django/
+END:VEVENT
+BEGIN:VEVENT
+UID:869756830e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270225T184000
+DURATION:PT3H
+SUMMARY:🤘 LOST SOCIETY | HOKKA 🤘
+DESCRIPTION:Hole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-25-lost-society-hokka/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-25-lost-society-hokka/
+END:VEVENT
+BEGIN:VEVENT
+UID:3048083c0b@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270226T190000
+DURATION:PT3H
+SUMMARY:🤘 PEELINGFLESH 🤘
+DESCRIPTION:Metal\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-26-peelingflesh/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-26-peelingflesh/
+END:VEVENT
+BEGIN:VEVENT
+UID:d9fe81b337@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270227T184500
+DURATION:PT3H
+SUMMARY:🤘 Helping Hands Allstars 🤘
+DESCRIPTION:Hole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-27-helping-hands-allstars/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-27-helping-hands-allstars/
+END:VEVENT
+BEGIN:VEVENT
+UID:e162a360f1@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270302T200000
+DURATION:PT3H
+SUMMARY:🤘 PISS 🤘
+DESCRIPTION:Hardcore · Punk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-02-piss/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-02-piss/
+END:VEVENT
+BEGIN:VEVENT
+UID:0002d17c82@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270304T200000
+DURATION:PT3H
+SUMMARY:🤘 Chris Stapleton Roadshow Tribute 🤘
+DESCRIPTION:Rock · Singer-Songwriter · Blues · Country\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-04-chris-stapleton-roadshow-tribute/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-04-chris-stapleton-roadshow-tribute/
+END:VEVENT
+BEGIN:VEVENT
+UID:ab9254fd9e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270305T200000
+DURATION:PT3H
+SUMMARY:🤘 ELISA 🤘
+DESCRIPTION:Rock · Blues · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-05-elisa/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-05-elisa/
+END:VEVENT
+BEGIN:VEVENT
+UID:007e5cfe49@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270306T200000
+DURATION:PT3H
+SUMMARY:🤘 CLEOPATRICK 🤘
+DESCRIPTION:Hole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-06-cleopatrick/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-06-cleopatrick/
+END:VEVENT
+BEGIN:VEVENT
+UID:569c8b2ef6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270310T200000
+DURATION:PT3H
+SUMMARY:🤘 bôa 🤘
+DESCRIPTION:Singer-Songwriter · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-10-boa/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-10-boa/
+END:VEVENT
+BEGIN:VEVENT
+UID:6d267c6160@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270311T200000
+DURATION:PT3H
+SUMMARY:🤘 D’ESPAIRSRAY 🤘
+DESCRIPTION:Metal · Industrial · Rock\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-11-despairsray/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-11-despairsray/
+END:VEVENT
+BEGIN:VEVENT
+UID:13ce712a12@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270312T200000
+DURATION:PT3H
+SUMMARY:🤘 Chanpan 🤘
+DESCRIPTION:Psych · Indie · Soul · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-12-chanpan/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-12-chanpan/
+END:VEVENT
+BEGIN:VEVENT
+UID:b49824cba0@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270313T200000
+DURATION:PT3H
+SUMMARY:🤘 MORGAN WALLEN TRIBUTE UK 🤘
+DESCRIPTION:Country\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-13-morgan-wallen-tribute-uk/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-13-morgan-wallen-tribute-uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:02dadc5807@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270317T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: DOMINIK HARTZ 🤘
+DESCRIPTION:Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nAUSVERKAUFT\nInfos & Tickets: https://hole-berlin.de/event/2027-03-17-dominik-hartz/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-17-dominik-hartz/
+END:VEVENT
+BEGIN:VEVENT
+UID:7616601cd9@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270318T193000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: Our Mirage 🤘
+DESCRIPTION:Metal\nHole44\, Hermannstraße 146\, 12051 Berlin\nAUSVERKAUFT\nInfos & Tickets: https://hole-berlin.de/event/2027-03-18-our-mirage/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-18-our-mirage/
+END:VEVENT
+BEGIN:VEVENT
+UID:36c40868b5@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270319T200000
+DURATION:PT3H
+SUMMARY:🤘 PA SPORTS 🤘
+DESCRIPTION:Hip-Hop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-19-pa-sports/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-19-pa-sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:075c15f8a0@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270320T200000
+DURATION:PT3H
+SUMMARY:🤘 April Art 🤘
+DESCRIPTION:Punk · Metal · Rock · Elektro\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-20-april-art/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-20-april-art/
+END:VEVENT
+BEGIN:VEVENT
+UID:c5189799d3@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270322T200000
+DURATION:PT3H
+SUMMARY:🤘 Squeeze 🤘
+DESCRIPTION:Punk · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-22-squeeze/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-22-squeeze/
+END:VEVENT
+BEGIN:VEVENT
+UID:bc33cf1024@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270325T200000
+DURATION:PT3H
+SUMMARY:🤘 BELLA POARCH 🤘
+DESCRIPTION:Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-25-bella-poarch/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-25-bella-poarch/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d5e9fe9f0@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270402T200000
+DURATION:PT3H
+SUMMARY:🤘 DEADLINE 🤘
+DESCRIPTION:Oi! · Punk · Rock · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-02-deadline/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-02-deadline/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d1554a097@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270403T200000
+DURATION:PT3H
+SUMMARY:🤘 Razz 🤘
+DESCRIPTION:Rock\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-03-razz/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-03-razz/
+END:VEVENT
+BEGIN:VEVENT
+UID:bdd228b38a@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270403T200000
+DURATION:PT3H
+SUMMARY:🤘 VICTORY 🤘
+DESCRIPTION:Metal · Rock\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-03-victory/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-03-victory/
+END:VEVENT
+BEGIN:VEVENT
+UID:fe6fea90a4@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270406T200000
+DURATION:PT3H
+SUMMARY:🤘 herbst 🤘
+DESCRIPTION:Indie\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-06-herbst/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-06-herbst/
+END:VEVENT
+BEGIN:VEVENT
+UID:0b4ee16383@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270407T180000
+DURATION:PT3H
+SUMMARY:🤘 Beyond Creation 🤘
+DESCRIPTION:Metal\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-07-beyond-creation/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-07-beyond-creation/
+END:VEVENT
+BEGIN:VEVENT
+UID:81141e5099@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270410T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: Keo 🤘
+DESCRIPTION:Grunge · Rock · Folk\nHole44\, Hermannstraße 146\, 12051 Berlin\nAUSVERKAUFT\nInfos & Tickets: https://hole-berlin.de/event/2027-04-10-keo/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-10-keo/
+END:VEVENT
+BEGIN:VEVENT
+UID:967a56028c@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270413T200000
+DURATION:PT3H
+SUMMARY:🤘 GHØSTKID 🤘
+DESCRIPTION:Metal · Industrial · Darkwave · Psych\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-13-ghostkid/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-13-ghostkid/
+END:VEVENT
+BEGIN:VEVENT
+UID:9e25bf965f@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270414T200000
+DURATION:PT3H
+SUMMARY:🤘 Dylan 🤘
+DESCRIPTION:Rock · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-14-dylan/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-14-dylan/
+END:VEVENT
+BEGIN:VEVENT
+UID:c4ec08ed19@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270417T200000
+DURATION:PT3H
+SUMMARY:🤘 Mekdes 🤘
+DESCRIPTION:Country · Soul · Pop · Elektro\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-17-mekdes/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-17-mekdes/
+END:VEVENT
+BEGIN:VEVENT
+UID:a5534686a8@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270419T200000
+DURATION:PT3H
+SUMMARY:🤘 JACK KAYS AND HIS BAND 🤘
+DESCRIPTION:Emo · Punk · Indie · Singer-Songwriter\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-19-jack-kays-and-his-band/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-19-jack-kays-and-his-band/
+END:VEVENT
+BEGIN:VEVENT
+UID:5d23296ad9@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270422T190000
+DURATION:PT3H
+SUMMARY:🤘 KINGDOM OF GIANTS 🤘
+DESCRIPTION:Punk · Metal · Darkwave · Elektro\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-22-kingdom-of-giants/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-22-kingdom-of-giants/
+END:VEVENT
+BEGIN:VEVENT
+UID:154bc22ca9@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270423T200000
+DURATION:PT3H
+SUMMARY:🤘 Jadu Heart 🤘
+DESCRIPTION:Garage · Indie · Pop · Elektro\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-23-jadu-heart/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-23-jadu-heart/
+END:VEVENT
+BEGIN:VEVENT
+UID:622a0d0ed6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270424T200000
+DURATION:PT3H
+SUMMARY:🤘 The Lainey Wilson Experience 🤘
+DESCRIPTION:Punk · Country · Funk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-24-the-lainey-wilson-experience/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-24-the-lainey-wilson-experience/
+END:VEVENT
+BEGIN:VEVENT
+UID:f074997b6d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270428T193000
+DURATION:PT3H
+SUMMARY:🤘 LANSDOWNE 🤘
+DESCRIPTION:Hole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-28-lansdowne/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-28-lansdowne/
+END:VEVENT
+BEGIN:VEVENT
+UID:611713a0c5@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270429T203000
+DURATION:PT3H
+SUMMARY:🤘 Los Caligaris 🤘
+DESCRIPTION:Hole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-29-los-caligaris/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-29-los-caligaris/
+END:VEVENT
+BEGIN:VEVENT
+UID:f392c21c2c@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270430T193000
+DURATION:PT3H
+SUMMARY:🤘 BREAKDOWN OF SANITY 🤘
+DESCRIPTION:Hardcore · Metal\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-30-breakdown-of-sanity/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-30-breakdown-of-sanity/
+END:VEVENT
+END:VCALENDAR

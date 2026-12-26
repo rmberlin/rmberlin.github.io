@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Supamolly · RMB
+NAME:Supamolly · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:96ab54e72e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270102T213000
+DURATION:PT3H
+SUMMARY:🤘 Leistungsträger / Krise 🤘
+DESCRIPTION:Leistungsträger\, Krise\nHardcore · Punk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701022130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701022130
+END:VEVENT
+BEGIN:VEVENT
+UID:b48e862c39@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270108T213000
+DURATION:PT3H
+SUMMARY:🤘 Pornobalken / Bei Bedarf 🤘
+DESCRIPTION:Pornobalken\, Bei Bedarf\nPunk · Rock\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701082130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701082130
+END:VEVENT
+BEGIN:VEVENT
+UID:3ad0913683@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270109T213000
+DURATION:PT3H
+SUMMARY:🤘 Klavier Punk Abend / Leonore Lilja / The B-Sides Gang / Nicki Smirnoff 🤘
+DESCRIPTION:Klavier Punk Abend\, Leonore Lilja\, The B-Sides Gang\, Nicki Smirnoff\, Niki Smirnoff\nPunk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701092130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701092130
+END:VEVENT
+BEGIN:VEVENT
+UID:d46be754ff@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270115T213000
+DURATION:PT3H
+SUMMARY:🤘 Gruftschlampen / Rosa Beton 🤘
+DESCRIPTION:Gruftschlampen\, Rosa Beton\nPunk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701152130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701152130
+END:VEVENT
+BEGIN:VEVENT
+UID:c5e870bd1f@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270116T213000
+DURATION:PT3H
+SUMMARY:🤘 Wojczech aus Rostock / Struggle manifesto aus Poznan / Alison Walks aus Berlin 🤘
+DESCRIPTION:Wojczech aus Rostock\, Struggle manifesto aus Poznan\, Alison Walks aus Berlin\, Wojczeck\, Struggle Manifesto\nHardcore · Grind · Punk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701162130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701162130
+END:VEVENT
+BEGIN:VEVENT
+UID:7588e9c0d9@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270122T213000
+DURATION:PT3H
+SUMMARY:🤘 A Pony Named Olga / The Trainwrecks 🤘
+DESCRIPTION:A Pony Named Olga\, The Trainwrecks\nPunk · Garage · Rock · Blues\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701222130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701222130
+END:VEVENT
+BEGIN:VEVENT
+UID:804d9d1fb6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270123T213000
+DURATION:PT3H
+SUMMARY:🤘 Ruina / Funeral Damage 🤘
+DESCRIPTION:Ruina\, Funeral Damage\nMetal\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701232130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701232130
+END:VEVENT
+BEGIN:VEVENT
+UID:35ae67ee14@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270129T213000
+DURATION:PT3H
+SUMMARY:🤘 OMIXLI / Tooth and Nail / The Unmarked 🤘
+DESCRIPTION:OMIXLI\, Tooth and Nail\, The Unmarked\nPunk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701292130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701292130
+END:VEVENT
+BEGIN:VEVENT
+UID:caea0175ae@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270130T213000
+DURATION:PT3H
+SUMMARY:🤘 BudZillus / Grütze & Brei 🤘
+DESCRIPTION:BudZillus\, Grütze & Brei\nPunk · Chanson · Elektro\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701302130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701302130
+END:VEVENT
+BEGIN:VEVENT
+UID:3a8fa9b917@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270206T213000
+DURATION:PT3H
+SUMMARY:🤘 Sheherazaad / SIBA 🤘
+DESCRIPTION:Sheherazaad\, SIBA\nFolk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202702062130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202702062130
+END:VEVENT
+END:VCALENDAR

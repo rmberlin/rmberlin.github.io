@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c5e870bd1f@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270116T213000
+DURATION:PT3H
+SUMMARY:🤘 Wojczech aus Rostock / Struggle manifesto aus Poznan / Alison Walks aus Berlin 🤘
+DESCRIPTION:Wojczech aus Rostock\, Struggle manifesto aus Poznan\, Alison Walks aus Berlin\, Wojczeck\, Struggle Manifesto\nHardcore · Grind · Punk\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701162130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701162130
+END:VEVENT
+END:VCALENDAR

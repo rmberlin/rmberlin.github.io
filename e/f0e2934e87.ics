@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f0e2934e87@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261231T200000
+DURATION:PT3H
+SUMMARY:🤘 Third Lung / Big Gainer 🤘
+DESCRIPTION:Third Lung\, Big Gainer\nPost-Punk · Punk · Noise · Indie\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Spende\nInfos & Tickets: https://schokoladen-mitte.de/#e20261231\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261231
+END:VEVENT
+END:VCALENDAR

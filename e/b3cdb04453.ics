@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b3cdb04453@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270125T160000
+DURATION:PT3H
+SUMMARY:🤘 ROLLER KIDZ 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: ab 3 €\nInfos & Tickets: https://www.so36.com/produkte/104753-tickets-roller-kidz-so36-berlin-am-25-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104753-tickets-roller-kidz-so36-berlin-am-25-01-2027
+END:VEVENT
+END:VCALENDAR

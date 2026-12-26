@@ -1,0 +1,176 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ska · RMB
+NAME:Ska · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:236a7dd4ff@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270102T190000
+DURATION:PT3H
+SUMMARY:🤘 Knattertones / Pes De Barro 🤘
+DESCRIPTION:Knattertones\, Pes De Barro\nSka · Reggae\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:3b686f33f4@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:🤘 Wood In Di Fire 🤘
+DESCRIPTION:Ska · Soul · Funk · Jazz\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270108\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270108
+END:VEVENT
+BEGIN:VEVENT
+UID:36ddb385c6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270109T200000
+DURATION:PT3H
+SUMMARY:🤘 Ska Konzert: Buster Beat 🤘
+DESCRIPTION:Ska · Punk · Reggae\nArcanoa\, Am Tempelhofer Berg 8\, 10965 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/604284\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Am Tempelhofer Berg 8\, 10965 Berlin
+URL:https://radar.squat.net/en/node/604284
+END:VEVENT
+BEGIN:VEVENT
+UID:3138984cd6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270122T190000
+DURATION:PT3H
+SUMMARY:🤘 Skazka Orchestra 🤘
+DESCRIPTION:Ska · Weltmusik · Jazz\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/skazka-orchestra-5/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/skazka-orchestra-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:5afc025337@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270220T193000
+DURATION:PT3H
+SUMMARY:🤘 TALCO 🤘
+DESCRIPTION:TALCO\, THE RUMPLED\nSka · Punk\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-02-20-talco\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-02-20-talco
+END:VEVENT
+BEGIN:VEVENT
+UID:c406a5f198@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270223
+SUMMARY:🤘 P.O. BOX 🤘
+DESCRIPTION:Ska · Punk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270223\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270223
+END:VEVENT
+BEGIN:VEVENT
+UID:a26edea7c7@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270226
+SUMMARY:🤘 Der Wankende Wolf 🤘
+DESCRIPTION:Ska · Punk · Rock · Folk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270226\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270226
+END:VEVENT
+BEGIN:VEVENT
+UID:37d3e8e538@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270304T190000
+DURATION:PT3H
+SUMMARY:🤘 Los Fastidios / Kackbratze 🤘
+DESCRIPTION:Los Fastidios\, Kackbratze\nSka · Punk\nWild at Heart\, Wiener Str. 20\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://wildatheartberlin.de/concerts.php\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Wiener Str. 20\, 10999 Berlin
+URL:https://wildatheartberlin.de/concerts.php
+END:VEVENT
+BEGIN:VEVENT
+UID:9b1ef13ea0@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270304T200000
+DURATION:PT3H
+SUMMARY:🤘 THE BUSTERS 🤘
+DESCRIPTION:Ska\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: ab 40\,50 €\nInfos & Tickets: https://www.so36.com/produkte/96974-tickets-the-busters-so36-berlin-am-04-03-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/96974-tickets-the-busters-so36-berlin-am-04-03-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:4920ae80ca@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270310T190000
+DURATION:PT3H
+SUMMARY:🤘 Victory Kid 🤘
+DESCRIPTION:Ska · Punk\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/victory-kid/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/victory-kid/
+END:VEVENT
+BEGIN:VEVENT
+UID:664fce53c1@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270319T200000
+DURATION:PT3H
+SUMMARY:🤘 JAYA THE CAT 🤘
+DESCRIPTION:JAYA THE CAT\, Special Guest\nSka · Punk · Rock · Reggae\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 35\,90 €\nInfos & Tickets: https://www.so36.com/produkte/100951-tickets-jaya-the-cat-so36-berlin-am-19-03-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/100951-tickets-jaya-the-cat-so36-berlin-am-19-03-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:275d03b839@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270430
+SUMMARY:🤘 Hatless Cat 🤘
+DESCRIPTION:Ska · Punk · Pop · Jazz\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270430\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270430
+END:VEVENT
+BEGIN:VEVENT
+UID:8031a54ab7@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270501T200000
+DURATION:PT3H
+SUMMARY:🤘 Rantanplan 🤘
+DESCRIPTION:Ska · Punk\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-05-01-rantanplan\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-05-01-rantanplan
+END:VEVENT
+BEGIN:VEVENT
+UID:209e287d9d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270618T200000
+DURATION:PT3H
+SUMMARY:🤘 CHE SUDAKA 🤘
+DESCRIPTION:CHE SUDAKA\, Special Guests\nSka · Punk · Weltmusik · Reggae\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 32\,50 €\nInfos & Tickets: https://www.so36.com/produkte/104531-tickets-che-sudaka-so36-berlin-am-18-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104531-tickets-che-sudaka-so36-berlin-am-18-06-2027
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:39e5e4f53f@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270227T190000
+DURATION:PT3H
+SUMMARY:🤘 Max Grimm 🤘
+DESCRIPTION:Pop · Hip-Hop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/max-grimm-3/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/max-grimm-3/
+END:VEVENT
+END:VCALENDAR

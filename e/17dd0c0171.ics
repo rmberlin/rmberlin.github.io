@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:17dd0c0171@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270102T220000
+DURATION:PT3H
+SUMMARY:🤘 IT'S ALL GREEK TO ME 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 12 €\nInfos & Tickets: https://www.so36.com/produkte/105394-tickets-it-s-all-greek-to-me-so36-berlin-am-02-01-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/105394-tickets-it-s-all-greek-to-me-so36-berlin-am-02-01-2027
+END:VEVENT
+END:VCALENDAR

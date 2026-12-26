@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:69419d5a6c@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270219T190000
+DURATION:PT3H
+SUMMARY:🤘 scheitern.dreitausend 🤘
+DESCRIPTION:Indie\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/scheitern-dreitausend/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/scheitern-dreitausend/
+END:VEVENT
+END:VCALENDAR

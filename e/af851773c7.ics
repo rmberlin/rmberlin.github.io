@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:af851773c7@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261230T210000
+DURATION:PT3H
+SUMMARY:🤘 SADA – صدى PRESENTS NYE-1 🤘
+DESCRIPTION:Pop · Elektro\nPanke\, Gerichtstraße 23\, 13347 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.pankeculture.com/?p=17643\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Gerichtstraße 23\, 13347 Berlin
+URL:https://www.pankeculture.com/?p=17643
+END:VEVENT
+END:VCALENDAR

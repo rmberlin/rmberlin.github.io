@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f7d07417ce@berlingigs.codeberg.page
+DTSTAMP:20261226T025130Z
+DTSTART:20271118T200000
+DURATION:PT3H
+SUMMARY:🤘 REMOTE BONDAGE 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 32\,50 €\nInfos & Tickets: https://www.so36.com/produkte/103800-tickets-remote-bondage-so36-berlin-am-18-11-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103800-tickets-remote-bondage-so36-berlin-am-18-11-2027
+END:VEVENT
+END:VCALENDAR

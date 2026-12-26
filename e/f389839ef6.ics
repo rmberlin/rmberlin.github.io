@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f389839ef6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270108T210000
+DURATION:PT3H
+SUMMARY:🤘 Sex Dwarf 🤘
+DESCRIPTION:Crust · Punk\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/608316\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/608316
+END:VEVENT
+END:VCALENDAR

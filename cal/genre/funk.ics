@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Funk · RMB
+NAME:Funk · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:c17cbca2db@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261226T233000
+DURATION:PT3H
+SUMMARY:🤘 PERREO GALACTIKO 🤘
+DESCRIPTION:Funk · Reggae\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/perreo-galactiko-6/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/perreo-galactiko-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:3b686f33f4@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:🤘 Wood In Di Fire 🤘
+DESCRIPTION:Ska · Soul · Funk · Jazz\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270108\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270108
+END:VEVENT
+BEGIN:VEVENT
+UID:160d013a00@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270116T193000
+DURATION:PT3H
+SUMMARY:🤘 sog. ANARCHISTISCHE MUSIKWIRTSCHAFT 🤘
+DESCRIPTION:sog. ANARCHISTISCHE MUSIKWIRTSCHAFT\, GRÜNATEN\nPunk · Rock · Weltmusik · Funk\nABC Hirschgarten\, Hirschgartenstr. 14\, 12555 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/604615\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hirschgartenstr. 14\, 12555 Berlin
+URL:https://radar.squat.net/en/node/604615
+END:VEVENT
+BEGIN:VEVENT
+UID:8de656ba14@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270220T200000
+DURATION:PT3H
+SUMMARY:🤘 SATIN JACKETS 🤘
+DESCRIPTION:Funk · Pop · Elektro · Disco\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-20-satin-jackets/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-20-satin-jackets/
+END:VEVENT
+BEGIN:VEVENT
+UID:83ace4345e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270307T190000
+DURATION:PT3H
+SUMMARY:🤘 Funky Times 🤘
+DESCRIPTION:Soul · Funk · Jazz\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/funky-times/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/funky-times/
+END:VEVENT
+BEGIN:VEVENT
+UID:622a0d0ed6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270424T200000
+DURATION:PT3H
+SUMMARY:🤘 The Lainey Wilson Experience 🤘
+DESCRIPTION:Punk · Country · Funk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-24-the-lainey-wilson-experience/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-24-the-lainey-wilson-experience/
+END:VEVENT
+BEGIN:VEVENT
+UID:ae9b5393ba@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270609T210000
+DURATION:PT3H
+SUMMARY:🤘 FUEGO COLECTIVO 🤘
+DESCRIPTION:Funk\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 26 €\nInfos & Tickets: https://www.so36.com/produkte/105001-tickets-fuego-colectivo-so36-berlin-am-09-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/105001-tickets-fuego-colectivo-so36-berlin-am-09-06-2027
+END:VEVENT
+END:VCALENDAR

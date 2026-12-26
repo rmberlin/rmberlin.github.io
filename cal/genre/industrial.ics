@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Industrial · RMB
+NAME:Industrial · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:e3a5c6d3d6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261228T210000
+DURATION:PT3H
+SUMMARY:🤘 Dark Mønday 🤘
+DESCRIPTION:Post-Punk · Industrial · Darkwave · Indie\nDunckerclub\, Dunckerstraße 64\, 10439 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.dunckerclub.de/start.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Dunckerstraße 64\, 10439 Berlin
+URL:https://www.dunckerclub.de/start.html
+END:VEVENT
+BEGIN:VEVENT
+UID:d3997cadd2@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270130T190000
+DURATION:PT3H
+SUMMARY:🤘 NAPALM DEATH + MISERY INDEX + AUTHOR & PUNISHER 🤘
+DESCRIPTION:NAPALM DEATH\, MISERY INDEX\, AUTHOR & PUNISHER\, HABAK\, PIECE\nGrind · Metal · Industrial · Noise\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-01-30-napalm-death---misery-index---author---punisher\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-01-30-napalm-death---misery-index---author---punisher
+END:VEVENT
+BEGIN:VEVENT
+UID:1db195c992@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270219T190000
+DURATION:PT3H
+SUMMARY:🤘 Farveblind + Cevil 🤘
+DESCRIPTION:Farveblind\, Cevil\nPunk · Industrial · Elektro\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://neue-zukunft.org/konzerte.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://neue-zukunft.org/konzerte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:b96833861d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270220T190000
+DURATION:PT3H
+SUMMARY:🤘 Turmion Kätilöt 🤘
+DESCRIPTION:Metal · Industrial\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/turmion-kaetiloet-111692764\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/turmion-kaetiloet-111692764
+END:VEVENT
+BEGIN:VEVENT
+UID:6d267c6160@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270311T200000
+DURATION:PT3H
+SUMMARY:🤘 D’ESPAIRSRAY 🤘
+DESCRIPTION:Metal · Industrial · Rock\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-11-despairsray/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-11-despairsray/
+END:VEVENT
+BEGIN:VEVENT
+UID:cb7e0e7f4e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270323
+SUMMARY:🤘 Shallow Waves 🤘
+DESCRIPTION:Post-Punk · Industrial · Elektro\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270323\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270323
+END:VEVENT
+BEGIN:VEVENT
+UID:8daa4040b7@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270405
+SUMMARY:🤘 SHTËPI 🤘
+DESCRIPTION:Post-Punk · Punk · Industrial · Garage\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270405\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270405
+END:VEVENT
+BEGIN:VEVENT
+UID:967a56028c@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270413T200000
+DURATION:PT3H
+SUMMARY:🤘 GHØSTKID 🤘
+DESCRIPTION:Metal · Industrial · Darkwave · Psych\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-13-ghostkid/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-13-ghostkid/
+END:VEVENT
+BEGIN:VEVENT
+UID:d2997c8cde@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270423T200000
+DURATION:PT3H
+SUMMARY:🤘 Pure Obsessions & Red Nights + Nico Amara… 🤘
+DESCRIPTION:Industrial · Darkwave · Rock\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 17 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/pure-obsessions-and-red-nights-nico-amara-urban-spree-berlin.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/pure-obsessions-and-red-nights-nico-amara-urban-spree-berlin.html
+END:VEVENT
+END:VCALENDAR

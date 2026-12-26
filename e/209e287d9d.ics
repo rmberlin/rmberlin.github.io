@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:209e287d9d@berlingigs.codeberg.page
+DTSTAMP:20261226T025130Z
+DTSTART:20270618T200000
+DURATION:PT3H
+SUMMARY:🤘 CHE SUDAKA 🤘
+DESCRIPTION:CHE SUDAKA\, Special Guests\nSka · Punk · Weltmusik · Reggae\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 32\,50 €\nInfos & Tickets: https://www.so36.com/produkte/104531-tickets-che-sudaka-so36-berlin-am-18-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104531-tickets-che-sudaka-so36-berlin-am-18-06-2027
+END:VEVENT
+END:VCALENDAR

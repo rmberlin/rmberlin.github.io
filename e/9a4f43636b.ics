@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9a4f43636b@berlingigs.codeberg.page
+DTSTAMP:20261226T025130Z
+DTSTART:20271024T200000
+DURATION:PT3H
+SUMMARY:🤘 PAVES 16 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 32\,04 €\nInfos & Tickets: https://www.so36.com/produkte/104514-tickets-paves-16-so36-berlin-am-24-10-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104514-tickets-paves-16-so36-berlin-am-24-10-2027
+END:VEVENT
+END:VCALENDAR

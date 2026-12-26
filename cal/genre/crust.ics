@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Crust · RMB
+NAME:Crust · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f389839ef6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270108T210000
+DURATION:PT3H
+SUMMARY:🤘 Sex Dwarf 🤘
+DESCRIPTION:Crust · Punk\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/608316\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/608316
+END:VEVENT
+BEGIN:VEVENT
+UID:89300f3acd@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270109T200000
+DURATION:PT3H
+SUMMARY:🤘 Death Over Potsdam 🤘
+DESCRIPTION:Crust · Punk · Metal\nArchiv Potsdam\, Leipziger Straße 60\, 14473 Potsdam\nEintritt: Abendkasse\nInfos & Tickets: https://archiv-potsdam.de/events/event/death-over-potsdam/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Leipziger Straße 60\, 14473 Potsdam
+URL:https://archiv-potsdam.de/events/event/death-over-potsdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:cf46543b7c@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270319T210000
+DURATION:PT3H
+SUMMARY:🤘 Sanctus Iuda 🤘
+DESCRIPTION:Crust · Punk\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/608322\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/608322
+END:VEVENT
+END:VCALENDAR

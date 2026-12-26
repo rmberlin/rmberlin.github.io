@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2ffa92d7d1@berlingigs.codeberg.page
+DTSTAMP:20261226T025130Z
+DTSTART:20270316T200000
+DURATION:PT3H
+SUMMARY:🤘 Thulcandra 🤘
+DESCRIPTION:Metal\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/thulcandra-111635727\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/thulcandra-111635727
+END:VEVENT
+END:VCALENDAR

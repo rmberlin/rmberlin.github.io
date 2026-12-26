@@ -1,0 +1,240 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Urban Spree · RMB
+NAME:Urban Spree · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:e2063ee59a@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270102T190000
+DURATION:PT3H
+SUMMARY:🤘 HANDS LABEL NIGHT BERLIN 2027 🤘
+DESCRIPTION:Urban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 32 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/hands-label-night-berlin-2027.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/hands-label-night-berlin-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a775181b8e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270109T200000
+DURATION:PT3H
+SUMMARY:🤘 LINEAR MOVEMENT + DER KÜNFTIGE MUSIKANT 🤘
+DESCRIPTION:LINEAR MOVEMENT\, DER KÜNFTIGE MUSIKANT\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 34\,56 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/linear-movement-der-k%C3%BCnftige-musikant-twilight-ritual.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/linear-movement-der-k%C3%BCnftige-musikant-twilight-ritual.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2ab81af4c9@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270115T190000
+DURATION:PT3H
+SUMMARY:🤘 PRIMATERRA - Album Release Celebration 🤘
+DESCRIPTION:Urban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 13\,99 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/primaterra-album-release-celebration.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/primaterra-album-release-celebration.html
+END:VEVENT
+BEGIN:VEVENT
+UID:077f423f30@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270204T200000
+DURATION:PT3H
+SUMMARY:🤘 GOBLYNS - "Who Do You Fight?" Release Show 🤘
+DESCRIPTION:Urban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 21\,25 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/goblyns-who-do-you-fight-release-show.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/goblyns-who-do-you-fight-release-show.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e6f6c834ad@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270206T193000
+DURATION:PT3H
+SUMMARY:🤘 unpeople 🤘
+DESCRIPTION:Punk · Metal · Rock\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 22 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/unpeople-berlin-urban-spree.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/unpeople-berlin-urban-spree.html
+END:VEVENT
+BEGIN:VEVENT
+UID:8e3d32339f@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270218T190000
+DURATION:PT3H
+SUMMARY:🤘 Ch'ahom + Supports 🤘
+DESCRIPTION:Ch'ahom\, Supports\nMetal\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 21\,65 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/chahom-supports.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/chahom-supports.html
+END:VEVENT
+BEGIN:VEVENT
+UID:32b5f914d0@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270219T200000
+DURATION:PT3H
+SUMMARY:🤘 Nathalie Froehlich 🤘
+DESCRIPTION:Urban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 22 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/nathalie-froehlich-berlin-urban-spree.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/nathalie-froehlich-berlin-urban-spree.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f7eeae6707@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270220T203000
+DURATION:PT3H
+SUMMARY:🤘 DARKWAYS (Dark Wave Es) 🤘
+DESCRIPTION:Darkwave\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 22 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/darkways-(dark-wave-es).html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/darkways-(dark-wave-es).html
+END:VEVENT
+BEGIN:VEVENT
+UID:9e17aa9d95@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270301T210000
+DURATION:PT3H
+SUMMARY:🤘 The Cassandra Complex - Special Guests: Rhys… 🤘
+DESCRIPTION:Urban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 42\,75 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/the-cassandra-complex-special-guests-rhys-fulber-and-daniel-myer.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/the-cassandra-complex-special-guests-rhys-fulber-and-daniel-myer.html
+END:VEVENT
+BEGIN:VEVENT
+UID:0722f6004b@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270304T210000
+DURATION:PT3H
+SUMMARY:🤘 Winona Riders - El Sueño de Dominar el Planeta… 🤘
+DESCRIPTION:Urban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 28\,30 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/winona-riders-el-sue%C3%B1o-de-dominar-el-planeta-se-renueva.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/winona-riders-el-sue%C3%B1o-de-dominar-el-planeta-se-renueva.html
+END:VEVENT
+BEGIN:VEVENT
+UID:99f05ba020@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270309T200000
+DURATION:PT3H
+SUMMARY:🤘 Sex Mask 🤘
+DESCRIPTION:Urban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 30\,60 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/sex-mask.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/sex-mask.html
+END:VEVENT
+BEGIN:VEVENT
+UID:847b5a2186@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270311T200000
+DURATION:PT3H
+SUMMARY:🤘 GIRLWOMAN Urban Spree\, Berlin 🤘
+DESCRIPTION:GIRLWOMAN Urban Spree\, Berlin\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 25\,75 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/girlwoman-urban-spree\,-berlin.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/girlwoman-urban-spree,-berlin.html
+END:VEVENT
+BEGIN:VEVENT
+UID:fb66b23489@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270410T190000
+DURATION:PT3H
+SUMMARY:🤘 KONVENT 🤘
+DESCRIPTION:Urban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 29\,90 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/konvent-berlin-urban-spree.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/konvent-berlin-urban-spree.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dfe411513c@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270414T190000
+DURATION:PT3H
+SUMMARY:🤘 June McDoom 🤘
+DESCRIPTION:Metal\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 22 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/june-mcdoom-berlin-%E2%80%A2-urban-spree.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/june-mcdoom-berlin-%E2%80%A2-urban-spree.html
+END:VEVENT
+BEGIN:VEVENT
+UID:45574eb45e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270416T200000
+DURATION:PT3H
+SUMMARY:🤘 GIRLS UNDER GLASS + SUPPORT 🤘
+DESCRIPTION:Darkwave\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 25\,75 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/girls-under-glass-support.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/girls-under-glass-support.html
+END:VEVENT
+BEGIN:VEVENT
+UID:d2997c8cde@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270423T200000
+DURATION:PT3H
+SUMMARY:🤘 Pure Obsessions & Red Nights + Nico Amara… 🤘
+DESCRIPTION:Industrial · Darkwave · Rock\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 17 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/pure-obsessions-and-red-nights-nico-amara-urban-spree-berlin.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/pure-obsessions-and-red-nights-nico-amara-urban-spree-berlin.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1f844cc5ed@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270506T190000
+DURATION:PT3H
+SUMMARY:🤘 Vulvarine "COSMIC COVEN TOUR 2027" 🤘
+DESCRIPTION:Urban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 35 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/vulvarine-cosmic-coven-tour-2027.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/vulvarine-cosmic-coven-tour-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:18eb58cdf3@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270509T190000
+DURATION:PT3H
+SUMMARY:🤘 ENDE TRUBEL & GRANT – Tour 2027 🤘
+DESCRIPTION:Urban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 22\,17 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/ende-trubel-and-grant-%E2%80%93-tour-2027.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/ende-trubel-and-grant-%E2%80%93-tour-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:85ab1ca927@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270703T140000
+DURATION:PT3H
+SUMMARY:🤘 BERLIN BREAKOUT 2027 🤘
+DESCRIPTION:Urban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 75 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/berlin-breakout-2027.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/berlin-breakout-2027.html
+END:VEVENT
+END:VCALENDAR

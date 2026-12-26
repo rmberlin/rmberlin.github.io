@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5126795e2f@berlingigs.codeberg.page
+DTSTAMP:20261226T025130Z
+DTSTART:20270513T200000
+DURATION:PT3H
+SUMMARY:🤘 DAHABFLEX 🤘
+DESCRIPTION:Hip-Hop\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 29\,20 €\nInfos & Tickets: https://www.so36.com/produkte/105393-tickets-dahabflex-so36-berlin-am-13-05-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/105393-tickets-dahabflex-so36-berlin-am-13-05-2027
+END:VEVENT
+END:VCALENDAR

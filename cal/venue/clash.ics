@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Clash · RMB
+NAME:Clash · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:20cde9f5bd@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270123T210000
+DURATION:PT3H
+SUMMARY:🤘 4 JAHRE SYNDIKAT 🤘
+DESCRIPTION:Müllsch\, ÜBERRASCHUNGSBAND\nClash\, Gneisenaustr. 2a\, 10961 Berlin\nEintritt: 15 €\nInfos & Tickets: https://clash-berlin.de/#events\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Gneisenaustr. 2a\, 10961 Berlin
+URL:https://clash-berlin.de/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:0c8d3e416d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270205T210000
+DURATION:PT3H
+SUMMARY:🤘 The Offenders New Album Release Show 🤘
+DESCRIPTION:The Offenders\, Knattertones\nClash\, Gneisenaustr. 2a\, 10961 Berlin\nEintritt: ab 18 €\nInfos & Tickets: https://clash-berlin.de/#events\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Gneisenaustr. 2a\, 10961 Berlin
+URL:https://clash-berlin.de/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:bb4f4e0d11@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270206T210000
+DURATION:PT3H
+SUMMARY:🤘 Tape Or Die B-Day Bash 🤘
+DESCRIPTION:Vodka Juniors\, Local Support\nClash\, Gneisenaustr. 2a\, 10961 Berlin\nEintritt: ab 17 €\nInfos & Tickets: https://clash-berlin.de/#events\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Gneisenaustr. 2a\, 10961 Berlin
+URL:https://clash-berlin.de/#events
+END:VEVENT
+END:VCALENDAR

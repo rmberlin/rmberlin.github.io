@@ -1,0 +1,540 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Badehaus · RMB
+NAME:Badehaus · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:08f90184f9@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261226T190000
+DURATION:PT3H
+SUMMARY:🤘 20TOKENS - SPECIAL XMAS SHOW 🤘
+DESCRIPTION:Metal\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/20tokens-special-xmas-show/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/20tokens-special-xmas-show/
+END:VEVENT
+BEGIN:VEVENT
+UID:c17cbca2db@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261226T233000
+DURATION:PT3H
+SUMMARY:🤘 PERREO GALACTIKO 🤘
+DESCRIPTION:Funk · Reggae\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/perreo-galactiko-6/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/perreo-galactiko-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:b8e1728379@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261230T220000
+DURATION:PT3H
+SUMMARY:🤘 End of Year RUMBLE 🤘
+DESCRIPTION:Hip-Hop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/end-of-year-rumble-3/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/end-of-year-rumble-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:af82b92d55@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270101T010000
+DURATION:PT3H
+SUMMARY:🤘 ATR 31.12 FIESTA FIN DE AÑO | NYE 🤘
+DESCRIPTION:Weltmusik · Reggae\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/atr-31-12-fiesta-fin-de-ano-nye/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/atr-31-12-fiesta-fin-de-ano-nye/
+END:VEVENT
+BEGIN:VEVENT
+UID:5f6331cfaf@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270102T220000
+DURATION:PT3H
+SUMMARY:🤘 Roots Corner 🤘
+DESCRIPTION:Reggae\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/11192/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/11192/
+END:VEVENT
+BEGIN:VEVENT
+UID:f71c3181de@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270108T233000
+DURATION:PT3H
+SUMMARY:🤘 TENSHI~SOUND: GENESIS 🤘
+DESCRIPTION:Elektro\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/tenshisound-genesis/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/tenshisound-genesis/
+END:VEVENT
+BEGIN:VEVENT
+UID:63e765629e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270109T180000
+DURATION:PT3H
+SUMMARY:🤘 Unholy Alliance Vol. IX 🤘
+DESCRIPTION:Badehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/unholy-alliance-vol-ix/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/unholy-alliance-vol-ix/
+END:VEVENT
+BEGIN:VEVENT
+UID:ebc141fff7@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270109T233000
+DURATION:PT3H
+SUMMARY:🤘 Freak on a Leash - Unleashed 🤘
+DESCRIPTION:Badehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/freak-on-a-leash-unleashed-29/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/freak-on-a-leash-unleashed-29/
+END:VEVENT
+BEGIN:VEVENT
+UID:cb7088c56b@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270114T190000
+DURATION:PT3H
+SUMMARY:🤘 Off the Rails #7: ZumZum 🤘
+DESCRIPTION:Badehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/off-the-rails-7-zumzum/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/off-the-rails-7-zumzum/
+END:VEVENT
+BEGIN:VEVENT
+UID:39ef9728b9@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270115T233000
+DURATION:PT3H
+SUMMARY:🤘 THE ON(C)E DIRECTION NIGHT 🤘
+DESCRIPTION:Badehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/the-once-direction-night/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/the-once-direction-night/
+END:VEVENT
+BEGIN:VEVENT
+UID:5432f357ba@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270116T180000
+DURATION:PT3H
+SUMMARY:🤘 Metal Workout Vol. 1: How to run in circles 🤘
+DESCRIPTION:Hardcore · Metal\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/metal-workout-vol-1-how-to-run-in-circles/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/metal-workout-vol-1-how-to-run-in-circles/
+END:VEVENT
+BEGIN:VEVENT
+UID:f2246ede4a@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270120T190000
+DURATION:PT3H
+SUMMARY:🤘 SAWYER HILL 🤘
+DESCRIPTION:Rock\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/sawyer-hill/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/sawyer-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:39603545b4@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270121T190000
+DURATION:PT3H
+SUMMARY:🤘 Off the Rails #8: Floppy Disk & Lore Vain 🤘
+DESCRIPTION:Post-Punk\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/off-the-rails-8-floppy-disk-lore-vain/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/off-the-rails-8-floppy-disk-lore-vain/
+END:VEVENT
+BEGIN:VEVENT
+UID:3138984cd6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270122T190000
+DURATION:PT3H
+SUMMARY:🤘 Skazka Orchestra 🤘
+DESCRIPTION:Ska · Weltmusik · Jazz\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/skazka-orchestra-5/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/skazka-orchestra-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:016d1b3e0a@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270123T190000
+DURATION:PT3H
+SUMMARY:🤘 Transsylvanians 🤘
+DESCRIPTION:Folk\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/transsylvanians-5/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/transsylvanians-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:077301dd8c@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270123T233000
+DURATION:PT3H
+SUMMARY:🤘 Heads Up High 🤘
+DESCRIPTION:Reggae\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/heads-up-high-11/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/heads-up-high-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:8541113f40@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270123T233000
+DURATION:PT3H
+SUMMARY:🤘 Call Me Maybe! • 2000s &amp\; 2010s - Pop Party 🤘
+DESCRIPTION:Pop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/call-me-maybe-2000s-2010s-pop-party-10/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/call-me-maybe-2000s-2010s-pop-party-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:6538a3ce66@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270128T190000
+DURATION:PT3H
+SUMMARY:🤘 Off the Rails #9: Av Freya & Vega Vi 🤘
+DESCRIPTION:Pop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/off-the-rails-9-av-freya-vega-vi/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/off-the-rails-9-av-freya-vega-vi/
+END:VEVENT
+BEGIN:VEVENT
+UID:fe1d215235@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270129T190000
+DURATION:PT3H
+SUMMARY:🤘 Berlin Rap Night & Friends 🤘
+DESCRIPTION:Hip-Hop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/berlin-rap-night-friends/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/berlin-rap-night-friends/
+END:VEVENT
+BEGIN:VEVENT
+UID:1dd3989bed@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270129T233000
+DURATION:PT3H
+SUMMARY:🤘 Fania Brava Party 🤘
+DESCRIPTION:Weltmusik\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/fania-brava-party-8/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/fania-brava-party-8/
+END:VEVENT
+BEGIN:VEVENT
+UID:dfdf326774@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270131T190000
+DURATION:PT3H
+SUMMARY:🤘 Noah Gundersen 🤘
+DESCRIPTION:Noah Gundersen\, Zander Hawley\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/noah-gundersen/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/noah-gundersen/
+END:VEVENT
+BEGIN:VEVENT
+UID:ff4fcaee89@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270204T190000
+DURATION:PT3H
+SUMMARY:🤘 Solowege 🤘
+DESCRIPTION:Badehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/sollowege/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/sollowege/
+END:VEVENT
+BEGIN:VEVENT
+UID:6477a14d1e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270205T190000
+DURATION:PT3H
+SUMMARY:🤘 Light the Blind 🤘
+DESCRIPTION:Metal\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/light-the-blind/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/light-the-blind/
+END:VEVENT
+BEGIN:VEVENT
+UID:3562dd2504@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270206T190000
+DURATION:PT3H
+SUMMARY:🤘 yara 🤘
+DESCRIPTION:Badehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/yara-2/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/yara-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:fcb0d5f677@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270209T190000
+DURATION:PT3H
+SUMMARY:🤘 The Intersphere 🤘
+DESCRIPTION:Rock\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/the-intersphere/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/the-intersphere/
+END:VEVENT
+BEGIN:VEVENT
+UID:9f1fd7c095@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270210T190000
+DURATION:PT3H
+SUMMARY:🤘 VERLEGT: Jugo Ürgens (VERLEGT) 🤘
+DESCRIPTION:Badehaus\, Revaler Str. 99\, 10245 Berlin\nVERLEGT\nInfos & Tickets: https://badehaus-berlin.com/events/jugo-uergens/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/jugo-uergens/
+END:VEVENT
+BEGIN:VEVENT
+UID:d768888e11@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270211T190000
+DURATION:PT3H
+SUMMARY:🤘 Off the Rails #10: D.$ahin & BAT ZOO 🤘
+DESCRIPTION:Soul · Hip-Hop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/off-the-rails-10-d-ahin-bat-zoo/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/off-the-rails-10-d-ahin-bat-zoo/
+END:VEVENT
+BEGIN:VEVENT
+UID:60efd9806f@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270212T190000
+DURATION:PT3H
+SUMMARY:🤘 RasgaRasga 🤘
+DESCRIPTION:Badehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/rasgarasga/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/rasgarasga/
+END:VEVENT
+BEGIN:VEVENT
+UID:68a7640af0@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270213T190000
+DURATION:PT3H
+SUMMARY:🤘 Vox Ira + Prohibited 🤘
+DESCRIPTION:Vox Ira\, Prohibited\nMetal\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/vox-ira-prohibited/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/vox-ira-prohibited/
+END:VEVENT
+BEGIN:VEVENT
+UID:e37c0b3e7c@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270214T190000
+DURATION:PT3H
+SUMMARY:🤘 Toni Mogens 🤘
+DESCRIPTION:Pop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/toni-mogens-2/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/toni-mogens-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:05afac6a91@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270215T190000
+DURATION:PT3H
+SUMMARY:🤘 Aerial Salad 🤘
+DESCRIPTION:Post-Punk · Noise · Rock\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/aerial-salad/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/aerial-salad/
+END:VEVENT
+BEGIN:VEVENT
+UID:b78b81f837@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270218T190000
+DURATION:PT3H
+SUMMARY:🤘 Timey 🤘
+DESCRIPTION:Hip-Hop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/timey/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/timey/
+END:VEVENT
+BEGIN:VEVENT
+UID:69419d5a6c@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270219T190000
+DURATION:PT3H
+SUMMARY:🤘 scheitern.dreitausend 🤘
+DESCRIPTION:Indie\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/scheitern-dreitausend/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/scheitern-dreitausend/
+END:VEVENT
+BEGIN:VEVENT
+UID:cb4f3fb6d4@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270219T233000
+DURATION:PT3H
+SUMMARY:🤘 ¡Wepa! Bunny 🤘
+DESCRIPTION:Hip-Hop · Reggae\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/wepa-bunny-2/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/wepa-bunny-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:bd6250b142@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270223T190000
+DURATION:PT3H
+SUMMARY:🤘 Joel Sarakula 🤘
+DESCRIPTION:Soul · Disco\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/joel-sarakula-2/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/joel-sarakula-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:39e5e4f53f@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270227T190000
+DURATION:PT3H
+SUMMARY:🤘 Max Grimm 🤘
+DESCRIPTION:Pop · Hip-Hop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/max-grimm-3/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/max-grimm-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:2a98c6bd07@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270227T233000
+DURATION:PT3H
+SUMMARY:🤘 Take On Me! • 80s Party 🤘
+DESCRIPTION:Badehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/take-on-me-80s-party-3/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/take-on-me-80s-party-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:d94d50b87a@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270304T190000
+DURATION:PT3H
+SUMMARY:🤘 RAHEL 🤘
+DESCRIPTION:Indie · Pop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/rahel-2/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/rahel-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:31004ea51a@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270305T181500
+DURATION:PT3H
+SUMMARY:🤘 Silla & Friends 🤘
+DESCRIPTION:Hip-Hop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/silla-friends/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/silla-friends/
+END:VEVENT
+BEGIN:VEVENT
+UID:1cfe5aeb51@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270306T190000
+DURATION:PT3H
+SUMMARY:🤘 fiora 🤘
+DESCRIPTION:Singer-Songwriter · Pop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/fiora/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/fiora/
+END:VEVENT
+BEGIN:VEVENT
+UID:83ace4345e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270307T190000
+DURATION:PT3H
+SUMMARY:🤘 Funky Times 🤘
+DESCRIPTION:Soul · Funk · Jazz\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/funky-times/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/funky-times/
+END:VEVENT
+BEGIN:VEVENT
+UID:0ee20ee935@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270307T233000
+DURATION:PT3H
+SUMMARY:🤘 Ikkimel Party • Feministischen Kampftag 🤘
+DESCRIPTION:Badehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/ikkimel-party-feministischen-kampftag/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/ikkimel-party-feministischen-kampftag/
+END:VEVENT
+BEGIN:VEVENT
+UID:4920ae80ca@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270310T190000
+DURATION:PT3H
+SUMMARY:🤘 Victory Kid 🤘
+DESCRIPTION:Ska · Punk\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/victory-kid/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/victory-kid/
+END:VEVENT
+BEGIN:VEVENT
+UID:3271ac1f09@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270312T190000
+DURATION:PT3H
+SUMMARY:🤘 Antje Schomaker 🤘
+DESCRIPTION:Pop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/antje-schomaker/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/antje-schomaker/
+END:VEVENT
+END:VCALENDAR

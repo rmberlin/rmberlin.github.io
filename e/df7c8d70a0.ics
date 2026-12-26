@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:df7c8d70a0@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261226T190000
+DURATION:PT3H
+SUMMARY:🤘 Solikonzert Hardcore & Punk 🤘
+DESCRIPTION:Solikonzert Hardcore & Punk\, BITTER JEAN\, HABGIER\nHardcore · Punk\nK19 Café\, Kreutzigerstr. 19\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/606784\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kreutzigerstr. 19\, 10247 Berlin
+URL:https://radar.squat.net/en/node/606784
+END:VEVENT
+END:VCALENDAR

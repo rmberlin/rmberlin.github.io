@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9d546ec0b9@berlingigs.codeberg.page
+DTSTAMP:20261226T025130Z
+DTSTART:20271025T200000
+DURATION:PT3H
+SUMMARY:🤘 BRUCHBUDE 🤘
+DESCRIPTION:Pop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-10-25-bruchbude\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-10-25-bruchbude
+END:VEVENT
+END:VCALENDAR

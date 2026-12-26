@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:43e47356fa@berlingigs.codeberg.page
+DTSTAMP:20261226T025130Z
+DTSTART:20270409T210000
+DURATION:PT3H
+SUMMARY:🤘 Konzert im K (F) 🤘
+DESCRIPTION:Punk\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/608323\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/608323
+END:VEVENT
+END:VCALENDAR

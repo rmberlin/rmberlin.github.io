@@ -1,0 +1,839 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Schokoladen · RMB
+NAME:Schokoladen · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ba974fd2c1@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20261226
+SUMMARY:🤘 Menstruationsmassaker / Krankenschwester 🤘
+DESCRIPTION:Menstruationsmassaker\, Krankenschwester\nPunk · Psych · Indie · Soul\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20261226\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261226
+END:VEVENT
+BEGIN:VEVENT
+UID:72d1988eaf@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261228T190000
+DURATION:PT3H
+SUMMARY:🤘 Sempf / Bistro 11 🤘
+DESCRIPTION:Sempf\, Bistro 11\nPunk · Garage · Indie · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20261228\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261228
+END:VEVENT
+BEGIN:VEVENT
+UID:2c642a1ff3@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261229T190000
+DURATION:PT3H
+SUMMARY:🤘 in between days special w/ DJs future sailor & monophonic 🤘
+DESCRIPTION:in between days special w/ DJs future sailor & monophonic\, Party\nPost-Punk · Garage · Indie · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20261229\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261229
+END:VEVENT
+BEGIN:VEVENT
+UID:e0c83b111b@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20261230
+SUMMARY:🤘 SHEENA IS - Open Stage Punk Drag Night - hosted by Bleach 🤘
+DESCRIPTION:Punk · Elektro · Disco\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20261230\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261230
+END:VEVENT
+BEGIN:VEVENT
+UID:f0e2934e87@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20261231T200000
+DURATION:PT3H
+SUMMARY:🤘 Third Lung / Big Gainer 🤘
+DESCRIPTION:Third Lung\, Big Gainer\nPost-Punk · Punk · Noise · Indie\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Spende\nInfos & Tickets: https://schokoladen-mitte.de/#e20261231\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20261231
+END:VEVENT
+BEGIN:VEVENT
+UID:122b457717@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270102T190000
+DURATION:PT3H
+SUMMARY:🤘 THE SIRES / VISTA VISION 🤘
+DESCRIPTION:THE SIRES\, VISTA VISION\nGarage · Psych · Rock · Soul\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270102\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270102
+END:VEVENT
+BEGIN:VEVENT
+UID:717f0ef27c@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270103T200000
+DURATION:PT3H
+SUMMARY:🤘 Karaoke Night w/ KJ Der Käpt'n 🤘
+DESCRIPTION:Karaoke Night w/ KJ Der Käpt'n\, Karaoke\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: frei\nInfos & Tickets: https://schokoladen-mitte.de/#e20270103\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Event
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270103
+END:VEVENT
+BEGIN:VEVENT
+UID:a14ac9e33d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270104T190000
+DURATION:PT3H
+SUMMARY:🤘 Slowraw / Lucy Francesca Dron 🤘
+DESCRIPTION:Slowraw\, Lucy Francesca Dron\nPost-Punk · Emo · Punk · Shoegaze\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270104\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270104
+END:VEVENT
+BEGIN:VEVENT
+UID:b976cc31bf@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270105
+SUMMARY:🤘 LSD - liebe statt drogen 🤘
+DESCRIPTION:Schokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270105\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270105
+END:VEVENT
+BEGIN:VEVENT
+UID:31bd48281f@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270106T190000
+DURATION:PT3H
+SUMMARY:🤘 Dark Selbo / CHEEKY 🤘
+DESCRIPTION:Dark Selbo\, CHEEKY\nPop · Elektro · Klassik · Jazz\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270106\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270106
+END:VEVENT
+BEGIN:VEVENT
+UID:ae81fed4a0@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:🤘 Death Party / Bikinizone 🤘
+DESCRIPTION:Death Party\, Bikinizone\nPunk · Garage · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270107\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270107
+END:VEVENT
+BEGIN:VEVENT
+UID:3b686f33f4@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:🤘 Wood In Di Fire 🤘
+DESCRIPTION:Ska · Soul · Funk · Jazz\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270108\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270108
+END:VEVENT
+BEGIN:VEVENT
+UID:8f97b31547@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270109T190000
+DURATION:PT3H
+SUMMARY:🤘 Rat Hole / Not The Ones 🤘
+DESCRIPTION:Rat Hole\, Not The Ones\nPost-Punk · Punk · Noise · Indie\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270109\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270109
+END:VEVENT
+BEGIN:VEVENT
+UID:7e1813f3f8@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270111T190000
+DURATION:PT3H
+SUMMARY:🤘 Slow Mass / Outlander 🤘
+DESCRIPTION:Slow Mass\, Outlander\nHardcore · Grind · Indie · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270111\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270111
+END:VEVENT
+BEGIN:VEVENT
+UID:f064c88045@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270112T190000
+DURATION:PT3H
+SUMMARY:🤘 Ida the Young 🤘
+DESCRIPTION:Psych · Indie · Rock · Folk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270112\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270112
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad82fd5d6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270113T190000
+DURATION:PT3H
+SUMMARY:🤘 Kolosser / Zweikant 🤘
+DESCRIPTION:Kolosser\, Zweikant\nHardcore · Punk · Metal · Stoner\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270113\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270113
+END:VEVENT
+BEGIN:VEVENT
+UID:f571722f30@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270114T190000
+DURATION:PT3H
+SUMMARY:🤘 MIGHT / Alphatrip 🤘
+DESCRIPTION:MIGHT\, Alphatrip\nPunk · Metal · Psych · Noise\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270114\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270114
+END:VEVENT
+BEGIN:VEVENT
+UID:d42949bbc1@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270115T190000
+DURATION:PT3H
+SUMMARY:🤘 Spy / The Groovy Cellar 🤘
+DESCRIPTION:Spy\, The Groovy Cellar\nIndie · Soul · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270115\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270115
+END:VEVENT
+BEGIN:VEVENT
+UID:b2c79bfe69@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270116T190000
+DURATION:PT3H
+SUMMARY:🤘 Angelika Express / Power Müsli of Death 🤘
+DESCRIPTION:Angelika Express\, Power Müsli of Death\nPunk · Psych · Indie · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270116\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270116
+END:VEVENT
+BEGIN:VEVENT
+UID:1cc4b34d39@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270119
+SUMMARY:🤘 LSD - liebe statt drogen 🤘
+DESCRIPTION:Schokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270119\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270119
+END:VEVENT
+BEGIN:VEVENT
+UID:a9b5d50442@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270120T190000
+DURATION:PT3H
+SUMMARY:🤘 L'Orne / Dusk Saffron 🤘
+DESCRIPTION:L'Orne\, Dusk Saffron\nShoegaze\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270120\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270120
+END:VEVENT
+BEGIN:VEVENT
+UID:fbcbfc3e11@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270121T190000
+DURATION:PT3H
+SUMMARY:🤘 AKa Rinde (Akustik JazzPunk\, Berlin) + tba 🤘
+DESCRIPTION:AKa Rinde (Akustik JazzPunk\, Berlin)\, tba\nPunk · Rock · Jazz\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270121\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270121
+END:VEVENT
+BEGIN:VEVENT
+UID:ab7e6f016d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270122T200000
+DURATION:PT3H
+SUMMARY:🤘 Die Wallerts 🤘
+DESCRIPTION:Punk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270122\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270122
+END:VEVENT
+BEGIN:VEVENT
+UID:f4d45d7bbc@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270123T220000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: Eure Wunden 🤘
+DESCRIPTION:Eure Wunden\, Party\nIndie · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: frei\nAUSVERKAUFT\nInfos & Tickets: https://schokoladen-mitte.de/#e20270123\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270123
+END:VEVENT
+BEGIN:VEVENT
+UID:926915c840@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270125T190000
+DURATION:PT3H
+SUMMARY:🤘 Blick 🤘
+DESCRIPTION:Blick\, Knitting\nPost-Punk · Indie · Rock · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270125\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270125
+END:VEVENT
+BEGIN:VEVENT
+UID:e7bbfe68aa@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270126T190000
+DURATION:PT3H
+SUMMARY:🤘 Yur mum 🤘
+DESCRIPTION:Stoner · Psych · Rock · Experimental\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270126\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270126
+END:VEVENT
+BEGIN:VEVENT
+UID:9579e524ca@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270127T190000
+DURATION:PT3H
+SUMMARY:🤘 Euroteuro / Uzimoto 🤘
+DESCRIPTION:Euroteuro\, Uzimoto\nPost-Punk · Punk · Pop · Reggae\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270127\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270127
+END:VEVENT
+BEGIN:VEVENT
+UID:38063c70c1@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270128T190000
+DURATION:PT3H
+SUMMARY:🤘 ASTORE 🤘
+DESCRIPTION:Hip-Hop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270128\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270128
+END:VEVENT
+BEGIN:VEVENT
+UID:d4461d34b7@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270129T190000
+DURATION:PT3H
+SUMMARY:🤘 Emperor X 🤘
+DESCRIPTION:Post-Punk · Punk · Psych · Noise\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270129\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270129
+END:VEVENT
+BEGIN:VEVENT
+UID:220776b6b2@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270130T190000
+DURATION:PT3H
+SUMMARY:🤘 Whippets / ZIGARETTI 🤘
+DESCRIPTION:Whippets\, ZIGARETTI\nPost-Punk · Shoegaze · Garage · Grunge\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270130
+END:VEVENT
+BEGIN:VEVENT
+UID:06e744c97d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270202
+SUMMARY:🤘 LSD - liebe statt drogen 🤘
+DESCRIPTION:Schokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270202\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270202
+END:VEVENT
+BEGIN:VEVENT
+UID:8b11b41b55@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270204
+SUMMARY:🤘 KULK 🤘
+DESCRIPTION:Metal · Noise · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270204\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270204
+END:VEVENT
+BEGIN:VEVENT
+UID:31e8cc688b@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270205
+SUMMARY:🤘 Snake Wine 🤘
+DESCRIPTION:Punk · Garage · Rock · Country\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270205\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270205
+END:VEVENT
+BEGIN:VEVENT
+UID:87055a7fd2@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270206
+SUMMARY:🤘 Litbarski 🤘
+DESCRIPTION:Hardcore · Punk · Indie\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270206\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270206
+END:VEVENT
+BEGIN:VEVENT
+UID:375bde2bf0@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270207
+SUMMARY:🤘 Karaoke Night w/ KJ Der Käpt'n 🤘
+DESCRIPTION:Schokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270207\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Event
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270207
+END:VEVENT
+BEGIN:VEVENT
+UID:b7fc947a92@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270208
+SUMMARY:🤘 Venin Carmin 🤘
+DESCRIPTION:Punk · Darkwave · Grunge · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270208\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270208
+END:VEVENT
+BEGIN:VEVENT
+UID:ab025e77ab@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270209
+SUMMARY:🤘 Johnny Dynamite 🤘
+DESCRIPTION:Post-Punk · Psych · Rock · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270209\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270209
+END:VEVENT
+BEGIN:VEVENT
+UID:00ef65ebb7@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270210
+SUMMARY:🤘 Daniel Benyamin 🤘
+DESCRIPTION:Punk · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270210\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270210
+END:VEVENT
+BEGIN:VEVENT
+UID:a6185ad1a6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:🤘 GLUT 'BURN' Tour 2027 + Die Schlüppis 🤘
+DESCRIPTION:GLUT 'BURN' Tour 2027\, Die Schlüppis\nPunk · Elektro\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270215\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270215
+END:VEVENT
+BEGIN:VEVENT
+UID:ce940db4f1@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270216
+SUMMARY:🤘 LSD - liebe statt drogen 🤘
+DESCRIPTION:Schokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270216\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270216
+END:VEVENT
+BEGIN:VEVENT
+UID:380ef585ac@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270217
+SUMMARY:🤘 Alien Chicks / Bellevue Blood 🤘
+DESCRIPTION:Alien Chicks\, Bellevue Blood\nPost-Punk · Punk · Indie · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270217\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270217
+END:VEVENT
+BEGIN:VEVENT
+UID:d4db34037b@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270218
+SUMMARY:🤘 The Klittens / Matching Outfits 🤘
+DESCRIPTION:The Klittens\, Matching Outfits\nPost-Punk · Punk · Metal · Indie\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270218\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270218
+END:VEVENT
+BEGIN:VEVENT
+UID:5fd8563c17@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270220
+SUMMARY:🤘 HERBST IN PEKING / TJ WHITE RABBIT 🤘
+DESCRIPTION:HERBST IN PEKING\, TJ WHITE RABBIT\nPost-Punk · Punk · Metal · Psych\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270220\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270220
+END:VEVENT
+BEGIN:VEVENT
+UID:01999f4344@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270222
+SUMMARY:🤘 Honig & Meursault - stupid love tour 2027! (2x folk / indie-pop / songwriter) 🤘
+DESCRIPTION:Honig & Meursault - stupid love tour 2027! (2x folk\, indie-pop\, songwriter)\nNoise · Indie · Rock · Folk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270222\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270222
+END:VEVENT
+BEGIN:VEVENT
+UID:c406a5f198@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270223
+SUMMARY:🤘 P.O. BOX 🤘
+DESCRIPTION:Ska · Punk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270223\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270223
+END:VEVENT
+BEGIN:VEVENT
+UID:51d6804518@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270224
+SUMMARY:🤘 Coup Dur / Luna Vega 🤘
+DESCRIPTION:Coup Dur\, Luna Vega\nPunk · Garage · Psych · Indie\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270224\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270224
+END:VEVENT
+BEGIN:VEVENT
+UID:a26edea7c7@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270226
+SUMMARY:🤘 Der Wankende Wolf 🤘
+DESCRIPTION:Ska · Punk · Rock · Folk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270226\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270226
+END:VEVENT
+BEGIN:VEVENT
+UID:94feadbb5d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270301
+SUMMARY:🤘 The Overjoyed 🤘
+DESCRIPTION:Punk · Rock · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270301\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270301
+END:VEVENT
+BEGIN:VEVENT
+UID:58dbb0deb6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270302
+SUMMARY:🤘 LSD - liebe statt drogen 🤘
+DESCRIPTION:Schokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270302\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270302
+END:VEVENT
+BEGIN:VEVENT
+UID:3ee45183cf@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270303
+SUMMARY:🤘 Palinstar 🤘
+DESCRIPTION:Indie · Rock · Folk · Country\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270303\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270303
+END:VEVENT
+BEGIN:VEVENT
+UID:958b18c996@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270306
+SUMMARY:🤘 DORFTERROR / Pastor Gerald 🤘
+DESCRIPTION:DORFTERROR\, Pastor Gerald\nPunk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270306\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270306
+END:VEVENT
+BEGIN:VEVENT
+UID:78f15ac3d4@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270307
+SUMMARY:🤘 Karaoke Night w/ KJ Der Käpt'n 🤘
+DESCRIPTION:Schokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270307\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Event
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270307
+END:VEVENT
+BEGIN:VEVENT
+UID:0a7089ebac@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270311
+SUMMARY:🤘 Death By Horse 🤘
+DESCRIPTION:Hardcore · Punk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270311\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270311
+END:VEVENT
+BEGIN:VEVENT
+UID:16d1371bcf@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270316
+SUMMARY:🤘 LSD - liebe statt drogen 🤘
+DESCRIPTION:Schokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270316\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270316
+END:VEVENT
+BEGIN:VEVENT
+UID:dada042b4e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270318
+SUMMARY:🤘 Chéri Chéri 🤘
+DESCRIPTION:Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270318\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270318
+END:VEVENT
+BEGIN:VEVENT
+UID:6999398881@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270319
+SUMMARY:🤘 Die Ausreden / Spandau 🤘
+DESCRIPTION:Die Ausreden\, Spandau\nPost-Punk · Punk · Indie\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270319\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270319
+END:VEVENT
+BEGIN:VEVENT
+UID:47abd772fb@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270322
+SUMMARY:🤘 Jamie Perrett 🤘
+DESCRIPTION:Post-Punk · Noise · Indie · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270322\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270322
+END:VEVENT
+BEGIN:VEVENT
+UID:cb7e0e7f4e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270323
+SUMMARY:🤘 Shallow Waves 🤘
+DESCRIPTION:Post-Punk · Industrial · Elektro\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270323\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270323
+END:VEVENT
+BEGIN:VEVENT
+UID:30fe81ca7a@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270327
+SUMMARY:🤘 Desperate Journalist / Shoun Shoun 🤘
+DESCRIPTION:Desperate Journalist\, Shoun Shoun\nPost-Punk · Noise · Indie · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270327\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270327
+END:VEVENT
+BEGIN:VEVENT
+UID:46397888da@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270402
+SUMMARY:🤘 Materazi Future Club 🤘
+DESCRIPTION:Post-Punk · Punk · Soul · Elektro\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270402\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270402
+END:VEVENT
+BEGIN:VEVENT
+UID:8daa4040b7@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270405
+SUMMARY:🤘 SHTËPI 🤘
+DESCRIPTION:Post-Punk · Punk · Industrial · Garage\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270405\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270405
+END:VEVENT
+BEGIN:VEVENT
+UID:055d36a297@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270411
+SUMMARY:🤘 Lesung: Punktraditionen Alles\, wirklich alles\, was man über Punks wissen muss - Joachim Hiller 🤘
+DESCRIPTION:Punk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: frei\nInfos & Tickets: https://schokoladen-mitte.de/#e20270411\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Event
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270411
+END:VEVENT
+BEGIN:VEVENT
+UID:78f6fb0a3e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270412
+SUMMARY:🤘 MUCK AND THE MIRES 🤘
+DESCRIPTION:Garage · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270412\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270412
+END:VEVENT
+BEGIN:VEVENT
+UID:f85650db51@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270421
+SUMMARY:🤘 Marla Moya 🤘
+DESCRIPTION:Psych · Indie · Singer-Songwriter · Folk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270421\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270421
+END:VEVENT
+BEGIN:VEVENT
+UID:30ff744f6a@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270422
+SUMMARY:🤘 Diogo Strausz 🤘
+DESCRIPTION:Soul · Disco\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270422\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270422
+END:VEVENT
+BEGIN:VEVENT
+UID:275d03b839@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270430
+SUMMARY:🤘 Hatless Cat 🤘
+DESCRIPTION:Ska · Punk · Pop · Jazz\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270430\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270430
+END:VEVENT
+BEGIN:VEVENT
+UID:cf674d2520@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270503
+SUMMARY:🤘 Lilac Attitude 🤘
+DESCRIPTION:Punk · Indie · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270503\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270503
+END:VEVENT
+BEGIN:VEVENT
+UID:1e840617d5@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270505
+SUMMARY:🤘 Quivers 🤘
+DESCRIPTION:Indie · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270505\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270505
+END:VEVENT
+BEGIN:VEVENT
+UID:7a67207f9c@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270507
+SUMMARY:🤘 Schreng Schreng & La La 🤘
+DESCRIPTION:Punk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270507\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270507
+END:VEVENT
+BEGIN:VEVENT
+UID:ece3463b8e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270513
+SUMMARY:🤘 Naima Bock 🤘
+DESCRIPTION:Indie · Folk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270513\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270513
+END:VEVENT
+BEGIN:VEVENT
+UID:4b28e24f77@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270516
+SUMMARY:🤘 Malmequer & Friends 🤘
+DESCRIPTION:Punk · Rock\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270516\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270516
+END:VEVENT
+BEGIN:VEVENT
+UID:930a710483@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270604
+SUMMARY:🤘 Dosenstolz / Eddie 🤘
+DESCRIPTION:Dosenstolz\, Eddie\nPunk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270604\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270604
+END:VEVENT
+BEGIN:VEVENT
+UID:923c71082a@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270727
+SUMMARY:🤘 RATSALAD. 🤘
+DESCRIPTION:Punk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270727\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270727
+END:VEVENT
+END:VCALENDAR

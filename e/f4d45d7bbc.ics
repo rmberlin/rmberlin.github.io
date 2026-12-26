@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f4d45d7bbc@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270123T220000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: Eure Wunden 🤘
+DESCRIPTION:Eure Wunden\, Party\nIndie · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: frei\nAUSVERKAUFT\nInfos & Tickets: https://schokoladen-mitte.de/#e20270123\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270123
+END:VEVENT
+END:VCALENDAR

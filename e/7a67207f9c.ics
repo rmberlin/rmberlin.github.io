@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7a67207f9c@berlingigs.codeberg.page
+DTSTAMP:20261226T025130Z
+DTSTART;VALUE=DATE:20270507
+SUMMARY:🤘 Schreng Schreng & La La 🤘
+DESCRIPTION:Punk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270507\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270507
+END:VEVENT
+END:VCALENDAR

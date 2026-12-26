@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:055d36a297@berlingigs.codeberg.page
+DTSTAMP:20261226T025130Z
+DTSTART;VALUE=DATE:20270411
+SUMMARY:🤘 Lesung: Punktraditionen Alles\, wirklich alles\, was man über Punks wissen muss - Joachim Hiller 🤘
+DESCRIPTION:Punk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: frei\nInfos & Tickets: https://schokoladen-mitte.de/#e20270411\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Event
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270411
+END:VEVENT
+END:VCALENDAR

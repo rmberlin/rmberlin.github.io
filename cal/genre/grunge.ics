@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Grunge · RMB
+NAME:Grunge · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:13bef36703@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270102T220000
+DURATION:PT3H
+SUMMARY:🤘 Independent Tanzmusik 🤘
+DESCRIPTION:Punk · Metal · Grunge · Indie\nDunckerclub\, Dunckerstraße 64\, 10439 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.dunckerclub.de/start.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Dunckerstraße 64\, 10439 Berlin
+URL:https://www.dunckerclub.de/start.html
+END:VEVENT
+BEGIN:VEVENT
+UID:220776b6b2@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270130T190000
+DURATION:PT3H
+SUMMARY:🤘 Whippets / ZIGARETTI 🤘
+DESCRIPTION:Whippets\, ZIGARETTI\nPost-Punk · Shoegaze · Garage · Grunge\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270130
+END:VEVENT
+BEGIN:VEVENT
+UID:b7fc947a92@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270208
+SUMMARY:🤘 Venin Carmin 🤘
+DESCRIPTION:Punk · Darkwave · Grunge · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270208\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270208
+END:VEVENT
+BEGIN:VEVENT
+UID:4035329a64@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270219T200000
+DURATION:PT3H
+SUMMARY:🤘 HUDSON FREEMAN 🤘
+DESCRIPTION:Emo · Shoegaze · Grunge · Folk\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-02-19-hudson-freeman/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-02-19-hudson-freeman/
+END:VEVENT
+BEGIN:VEVENT
+UID:81141e5099@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270410T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: Keo 🤘
+DESCRIPTION:Grunge · Rock · Folk\nHole44\, Hermannstraße 146\, 12051 Berlin\nAUSVERKAUFT\nInfos & Tickets: https://hole-berlin.de/event/2027-04-10-keo/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-10-keo/
+END:VEVENT
+END:VCALENDAR

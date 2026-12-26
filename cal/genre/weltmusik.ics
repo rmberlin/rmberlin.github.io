@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Weltmusik · RMB
+NAME:Weltmusik · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:af82b92d55@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270101T010000
+DURATION:PT3H
+SUMMARY:🤘 ATR 31.12 FIESTA FIN DE AÑO | NYE 🤘
+DESCRIPTION:Weltmusik · Reggae\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/atr-31-12-fiesta-fin-de-ano-nye/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/atr-31-12-fiesta-fin-de-ano-nye/
+END:VEVENT
+BEGIN:VEVENT
+UID:160d013a00@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270116T193000
+DURATION:PT3H
+SUMMARY:🤘 sog. ANARCHISTISCHE MUSIKWIRTSCHAFT 🤘
+DESCRIPTION:sog. ANARCHISTISCHE MUSIKWIRTSCHAFT\, GRÜNATEN\nPunk · Rock · Weltmusik · Funk\nABC Hirschgarten\, Hirschgartenstr. 14\, 12555 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/604615\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hirschgartenstr. 14\, 12555 Berlin
+URL:https://radar.squat.net/en/node/604615
+END:VEVENT
+BEGIN:VEVENT
+UID:3138984cd6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270122T190000
+DURATION:PT3H
+SUMMARY:🤘 Skazka Orchestra 🤘
+DESCRIPTION:Ska · Weltmusik · Jazz\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/skazka-orchestra-5/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/skazka-orchestra-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:1dd3989bed@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270129T233000
+DURATION:PT3H
+SUMMARY:🤘 Fania Brava Party 🤘
+DESCRIPTION:Weltmusik\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/fania-brava-party-8/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/fania-brava-party-8/
+END:VEVENT
+BEGIN:VEVENT
+UID:209e287d9d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270618T200000
+DURATION:PT3H
+SUMMARY:🤘 CHE SUDAKA 🤘
+DESCRIPTION:CHE SUDAKA\, Special Guests\nSka · Punk · Weltmusik · Reggae\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: 32\,50 €\nInfos & Tickets: https://www.so36.com/produkte/104531-tickets-che-sudaka-so36-berlin-am-18-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/104531-tickets-che-sudaka-so36-berlin-am-18-06-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:e936d96938@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20271005T200000
+DURATION:PT3H
+SUMMARY:🤘 FANFARE CIOCARLIA 🤘
+DESCRIPTION:Weltmusik\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-10-17-fanfare-ciocarlia\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-10-17-fanfare-ciocarlia
+END:VEVENT
+END:VCALENDAR

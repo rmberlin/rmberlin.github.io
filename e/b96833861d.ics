@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b96833861d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270220T190000
+DURATION:PT3H
+SUMMARY:🤘 Turmion Kätilöt 🤘
+DESCRIPTION:Metal · Industrial\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/turmion-kaetiloet-111692764\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/turmion-kaetiloet-111692764
+END:VEVENT
+END:VCALENDAR

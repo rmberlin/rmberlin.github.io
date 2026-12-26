@@ -1,0 +1,108 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Köpi · RMB
+NAME:Köpi · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f389839ef6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270108T210000
+DURATION:PT3H
+SUMMARY:🤘 Sex Dwarf 🤘
+DESCRIPTION:Crust · Punk\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/608316\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/608316
+END:VEVENT
+BEGIN:VEVENT
+UID:c1a0a735c9@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270112T210000
+DURATION:PT3H
+SUMMARY:🤘 Night Slasher 🤘
+DESCRIPTION:Metal\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/607955\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/607955
+END:VEVENT
+BEGIN:VEVENT
+UID:66c7a04df4@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270206T210000
+DURATION:PT3H
+SUMMARY:🤘 Plasma 🤘
+DESCRIPTION:Hardcore · Punk\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/608317\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/608317
+END:VEVENT
+BEGIN:VEVENT
+UID:cef936608d@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270207T210000
+DURATION:PT3H
+SUMMARY:🤘 Skazz 🤘
+DESCRIPTION:Post-Punk · Punk\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/608318\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/608318
+END:VEVENT
+BEGIN:VEVENT
+UID:025f3d29b4@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270306T210000
+DURATION:PT3H
+SUMMARY:🤘 Wurrm 🤘
+DESCRIPTION:Punk\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/608319\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/608319
+END:VEVENT
+BEGIN:VEVENT
+UID:c3a5aaa660@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270313T210000
+DURATION:PT3H
+SUMMARY:🤘 Eu's Arse 🤘
+DESCRIPTION:Hardcore · Punk\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/608321\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/608321
+END:VEVENT
+BEGIN:VEVENT
+UID:cf46543b7c@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270319T210000
+DURATION:PT3H
+SUMMARY:🤘 Sanctus Iuda 🤘
+DESCRIPTION:Crust · Punk\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/608322\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/608322
+END:VEVENT
+BEGIN:VEVENT
+UID:43e47356fa@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270409T210000
+DURATION:PT3H
+SUMMARY:🤘 Konzert im K (F) 🤘
+DESCRIPTION:Punk\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/608323\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/608323
+END:VEVENT
+END:VCALENDAR

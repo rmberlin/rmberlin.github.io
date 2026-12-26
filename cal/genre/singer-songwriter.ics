@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Singer-Songwriter · RMB
+NAME:Singer-Songwriter · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:0002d17c82@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270304T200000
+DURATION:PT3H
+SUMMARY:🤘 Chris Stapleton Roadshow Tribute 🤘
+DESCRIPTION:Rock · Singer-Songwriter · Blues · Country\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-04-chris-stapleton-roadshow-tribute/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-04-chris-stapleton-roadshow-tribute/
+END:VEVENT
+BEGIN:VEVENT
+UID:1cfe5aeb51@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270306T190000
+DURATION:PT3H
+SUMMARY:🤘 fiora 🤘
+DESCRIPTION:Singer-Songwriter · Pop\nBadehaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://badehaus-berlin.com/events/fiora/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://badehaus-berlin.com/events/fiora/
+END:VEVENT
+BEGIN:VEVENT
+UID:569c8b2ef6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270310T200000
+DURATION:PT3H
+SUMMARY:🤘 bôa 🤘
+DESCRIPTION:Singer-Songwriter · Pop\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-03-10-boa/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-03-10-boa/
+END:VEVENT
+BEGIN:VEVENT
+UID:7a91cf6d96@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270312T200000
+DURATION:PT3H
+SUMMARY:🤘 AUSVERKAUFT: EX:RE 🤘
+DESCRIPTION:Indie · Rock · Singer-Songwriter\nLido\, Cuvrystraße 7\, 10997 Berlin\nAUSVERKAUFT\nInfos & Tickets: https://www.lido-berlin.de/events/2027-03-12-ex-re\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-03-12-ex-re
+END:VEVENT
+BEGIN:VEVENT
+UID:a5534686a8@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270419T200000
+DURATION:PT3H
+SUMMARY:🤘 JACK KAYS AND HIS BAND 🤘
+DESCRIPTION:Emo · Punk · Indie · Singer-Songwriter\nHole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://hole-berlin.de/event/2027-04-19-jack-kays-and-his-band/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://hole-berlin.de/event/2027-04-19-jack-kays-and-his-band/
+END:VEVENT
+BEGIN:VEVENT
+UID:f85650db51@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270421
+SUMMARY:🤘 Marla Moya 🤘
+DESCRIPTION:Psych · Indie · Singer-Songwriter · Folk\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270421\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270421
+END:VEVENT
+BEGIN:VEVENT
+UID:7914c24f61@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20271215T200000
+DURATION:PT3H
+SUMMARY:🤘 CLOUDY JUNE 🤘
+DESCRIPTION:Singer-Songwriter · Pop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-12-15-cloudy-june\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-12-15-cloudy-june
+END:VEVENT
+BEGIN:VEVENT
+UID:c522a94520@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20271219T200000
+DURATION:PT3H
+SUMMARY:🤘 ALIN COEN 🤘
+DESCRIPTION:Indie · Singer-Songwriter · Folk · Pop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-12-19-alin-coen\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-12-19-alin-coen
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:693447e487@berlingigs.codeberg.page
+DTSTAMP:20261226T025130Z
+DTSTART:20270613T200000
+DURATION:PT3H
+SUMMARY:🤘 THE TOY DOLLS 🤘
+DESCRIPTION:THE TOY DOLLS\, RED DONS\nPunk\nSO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.so36.com/produkte/103933-tickets-the-toy-dolls-so36-berlin-am-13-06-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/103933-tickets-the-toy-dolls-so36-berlin-am-13-06-2027
+END:VEVENT
+END:VCALENDAR

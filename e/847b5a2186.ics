@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:847b5a2186@berlingigs.codeberg.page
+DTSTAMP:20261226T025130Z
+DTSTART:20270311T200000
+DURATION:PT3H
+SUMMARY:🤘 GIRLWOMAN Urban Spree\, Berlin 🤘
+DESCRIPTION:GIRLWOMAN Urban Spree\, Berlin\nUrban Spree\, Revaler Str. 99\, 10245 Berlin\nEintritt: 25\,75 €\nInfos & Tickets: https://www.urbanspree.com/program/concerts/girlwoman-urban-spree\,-berlin.html\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.urbanspree.com/program/concerts/girlwoman-urban-spree,-berlin.html
+END:VEVENT
+END:VCALENDAR

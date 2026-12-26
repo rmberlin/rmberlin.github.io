@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c522a94520@berlingigs.codeberg.page
+DTSTAMP:20261226T025130Z
+DTSTART:20271219T200000
+DURATION:PT3H
+SUMMARY:🤘 ALIN COEN 🤘
+DESCRIPTION:Indie · Singer-Songwriter · Folk · Pop\nLido\, Cuvrystraße 7\, 10997 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.lido-berlin.de/events/2027-12-19-alin-coen\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Cuvrystraße 7\, 10997 Berlin
+URL:https://www.lido-berlin.de/events/2027-12-19-alin-coen
+END:VEVENT
+END:VCALENDAR

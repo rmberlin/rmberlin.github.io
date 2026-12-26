@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Astra Kulturhaus · RMB
+NAME:Astra Kulturhaus · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:3f03f76997@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270123T190000
+DURATION:PT3H
+SUMMARY:🤘 BINGO LOCO 🤘
+DESCRIPTION:Astra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-01-23-bingo-loco\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Event
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-01-23-bingo-loco
+END:VEVENT
+BEGIN:VEVENT
+UID:b23b083c24@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270124T200000
+DURATION:PT3H
+SUMMARY:🤘 HAPPY MONDAYS 🤘
+DESCRIPTION:Post-Punk\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-01-24-happy-mondays\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-01-24-happy-mondays
+END:VEVENT
+BEGIN:VEVENT
+UID:d3997cadd2@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270130T190000
+DURATION:PT3H
+SUMMARY:🤘 NAPALM DEATH + MISERY INDEX + AUTHOR & PUNISHER 🤘
+DESCRIPTION:NAPALM DEATH\, MISERY INDEX\, AUTHOR & PUNISHER\, HABAK\, PIECE\nGrind · Metal · Industrial · Noise\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-01-30-napalm-death---misery-index---author---punisher\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-01-30-napalm-death---misery-index---author---punisher
+END:VEVENT
+BEGIN:VEVENT
+UID:35df5e8ca5@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270201T200000
+DURATION:PT3H
+SUMMARY:🤘 SHE WANTS REVENGE 🤘
+DESCRIPTION:Indie · Rock · Pop\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-02-01-she-wants-revenge\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-02-01-she-wants-revenge
+END:VEVENT
+BEGIN:VEVENT
+UID:acaaaf3aa9@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270203T200000
+DURATION:PT3H
+SUMMARY:🤘 SYLVAN ESSO 🤘
+DESCRIPTION:Indie · Pop · Elektro\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-02-03-sylvan-esso\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-02-03-sylvan-esso
+END:VEVENT
+BEGIN:VEVENT
+UID:6b70772046@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270206T190000
+DURATION:PT3H
+SUMMARY:🤘 YU 🤘
+DESCRIPTION:Astra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-02-06-yu\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-02-06-yu
+END:VEVENT
+BEGIN:VEVENT
+UID:7922e8c38b@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270213T170000
+DURATION:PT3H
+SUMMARY:🤘 MONSTERS OF PUNK 🤘
+DESCRIPTION:MONSTERS OF PUNK\, DEZERTER\, SHELL SHOCKED\, MANEGE FREI\nPunk\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-02-13-monsters-of-punk-vol--2\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-02-13-monsters-of-punk-vol--2
+END:VEVENT
+BEGIN:VEVENT
+UID:fedc94df7e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270219T200000
+DURATION:PT3H
+SUMMARY:🤘 WARHAUS 🤘
+DESCRIPTION:Astra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-02-19-warhaus\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-02-19-warhaus
+END:VEVENT
+BEGIN:VEVENT
+UID:5afc025337@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270220T193000
+DURATION:PT3H
+SUMMARY:🤘 TALCO 🤘
+DESCRIPTION:TALCO\, THE RUMPLED\nSka · Punk\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-02-20-talco\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-02-20-talco
+END:VEVENT
+BEGIN:VEVENT
+UID:7b0d32ef97@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270223T200000
+DURATION:PT3H
+SUMMARY:🤘 SLEEPING WITH SIRENS 🤘
+DESCRIPTION:SLEEPING WITH SIRENS\, ARM'S LENGHT\, LIKE ROSES\nHardcore · Punk · Metal · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-02-23-sleeping-with-sirens\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-02-23-sleeping-with-sirens
+END:VEVENT
+BEGIN:VEVENT
+UID:91ed85f7eb@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270226T200000
+DURATION:PT3H
+SUMMARY:🤘 HOT CHIP 🤘
+DESCRIPTION:Indie · Rock · Pop · Elektro\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-02-26-hot-chip\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-02-26-hot-chip
+END:VEVENT
+BEGIN:VEVENT
+UID:f94c2345a7@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270305T183000
+DURATION:PT3H
+SUMMARY:🤘 CARCASS + ROTTEN SOUND 🤘
+DESCRIPTION:CARCASS\, ROTTEN SOUND\, BAT\nGrind · Metal\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-03-05-carcass---rotten-sound\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-03-05-carcass---rotten-sound
+END:VEVENT
+BEGIN:VEVENT
+UID:fed0e1f026@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270306T200000
+DURATION:PT3H
+SUMMARY:🤘 ANDA MORTS 🤘
+DESCRIPTION:Astra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-03-06-anda-morts\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-03-06-anda-morts
+END:VEVENT
+BEGIN:VEVENT
+UID:7fd3ee58d3@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270312T200000
+DURATION:PT3H
+SUMMARY:🤘 NESS 🤘
+DESCRIPTION:Astra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-03-12-ness\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-03-12-ness
+END:VEVENT
+BEGIN:VEVENT
+UID:0ae58be288@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270326T200000
+DURATION:PT3H
+SUMMARY:🤘 REGGEAVILLE EASTER SPECIAL 🤘
+DESCRIPTION:Astra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-03-26-reggeaville-easter-special\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-03-26-reggeaville-easter-special
+END:VEVENT
+BEGIN:VEVENT
+UID:f038c2c3b4@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270327T220000
+DURATION:PT3H
+SUMMARY:🤘 VERLEGT: KOMACASPER & FRIENDS FOREVER 🤘
+DESCRIPTION:Astra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nVERLEGT\nInfos & Tickets: https://www.astra-berlin.de/events/2027-03-27-komacasper---friends-forever\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-03-27-komacasper---friends-forever
+END:VEVENT
+BEGIN:VEVENT
+UID:925564da0e@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270402T190000
+DURATION:PT3H
+SUMMARY:🤘 Underøath 🤘
+DESCRIPTION:Astra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-04-02-under-ath\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-04-02-under-ath
+END:VEVENT
+BEGIN:VEVENT
+UID:a43646f75f@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270409T200000
+DURATION:PT3H
+SUMMARY:🤘 CARLO5 🤘
+DESCRIPTION:Astra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-04-09-carlo5\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-04-09-carlo5
+END:VEVENT
+BEGIN:VEVENT
+UID:389d1d3b06@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270410T200000
+DURATION:PT3H
+SUMMARY:🤘 DUBIOZA KOLEKTIV 🤘
+DESCRIPTION:Astra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-04-10-dubioza-kolektiv\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-04-10-dubioza-kolektiv
+END:VEVENT
+BEGIN:VEVENT
+UID:95e7e81cf2@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270417T200000
+DURATION:PT3H
+SUMMARY:🤘 SPIDER MURPHY GANG 🤘
+DESCRIPTION:Rock · Pop\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2026-04-17-spider-murphy-gang\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2026-04-17-spider-murphy-gang
+END:VEVENT
+BEGIN:VEVENT
+UID:8c8fd477ec@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270505T190000
+DURATION:PT3H
+SUMMARY:🤘 DEAD BY APRIL x MEMPHIS MAY FIRE 🤘
+DESCRIPTION:Astra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-05-05-dead-by-april-x-memphis-may-fire\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-05-05-dead-by-april-x-memphis-may-fire
+END:VEVENT
+BEGIN:VEVENT
+UID:3c1e725e4a@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270508T174500
+DURATION:PT3H
+SUMMARY:🤘 OUT OF LINE WEEKENDER 2027 🤘
+DESCRIPTION:Astra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-05-08-out-of-line-weekender-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-05-08-out-of-line-weekender-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:8b4a71cf60@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270509T200000
+DURATION:PT3H
+SUMMARY:🤘 THE BRIAN JONESTOWN MASSACRE 🤘
+DESCRIPTION:THE BRIAN JONESTOWN MASSACRE\, ERRORR\nGarage · Psych · Rock · Post-Punk\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-05-09-the-brian-jonestown-massacre\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-05-09-the-brian-jonestown-massacre
+END:VEVENT
+BEGIN:VEVENT
+UID:f722fa66f6@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270514T200000
+DURATION:PT3H
+SUMMARY:🤘 LAMBRINI GIRLS 🤘
+DESCRIPTION:Punk · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-05-14-lambrini-girls\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-05-14-lambrini-girls
+END:VEVENT
+BEGIN:VEVENT
+UID:2549e023e4@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270519T200000
+DURATION:PT3H
+SUMMARY:🤘 LOREEN 🤘
+DESCRIPTION:Indie · Rock · Pop\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-05-19-loreen\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-05-19-loreen
+END:VEVENT
+BEGIN:VEVENT
+UID:033f1194d9@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270528T200000
+DURATION:PT3H
+SUMMARY:🤘 BRAKENCE 🤘
+DESCRIPTION:Pop · Hip-Hop\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-05-28-brakence\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-05-28-brakence
+END:VEVENT
+BEGIN:VEVENT
+UID:9dd56d1478@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART;VALUE=DATE:20270530
+SUMMARY:🤘 ABGESAGT: K-POP SHOWDOWN – THE ULTIMATE TRIBUTE SHOW 🤘
+DESCRIPTION:Pop\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nABGESAGT\nInfos & Tickets: https://www.astra-berlin.de/events/2027-05-30-k-pop-showdown---the-ultimate-tribute-show\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+STATUS:CANCELLED
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-05-30-k-pop-showdown---the-ultimate-tribute-show
+END:VEVENT
+BEGIN:VEVENT
+UID:a5d52244a5@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270615T200000
+DURATION:PT3H
+SUMMARY:🤘 FU MANCHU 🤘
+DESCRIPTION:Stoner · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-06-15-fu-manchu\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-06-15-fu-manchu
+END:VEVENT
+BEGIN:VEVENT
+UID:3a93f79e89@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20270917T200000
+DURATION:PT3H
+SUMMARY:🤘 THE CHATS 🤘
+DESCRIPTION:Hardcore · Punk · Garage · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-09-17-the-chats\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-09-17-the-chats
+END:VEVENT
+BEGIN:VEVENT
+UID:88afc5a085@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20271001T200000
+DURATION:PT3H
+SUMMARY:🤘 PROJECT PITCHFORK 🤘
+DESCRIPTION:PROJECT PITCHFORK\, HER OWN WORLD\nDarkwave · Pop · Elektro · Rock\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-10-01-project-pitchfork\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-10-01-project-pitchfork
+END:VEVENT
+BEGIN:VEVENT
+UID:a222cf0eaf@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20271110T190000
+DURATION:PT3H
+SUMMARY:🤘 SEPTIC FLESH + OLD MAN´S CHILD 🤘
+DESCRIPTION:SEPTIC FLESH\, OLD MAN´S CHILD\, HELLRIPPER\nMetal\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-11-10-septic-flesh---old-man-s-child\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-11-10-septic-flesh---old-man-s-child
+END:VEVENT
+BEGIN:VEVENT
+UID:4653d9af03@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20271125T200000
+DURATION:PT3H
+SUMMARY:🤘 ESTHER GRAF 🤘
+DESCRIPTION:Indie · Pop\nAstra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-11-25-esther-graf\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-11-25-esther-graf
+END:VEVENT
+BEGIN:VEVENT
+UID:8851c9bd40@berlingigs.codeberg.page
+DTSTAMP:20261226T025129Z
+DTSTART:20271209T200000
+DURATION:PT3H
+SUMMARY:🤘 PaulWetz 🤘
+DESCRIPTION:Astra Kulturhaus\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.astra-berlin.de/events/2027-12-09-paulwetz\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.astra-berlin.de/events/2027-12-09-paulwetz
+END:VEVENT
+END:VCALENDAR
