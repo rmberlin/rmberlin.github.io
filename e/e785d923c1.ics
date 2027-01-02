@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e785d923c1@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270111T190000
+DURATION:PT3H
+SUMMARY:🤘 ALIEN BOY + SORRY IM LATE + MUSSELDOG 🤘
+DESCRIPTION:ALIEN BOY\, SORRY IM LATE\, MUSSELDOG\nEmo · Punk · Shoegaze · Rock\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://berlin.askapunk.de/event/alien-boy-sorry-im-late-musseldog\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://berlin.askapunk.de/event/alien-boy-sorry-im-late-musseldog
+END:VEVENT
+END:VCALENDAR

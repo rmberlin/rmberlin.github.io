@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6a82d67354@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270212T190000
+DURATION:PT3H
+SUMMARY:🤘 KATHAA [dark crust] + POWERTÖTER [noise industrial] 🤘
+DESCRIPTION:KATHAA [dark crust]\, POWERTÖTER [noise industrial]\, KATHAA\, POWERTÖTER\nCrust · Industrial · Noise\nK19 Café\, Kreutzigerstr. 19\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/609064\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kreutzigerstr. 19\, 10247 Berlin
+URL:https://radar.squat.net/en/node/609064
+END:VEVENT
+END:VCALENDAR

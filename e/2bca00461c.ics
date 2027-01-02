@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2bca00461c@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART;VALUE=DATE:20270505
+SUMMARY:🤘 jessica93 🤘
+DESCRIPTION:Neue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.facebook.com/events/1769905154360114/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://www.facebook.com/events/1769905154360114/
+END:VEVENT
+END:VCALENDAR

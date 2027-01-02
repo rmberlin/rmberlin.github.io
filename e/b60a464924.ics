@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b60a464924@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART;VALUE=DATE:20270206
+SUMMARY:🤘 ghost cop\, dream council & shadow play 🤘
+DESCRIPTION:ghost cop\, dream council\, shadow play\nKastanienkeller\, Kastanienallee 85\, 10435 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.instagram.com/p/Dfb3e7Pxxth/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kastanienallee 85\, 10435 Berlin
+URL:https://www.instagram.com/p/Dfb3e7Pxxth/
+END:VEVENT
+END:VCALENDAR

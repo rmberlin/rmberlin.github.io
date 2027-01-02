@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Regenbogenfabrik · RMB
+NAME:Regenbogenfabrik · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:4c58050e64@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270109T190000
+DURATION:PT3H
+SUMMARY:🤘 Doppelkonzert 🤘
+DESCRIPTION:Punk\nRegenbogenfabrik\, Lausitzer Str. 21a\, 10999 Berlin\nEintritt: Spende\nInfos & Tickets: https://radar.squat.net/en/node/607725\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Lausitzer Str. 21a\, 10999 Berlin
+URL:https://radar.squat.net/en/node/607725
+END:VEVENT
+BEGIN:VEVENT
+UID:397e62161c@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270130T190000
+DURATION:PT3H
+SUMMARY:🤘 Instrumental metal (post metal\, prog metal) 🤘
+DESCRIPTION:Metal\nRegenbogenfabrik\, Lausitzer Str. 21a\, 10999 Berlin\nEintritt: frei\nInfos & Tickets: https://radar.squat.net/en/node/609183\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Lausitzer Str. 21a\, 10999 Berlin
+URL:https://radar.squat.net/en/node/609183
+END:VEVENT
+END:VCALENDAR

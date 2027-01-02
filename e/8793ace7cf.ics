@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8793ace7cf@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART;VALUE=DATE:20270219
+SUMMARY:🤘 The Not Amused / Thee BT's 🤘
+DESCRIPTION:The Not Amused\, Thee BT's\nPunk · Pop\nSchokoladen\, Ackerstrasse 169\, 10115 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://schokoladen-mitte.de/#e20270219\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Ackerstrasse 169\, 10115 Berlin
+URL:https://schokoladen-mitte.de/#e20270219
+END:VEVENT
+END:VCALENDAR

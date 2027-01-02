@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:K19 Café · RMB
+NAME:K19 Café · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2e5b0065d3@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270205T190000
+DURATION:PT3H
+SUMMARY:🤘 Baraka Face Junta [art punk] + La Haine [indie hardcore] 🤘
+DESCRIPTION:Baraka Face Junta [art punk]\, La Haine [indie hardcore]\nHardcore · Punk · Indie\nK19 Café\, Kreutzigerstr. 19\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/609065\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kreutzigerstr. 19\, 10247 Berlin
+URL:https://radar.squat.net/en/node/609065
+END:VEVENT
+BEGIN:VEVENT
+UID:6a82d67354@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270212T190000
+DURATION:PT3H
+SUMMARY:🤘 KATHAA [dark crust] + POWERTÖTER [noise industrial] 🤘
+DESCRIPTION:KATHAA [dark crust]\, POWERTÖTER [noise industrial]\, KATHAA\, POWERTÖTER\nCrust · Industrial · Noise\nK19 Café\, Kreutzigerstr. 19\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/609064\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kreutzigerstr. 19\, 10247 Berlin
+URL:https://radar.squat.net/en/node/609064
+END:VEVENT
+END:VCALENDAR

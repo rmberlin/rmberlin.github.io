@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:edf84e0442@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270516T200000
+DURATION:PT3H
+SUMMARY:🤘 Dälek 🤘
+DESCRIPTION:Noise · Hip-Hop · Ambient\nCassiopeia\, Revaler Str. 99\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.cassiopeia-berlin.de/event/daelek-111738081\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Revaler Str. 99\, 10245 Berlin
+URL:https://www.cassiopeia-berlin.de/event/daelek-111738081
+END:VEVENT
+END:VCALENDAR

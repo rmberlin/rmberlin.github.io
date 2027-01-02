@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:25eccc43f7@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270215T210000
+DURATION:PT3H
+SUMMARY:🤘 Chevallier Skrog 🤘
+DESCRIPTION:Punk · Metal\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/609402\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/609402
+END:VEVENT
+END:VCALENDAR

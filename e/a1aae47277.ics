@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a1aae47277@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART;VALUE=DATE:20270416
+SUMMARY:🤘 naxatras 🤘
+DESCRIPTION:Neue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.facebook.com/events/1657534212049089\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://www.facebook.com/events/1657534212049089
+END:VEVENT
+END:VCALENDAR

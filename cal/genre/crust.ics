@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Crust · RMB
+NAME:Crust · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f389839ef6@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270108T210000
+DURATION:PT3H
+SUMMARY:🤘 Sex Dwarf 🤘
+DESCRIPTION:Crust · Punk\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/608316\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/608316
+END:VEVENT
+BEGIN:VEVENT
+UID:89300f3acd@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270109T200000
+DURATION:PT3H
+SUMMARY:🤘 Death Over Potsdam 🤘
+DESCRIPTION:Crust · Punk · Metal\nArchiv Potsdam\, Leipziger Straße 60\, 14473 Potsdam\nEintritt: Abendkasse\nInfos & Tickets: https://archiv-potsdam.de/events/event/death-over-potsdam/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Leipziger Straße 60\, 14473 Potsdam
+URL:https://archiv-potsdam.de/events/event/death-over-potsdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:cf1824161f@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270110T200000
+DURATION:PT3H
+SUMMARY:🤘 Sex Dwarf 🤘
+DESCRIPTION:Crust · Noise\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/609097\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/609097
+END:VEVENT
+BEGIN:VEVENT
+UID:fcd36623f0@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270122T210000
+DURATION:PT3H
+SUMMARY:🤘 Soli For Osiedle Maltanskie / RUINA / GIF / FUNERAL DAMAGE / MUNDO DE GUERRA 🤘
+DESCRIPTION:Soli For Osiedle Maltanskie\, RUINA\, GIF\, FUNERAL DAMAGE\, MUNDO DE GUERRA\nHardcore · Crust · Punk · Metal\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/609056\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/609056
+END:VEVENT
+BEGIN:VEVENT
+UID:abd8c455ff@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270123T213000
+DURATION:PT3H
+SUMMARY:🤘 Ruina / NihilDum / Funeral Damage 🤘
+DESCRIPTION:Ruina\, NihilDum\, Funeral Damage\nHardcore · Crust · Punk · Metal\nSupamolly\, Jessnerstr. 41\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.supamolly.de/index.php?programm=202701232130\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Jessnerstr. 41\, 10247 Berlin
+URL:https://www.supamolly.de/index.php?programm=202701232130
+END:VEVENT
+BEGIN:VEVENT
+UID:6a82d67354@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270212T190000
+DURATION:PT3H
+SUMMARY:🤘 KATHAA [dark crust] + POWERTÖTER [noise industrial] 🤘
+DESCRIPTION:KATHAA [dark crust]\, POWERTÖTER [noise industrial]\, KATHAA\, POWERTÖTER\nCrust · Industrial · Noise\nK19 Café\, Kreutzigerstr. 19\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/609064\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Kreutzigerstr. 19\, 10247 Berlin
+URL:https://radar.squat.net/en/node/609064
+END:VEVENT
+BEGIN:VEVENT
+UID:cf46543b7c@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270319T210000
+DURATION:PT3H
+SUMMARY:🤘 Sanctus Iuda 🤘
+DESCRIPTION:Crust · Punk\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/608322\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/608322
+END:VEVENT
+END:VCALENDAR

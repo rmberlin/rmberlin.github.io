@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Abstand · RMB
+NAME:Abstand · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a33bd0efdb@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270122T210000
+DURATION:PT3H
+SUMMARY:🤘 P.I.Y. (Karaoke-Punk-Band) 🤘
+DESCRIPTION:P.I.Y. (Karaoke-Punk-Band)\, PIY\, Dj Crab Apple\nPunk\nAbstand\, Rigaer Straße 78\, 10247 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/608587\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Event
+LOCATION:Rigaer Straße 78\, 10247 Berlin
+URL:https://radar.squat.net/en/node/608587
+END:VEVENT
+END:VCALENDAR

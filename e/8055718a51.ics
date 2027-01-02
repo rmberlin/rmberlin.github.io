@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8055718a51@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270123T200000
+DURATION:PT3H
+SUMMARY:🤘 Die Liedermacher*innenliga – Gulasch 🤘
+DESCRIPTION:Singer-Songwriter · Disco\nArchiv Potsdam\, Leipziger Straße 60\, 14473 Potsdam\nEintritt: Abendkasse\nInfos & Tickets: https://archiv-potsdam.de/events/event/die-liedermacherinnenliga-gulasch/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Leipziger Straße 60\, 14473 Potsdam
+URL:https://archiv-potsdam.de/events/event/die-liedermacherinnenliga-gulasch/
+END:VEVENT
+END:VCALENDAR

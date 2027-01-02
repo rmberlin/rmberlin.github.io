@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:595cff9ede@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART;VALUE=DATE:20270930
+SUMMARY:🤘 mass of the fermenting dregs 🤘
+DESCRIPTION:Hole44\, Hermannstraße 146\, 12051 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.facebook.com/events/1040575488827168\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Hermannstraße 146\, 12051 Berlin
+URL:https://www.facebook.com/events/1040575488827168
+END:VEVENT
+END:VCALENDAR

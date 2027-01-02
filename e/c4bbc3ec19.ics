@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c4bbc3ec19@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270122T230000
+DURATION:PT3H
+SUMMARY:🤘 Sententia X Holyberg 🤘
+DESCRIPTION:Industrial · Indie · Elektro · Experimental\nabout blank\, Markgrafendamm 24c\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/608371\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Markgrafendamm 24c\, 10245 Berlin
+URL:https://radar.squat.net/en/node/608371
+END:VEVENT
+END:VCALENDAR

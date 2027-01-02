@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:85fee7a698@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270116T210000
+DURATION:PT3H
+SUMMARY:🤘 FORKED (Hardcore | Poland | Portugal)  KIDS OF THE BLACKHOLE (Hardcore | Hannover) 🤘
+DESCRIPTION:FORKED\, KIDS OF THE BLACKHOLE\nHardcore · Punk · Rock\nTRXXXTER\, TRXXXTER\nEintritt: Abendkasse\nInfos & Tickets: https://berlin.askapunk.de/event/forked-hardcore-or-poland-or-portugal-kids-of-the-blackhole-hardcore-or-hannover\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:TRXXXTER
+URL:https://berlin.askapunk.de/event/forked-hardcore-or-poland-or-portugal-kids-of-the-blackhole-hardcore-or-hannover
+END:VEVENT
+END:VCALENDAR

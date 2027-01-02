@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:58e8c30681@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270109T200000
+DURATION:PT3H
+SUMMARY:🤘 HANNELORE (Pop/Rock/Jazz/Death Metal) 🤘
+DESCRIPTION:Metal · Rock · Pop · Experimental\nAlter Schwede\, Schwedenstrasse 11A\, 13357 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://berlin.askapunk.de/event/hannelore-poprockjazzdeath-metal\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Schwedenstrasse 11A\, 13357 Berlin
+URL:https://berlin.askapunk.de/event/hannelore-poprockjazzdeath-metal
+END:VEVENT
+END:VCALENDAR

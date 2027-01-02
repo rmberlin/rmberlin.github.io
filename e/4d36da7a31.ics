@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4d36da7a31@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270213T190000
+DURATION:PT3H
+SUMMARY:🤘 Skyjoggers 🤘
+DESCRIPTION:Skyjoggers\, Aptera\, Abanamat\nStoner · Rock · Experimental\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://berlin.askapunk.de/event/blues-bumps-fest-2027-warmup-skyjoggers-aptera-abanamat\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://berlin.askapunk.de/event/blues-bumps-fest-2027-warmup-skyjoggers-aptera-abanamat
+END:VEVENT
+END:VCALENDAR

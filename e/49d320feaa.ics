@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:49d320feaa@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270314T190000
+DURATION:PT3H
+SUMMARY:🤘 NO TURNING BACK + DAGGER THREAT + PEACE OF MIND + CURSELIFTER 🤘
+DESCRIPTION:NO TURNING BACK\, DAGGER THREAT\, PEACE OF MIND\, CURSELIFTER\nHardcore · Punk\nNeue Zukunft\, Alt-Stralau 68\, 10245 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://berlin.askapunk.de/event/no-turning-back-dagger-threat-peace-of-mind-curselifter\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Alt-Stralau 68\, 10245 Berlin
+URL:https://berlin.askapunk.de/event/no-turning-back-dagger-threat-peace-of-mind-curselifter
+END:VEVENT
+END:VCALENDAR

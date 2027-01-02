@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:in den Räumen des Subversiv e.V. · RMB
+NAME:in den Räumen des Subversiv e.V. · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:60dfb317c0@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270116T193000
+DURATION:PT3H
+SUMMARY:🤘 Soliparty x de:criminalize e.V. 🤘
+DESCRIPTION:Garage · Weltmusik · Hip-Hop · Elektro\nin den Räumen des Subversiv e.V.\, Brunnenstr. 7\, Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/609398\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Brunnenstr. 7\, Berlin
+URL:https://radar.squat.net/en/node/609398
+END:VEVENT
+END:VCALENDAR

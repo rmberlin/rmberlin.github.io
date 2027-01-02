@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:across the Willy Brand Haus · RMB
+NAME:across the Willy Brand Haus · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2cfca85848@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270129T190000
+DURATION:PT3H
+SUMMARY:🤘 CHEFDENKER - ROSA BETON - DOCH 🤘
+DESCRIPTION:CHEFDENKER - ROSA BETON - DOCH\, Chefedenker\, Rosa Beton\, Doch\nPost-Punk · Punk\nacross the Willy Brand Haus\, Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://radar.squat.net/en/node/609512\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Berlin
+URL:https://radar.squat.net/en/node/609512
+END:VEVENT
+END:VCALENDAR

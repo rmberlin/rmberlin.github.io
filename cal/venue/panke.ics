@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Panke · RMB
+NAME:Panke · RMB
+X-WR-CALDESC:Revolution Music Berlin – https://revolution-music-berlin.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:348265ad01@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270106T200000
+DURATION:PT3H
+SUMMARY:🤘 Who got da Props?!? (Open Mic with MARC HYPE & DJ BOOM BAP) 🤘
+DESCRIPTION:MARC HYPE\, DJ BOOM BAP\nHip-Hop\nPanke\, Gerichtstraße 23\, 13347 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.pankeculture.com/?p=17659\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Gerichtstraße 23\, 13347 Berlin
+URL:https://www.pankeculture.com/?p=17659
+END:VEVENT
+BEGIN:VEVENT
+UID:7cedfc004e@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270123T220000
+DURATION:PT3H
+SUMMARY:🤘 TEKLIFE Presents: DJ SPINN and friends 🤘
+DESCRIPTION:Elektro\nPanke\, Gerichtstraße 23\, 13347 Berlin\nEintritt: Abendkasse\nInfos & Tickets: https://www.pankeculture.com/?p=17666\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Gerichtstraße 23\, 13347 Berlin
+URL:https://www.pankeculture.com/?p=17666
+END:VEVENT
+END:VCALENDAR

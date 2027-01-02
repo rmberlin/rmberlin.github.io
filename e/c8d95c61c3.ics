@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c8d95c61c3@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270109T200000
+DURATION:PT3H
+SUMMARY:🤘 Soliparty im K 🤘
+DESCRIPTION:Soliparty im K\, EYE-D\, Wompe\nKöpi\, Köpenicker Str. 137\, 10179 Berlin\nEintritt: Spende\nInfos & Tickets: https://radar.squat.net/en/node/609099\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Köpenicker Str. 137\, 10179 Berlin
+URL:https://radar.squat.net/en/node/609099
+END:VEVENT
+END:VCALENDAR

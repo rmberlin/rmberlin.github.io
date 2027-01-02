@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7be9db0454@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270305T200000
+DURATION:PT3H
+SUMMARY:🤘 CHILDREN OF THE REVOLUTION 🤘
+DESCRIPTION:SO36\, Oranienstraße 190\, 10999 Berlin\nEintritt: ab 9 €\nInfos & Tickets: https://www.so36.com/produkte/105561-tickets-children-of-the-revolution-so36-berlin-am-05-03-2027\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Party
+LOCATION:Oranienstraße 190\, 10999 Berlin
+URL:https://www.so36.com/produkte/105561-tickets-children-of-the-revolution-so36-berlin-am-05-03-2027
+END:VEVENT
+END:VCALENDAR

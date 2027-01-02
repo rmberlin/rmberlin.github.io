@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//berlin-gigs//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0074579a16@berlingigs.codeberg.page
+DTSTAMP:20270102T171751Z
+DTSTART:20270403T200000
+DURATION:PT3H
+SUMMARY:🤘 Destroy Preussisch Disneyland III 🤘
+DESCRIPTION:Destroy Preussisch Disneyland III\, Enraged Minority\, Harbour Rebels\, Pillhuhn Polka\nHardcore · Oi! · Ska · Punk\nArchiv Potsdam\, Leipziger Straße 60\, 14473 Potsdam\nEintritt: Abendkasse\nInfos & Tickets: https://archiv-potsdam.de/events/event/destroy-preussisch-disneyland-iii/\n\nCreated with RMB – https://revolution-music-berlin.de
+COLOR:tomato
+CATEGORIES:Konzert
+LOCATION:Leipziger Straße 60\, 14473 Potsdam
+URL:https://archiv-potsdam.de/events/event/destroy-preussisch-disneyland-iii/
+END:VEVENT
+END:VCALENDAR
